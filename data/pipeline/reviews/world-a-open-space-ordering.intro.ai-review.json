@@ -1,0 +1,53 @@
+{
+  "manifestPath": "data/pipeline/candidates/world-a-open-space-ordering.intro.json",
+  "reviewedAt": "2026-03-29",
+  "constraintFamily": "open-space-ordering",
+  "difficulty": "intro",
+  "overallVerdict": "regenerate",
+  "summary": "모든 후보가 형식상 유효하고 solver도 해답을 찾지만, open-space-ordering의 제약 정체성이 약하다. 즉 현재 세트는 '풀리는 퍼즐'이지 '의도한 월드 질문을 가르치는 퍼즐'은 아니다.",
+  "deterministicFindings": [
+    {
+      "candidateId": "world-a-intro-001",
+      "valid": true,
+      "solverFound": true,
+      "solutionLength": 12
+    },
+    {
+      "candidateId": "world-a-intro-002",
+      "valid": true,
+      "solverFound": true,
+      "solutionLength": 13
+    },
+    {
+      "candidateId": "world-a-intro-003",
+      "valid": true,
+      "solverFound": true,
+      "solutionLength": 14
+    }
+  ],
+  "aiFindings": [
+    {
+      "candidateId": "world-a-intro-001",
+      "verdict": "reject",
+      "reason": "실타래가 1개뿐이라 의도한 우선순위 질문이 성립하지 않는다.",
+      "regenerationInstruction": "실타래를 최소 2개로 늘리고, 한쪽을 먼저 처리하면 다른 쪽 접근선이 악화되도록 바꾼다."
+    },
+    {
+      "candidateId": "world-a-intro-002",
+      "verdict": "regenerate",
+      "reason": "대칭성과 열린 바닥이 강해 우선순위 판단보다 아무 상자나 먼저 만져도 되는 인상을 준다.",
+      "regenerationInstruction": "비대칭 벽이나 병목을 추가해 한 실타래를 먼저 처리해야만 하단 동선이 유지되게 만든다."
+    },
+    {
+      "candidateId": "world-a-intro-003",
+      "verdict": "regenerate",
+      "reason": "겉보기 대칭이라는 설명에 비해 실제 구조적 갈림점이 약하다.",
+      "regenerationInstruction": "얕은 간섭 구조를 넣어 한 실타래를 먼저 밀면 다른 실타래의 진입각이 실제로 나빠지게 만든다."
+    }
+  ],
+  "setLevelRegenerationNotes": [
+    "open-space-ordering은 단순 개방 공간이 아니라 '열려 보여도 순서가 중요하다'는 갈등이 선명해야 한다.",
+    "후보 세트 전체가 대칭과 개방에 기대고 있어 실제 우선순위 신호가 부족하다.",
+    "다음 생성에서는 2개 이상의 실타래, 얕은 병목, 비대칭 간섭 구조를 강제하는 편이 좋다."
+  ]
+}

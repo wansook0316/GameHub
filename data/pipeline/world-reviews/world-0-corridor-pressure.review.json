@@ -1,0 +1,63 @@
+{
+  "reviewedAt": "2026-03-29T07:26:31.514Z",
+  "proposalPath": "data/pipeline/world-proposals/world-0-corridor-pressure.proposal.json",
+  "worldId": "world-0",
+  "constraintFamily": "corridor-pressure",
+  "overallVerdict": "approved",
+  "progressionVerdict": "pass",
+  "bossVerdict": "pass",
+  "worldSummary": "The world proposal satisfies legality, progression, and boss checks.",
+  "stageReviews": [
+    {
+      "slot": 1,
+      "candidateId": "world-0-proposal-001",
+      "validityVerdict": "pass",
+      "gameplayVerdict": "approve",
+      "difficultyVerdict": "on-target",
+      "constraintFitVerdict": "strong",
+      "bossFit": "no",
+      "summary": "Stage is legal, solvable, and consistent with the current progression heuristic."
+    },
+    {
+      "slot": 2,
+      "candidateId": "world-0-proposal-002",
+      "validityVerdict": "pass",
+      "gameplayVerdict": "approve",
+      "difficultyVerdict": "on-target",
+      "constraintFitVerdict": "strong",
+      "bossFit": "no",
+      "summary": "Stage is legal, solvable, and consistent with the current progression heuristic."
+    },
+    {
+      "slot": 3,
+      "candidateId": "world-0-proposal-003",
+      "validityVerdict": "pass",
+      "gameplayVerdict": "approve",
+      "difficultyVerdict": "on-target",
+      "constraintFitVerdict": "strong",
+      "bossFit": "no",
+      "summary": "Stage is legal, solvable, and consistent with the current progression heuristic."
+    },
+    {
+      "slot": 4,
+      "candidateId": "world-0-proposal-004",
+      "validityVerdict": "pass",
+      "gameplayVerdict": "approve",
+      "difficultyVerdict": "on-target",
+      "constraintFitVerdict": "strong",
+      "bossFit": "no",
+      "summary": "Stage is legal, solvable, and consistent with the current progression heuristic."
+    },
+    {
+      "slot": 5,
+      "candidateId": "world-0-proposal-005",
+      "validityVerdict": "pass",
+      "gameplayVerdict": "approve",
+      "difficultyVerdict": "on-target",
+      "constraintFitVerdict": "strong",
+      "bossFit": "yes",
+      "summary": "Stage is legal, solvable, and consistent with the current progression heuristic."
+    }
+  ],
+  "setLevelRegenerationNotes": []
+}

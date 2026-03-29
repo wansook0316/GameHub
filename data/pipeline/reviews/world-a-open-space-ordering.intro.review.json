@@ -1,0 +1,36 @@
+{
+  "manifestPath": "data/pipeline/candidates/world-a-open-space-ordering.intro.json",
+  "reviewedAt": "2026-03-29T07:11:27.007Z",
+  "constraintFamily": "open-space-ordering",
+  "difficulty": "intro",
+  "worldId": "world-a",
+  "results": [
+    {
+      "candidateId": "world-a-intro-001",
+      "name": "First Choice",
+      "intendedCoreQuestion": "왼쪽 실타래와 오른쪽 실타래 중 무엇을 먼저 열어야 하는가",
+      "valid": true,
+      "solverFound": true,
+      "solutionLength": 12,
+      "issues": []
+    },
+    {
+      "candidateId": "world-a-intro-002",
+      "name": "Open Floor Lesson",
+      "intendedCoreQuestion": "아래쪽 공간을 남기려면 어느 실타래를 먼저 밀어야 하는가",
+      "valid": true,
+      "solverFound": true,
+      "solutionLength": 13,
+      "issues": []
+    },
+    {
+      "candidateId": "world-a-intro-003",
+      "name": "Sightline Shuffle",
+      "intendedCoreQuestion": "겉보기 대칭에서 실제 우선순위가 어디서 갈리는가",
+      "valid": true,
+      "solverFound": true,
+      "solutionLength": 14,
+      "issues": []
+    }
+  ]
+}

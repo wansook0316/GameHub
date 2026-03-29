@@ -1,0 +1,83 @@
+{
+  "constraintFamily": "open-space-ordering",
+  "worldId": "world-a",
+  "worldLabel": "World A",
+  "worldLearningGoal": "열린 공간에서 먼저 처리해야 하는 실타래를 읽게 만든다.",
+  "difficulty": "intro",
+  "mapSizeRange": {
+    "minWidth": 6,
+    "maxWidth": 8,
+    "minHeight": 6,
+    "maxHeight": 8
+  },
+  "boxCountRange": {
+    "min": 1,
+    "max": 2
+  },
+  "requiredFeatures": [
+    "열린 공간처럼 보여도 처리 순서에 따라 후속 동선이 달라질 것",
+    "플레이어가 첫 수 이전에 어느 실타래를 먼저 다룰지 판단할 수 있을 것"
+  ],
+  "forbiddenPatterns": [
+    "아무 상자나 먼저 밀어도 결과가 같은 구조",
+    "열려 있기만 하고 실제 판단 포인트가 없는 구조"
+  ],
+  "targetSolutionLength": {
+    "min": 8,
+    "max": 18
+  },
+  "expectedCoreQuestion": "무엇을 먼저 정리해야 하는가",
+  "generatedAt": "2026-03-29",
+  "generator": {
+    "kind": "ai",
+    "model": "gpt-5.4",
+    "promptVersion": "world-a-intro-v1"
+  },
+  "candidates": [
+    {
+      "candidateId": "world-a-intro-001",
+      "name": "First Choice",
+      "grid": [
+        "#######",
+        "#.....#",
+        "#.YGY.#",
+        "#..P..#",
+        "#..G..#",
+        "#######"
+      ],
+      "intendedCoreQuestion": "왼쪽 실타래와 오른쪽 실타래 중 무엇을 먼저 열어야 하는가",
+      "authorNotes": "열린 구조처럼 보여도 첫 처리 대상에 따라 중심 동선이 달라지는지 확인하는 후보",
+      "reviewStatus": "rejected"
+    },
+    {
+      "candidateId": "world-a-intro-002",
+      "name": "Open Floor Lesson",
+      "grid": [
+        "#######",
+        "#..G..#",
+        "#.Y.Y.#",
+        "#..P..#",
+        "#..G..#",
+        "#######"
+      ],
+      "intendedCoreQuestion": "아래쪽 공간을 남기려면 어느 실타래를 먼저 밀어야 하는가",
+      "authorNotes": "상자 간섭이 약한지 강한지 비교하기 좋은 단순 후보",
+      "reviewStatus": "rejected"
+    },
+    {
+      "candidateId": "world-a-intro-003",
+      "name": "Sightline Shuffle",
+      "grid": [
+        "########",
+        "#..G...#",
+        "#.Y..Y.#",
+        "#...P..#",
+        "#..G...#",
+        "########"
+      ],
+      "intendedCoreQuestion": "겉보기 대칭에서 실제 우선순위가 어디서 갈리는가",
+      "authorNotes": "대칭처럼 보여도 실제로는 비대칭 판단이 생기는지 보는 후보",
+      "reviewStatus": "rejected"
+    }
+  ]
+}

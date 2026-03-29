@@ -1,0 +1,148 @@
+{
+  "worldId": "world-2",
+  "worldLabel": "World 2",
+  "constraintFamily": "corridor-pressure",
+  "reviewedAt": "2026-03-29",
+  "reviewSummary": "둘째 월드. 더 큰 맵, 긴 해법, 강한 통로 압박을 통해 첫 월드보다 확실히 어려운 세트.",
+  "stages": [
+    {
+      "id": "2-1",
+      "name": "Split Commitment",
+      "difficulty": "hard",
+      "constraintFamily": "corridor-pressure",
+      "coreQuestion": "둘로 갈라진 좁은 공간 중 어느 쪽을 먼저 열어야 전체 동선이 살아남는가",
+      "approvalReason": "둘째 월드 첫 스테이지로, 분기형 복도 판단을 요구하며 World 1보다 복잡한 구조를 보여 준다.",
+      "grid": [
+        "#########",
+        "###...###",
+        "###PYG..#",
+        "#..*#...#",
+        "#...YG.##",
+        "#####..##",
+        "#########"
+      ],
+      "solutionSet": {
+        "canonicalSolution": "RURDRDDLLLULLDRRRRDRUURULLDUULLDR",
+        "solutionLength": 36,
+        "solverVerified": true,
+        "replayVerified": true
+      },
+      "teachingNotes": [
+        "World role: intro",
+        "분기형 복도에서 어느 쪽을 먼저 열지 판단하는 둘째 월드 도입부다."
+      ]
+    },
+    {
+      "id": "2-2",
+      "name": "Narrow Return",
+      "difficulty": "hard",
+      "constraintFamily": "corridor-pressure",
+      "coreQuestion": "우회 여지가 적은 복도에서 어떤 순서로 되돌아와야 하는가",
+      "approvalReason": "더 긴 복도 복귀 동선을 통해 압박을 한 단계 올린다.",
+      "grid": [
+        "########",
+        "##..####",
+        "#......#",
+        "#.GG#Y.#",
+        "###..Y.#",
+        "#####P.#",
+        "########"
+      ],
+      "solutionSet": {
+        "canonicalSolution": "RULURULLLDDRLULLURURDRRDRDDLUURULLLULD",
+        "solutionLength": 41,
+        "solverVerified": true,
+        "replayVerified": true
+      },
+      "teachingNotes": [
+        "World role: ramp",
+        "되돌아오는 경로까지 염두에 둬야 하는 더 빡빡한 복도 운영을 요구한다."
+      ]
+    },
+    {
+      "id": "2-3",
+      "name": "Sealed Turn",
+      "difficulty": "hard",
+      "constraintFamily": "corridor-pressure",
+      "coreQuestion": "코너와 막다른 길을 오가며 통로를 어떤 순서로 열고 닫아야 하는가",
+      "approvalReason": "더 큰 맵에서 복도 압박과 분기 관리가 동시에 발생한다.",
+      "grid": [
+        "########",
+        "####...#",
+        "####...#",
+        "#G*...##",
+        "#.Y#..##",
+        "#P.#..##",
+        "########"
+      ],
+      "solutionSet": {
+        "canonicalSolution": "UURRRDRULLLLDDRULURRRUURRDLULDRDLDDRUULLLRRUURRDLULDRDLL",
+        "solutionLength": 67,
+        "solverVerified": true,
+        "replayVerified": true
+      },
+      "teachingNotes": [
+        "World role: twist",
+        "막다른 길과 좁은 회전 공간이 결합된 중후반 스테이지다."
+      ]
+    },
+    {
+      "id": "2-4",
+      "name": "Back Hall Transfer",
+      "difficulty": "expert",
+      "constraintFamily": "corridor-pressure",
+      "coreQuestion": "큰 맵의 여러 좁은 통로를 건너며 두 실타래를 어떤 순서로 이송해야 하는가",
+      "approvalReason": "보스 직전 단계로서 더 넓은 맵과 긴 해법을 도입한다.",
+      "grid": [
+        "##########",
+        "#####...##",
+        "#####.#.##",
+        "#..#.Y...#",
+        "#...Y..#.#",
+        "#.GG.#...#",
+        "###P.#####",
+        "###..#####",
+        "##########"
+      ],
+      "solutionSet": {
+        "canonicalSolution": "UURURUURRDDLDLLLDLLUURDLDRURRRURRUULLDDRDLLLDLLUURDRDRDDLU",
+        "solutionLength": 69,
+        "solverVerified": true,
+        "replayVerified": true
+      },
+      "teachingNotes": [
+        "World role: ramp",
+        "큰 맵에서도 복도 압박을 유지하도록 설계된 고난도 스테이지다."
+      ]
+    },
+    {
+      "id": "2-5",
+      "name": "Three-Yarn Squeeze",
+      "difficulty": "expert",
+      "constraintFamily": "corridor-pressure",
+      "coreQuestion": "어떤 순서로 복도를 열고 닫아야 세 실타래가 모두 풀리는가",
+      "approvalReason": "세 실타래와 여러 병목을 압축한 둘째 월드 보스.",
+      "grid": [
+        "########",
+        "###..###",
+        "#....###",
+        "#...G###",
+        "###.#PG#",
+        "###.YY.#",
+        "###..Y.#",
+        "###G.###",
+        "########"
+      ],
+      "solutionSet": {
+        "canonicalSolution": "RDDLLDLUUUURUULDRDLDDDRRRUULDRDLLDLUUUURUULDDULLDRRDDDURRDRU",
+        "solutionLength": 72,
+        "solverVerified": true,
+        "replayVerified": true
+      },
+      "teachingNotes": [
+        "World role: boss",
+        "세 실타래를 좁은 통로 안에서 순차적으로 풀어야 하는 압축형 보스다."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "generatedAt": "2026-03-29",
+  "generator": {
+    "kind": "ai",
+    "model": "gpt-5.4",
+    "promptVersion": "world-0-corridor-pressure-v1"
+  },
+  "brief": {
+    "worldId": "world-0",
+    "constraintFamily": "corridor-pressure",
+    "worldName": "Corridor Pressure",
+    "highConcept": "좁은 복도와 모서리에서 통로를 열어 두는 순서를 배우는 월드",
+    "worldLearningGoal": "병목과 회전 공간을 막지 않도록 선행 정리, 진입 타이밍, 목표 확정 시점을 판단하게 만든다.",
+    "themeDirection": "복도, 수납장, 모서리 책장이 많은 답답한 실내",
+    "targetStageCount": 5,
+    "bossStageRequired": true,
+    "stagePlan": [
+      {
+        "slot": 1,
+        "stageId": "world-0-001",
+        "role": "intro",
+        "difficulty": "easy",
+        "targetLearningBeat": "좁은 공간을 먼저 비워 두어야 한다는 사실을 가르친다.",
+        "targetCoreQuestion": "병목을 막지 않으려면 어느 실타래를 먼저 정리해야 하는가",
+        "targetSolutionLength": { "min": 18, "max": 26 },
+        "boxCount": 2
+      },
+      {
+        "slot": 2,
+        "stageId": "world-0-002",
+        "role": "ramp",
+        "difficulty": "easy",
+        "targetLearningBeat": "좁은 회전 공간을 남기며 두 방향 중 하나를 선택하게 만든다.",
+        "targetCoreQuestion": "회전 공간을 남기려면 어느 쪽을 먼저 처리해야 하는가",
+        "targetSolutionLength": { "min": 24, "max": 32 },
+        "boxCount": 2
+      },
+      {
+        "slot": 3,
+        "stageId": "world-0-003",
+        "role": "twist",
+        "difficulty": "medium",
+        "targetLearningBeat": "복도처럼 좁은 하단 공간에서 두 실타래의 순서를 읽게 만든다.",
+        "targetCoreQuestion": "이 하단 통로를 열어 두려면 무엇을 먼저 움직여야 하는가",
+        "targetSolutionLength": { "min": 32, "max": 40 },
+        "boxCount": 2
+      },
+      {
+        "slot": 4,
+        "stageId": "world-0-004",
+        "role": "ramp",
+        "difficulty": "hard",
+        "targetLearningBeat": "복도 압박과 목표 근처 회차 동선을 동시에 보게 만든다.",
+        "targetCoreQuestion": "지금 목표를 확정해도 통로를 계속 유지할 수 있는가",
+        "targetSolutionLength": { "min": 42, "max": 52 },
+        "boxCount": 2
+      },
+      {
+        "slot": 5,
+        "stageId": "world-0-boss",
+        "role": "boss",
+        "difficulty": "expert",
+        "targetLearningBeat": "좁은 통로, 선행 정리, 다중 실타래 간섭을 하나의 큰 퍼즐로 압축한다.",
+        "targetCoreQuestion": "어떤 순서로 복도를 열고 닫아야 세 실타래가 모두 풀리는가",
+        "targetSolutionLength": { "min": 60, "max": 90 },
+        "boxCount": 3
+      }
+    ],
+    "requiredFeatures": [
+      "최소 하나 이상의 병목 통로",
+      "통로 진입 전에 판단해야 하는 상자 또는 목표",
+      "후반으로 갈수록 압박이 강해질 것",
+      "마지막 스테이지는 세 실타래 이상을 포함할 것"
+    ],
+    "forbiddenPatterns": [
+      "우회로가 너무 많아 병목의 의미가 사라지는 구조",
+      "실수 유도만 많고 통찰은 적은 구조",
+      "보스가 단순히 길기만 하고 월드 아이디어를 압축하지 못하는 구조"
+    ]
+  },
+  "stages": [
+    {
+      "slot": 1,
+      "candidateId": "world-0-proposal-001",
+      "name": "Cabinet Shuffle",
+      "role": "intro",
+      "difficulty": "easy",
+      "grid": [
+        "######",
+        "#...##",
+        "#GYYG#",
+        "#.#..#",
+        "#.P..#",
+        "##...#",
+        "######"
+      ],
+      "intendedCoreQuestion": "병목을 막지 않으려면 어느 실타래를 먼저 정리해야 하는가",
+      "authorNotes": "작은 공간 안에서 두 실타래가 병목을 공유하는 입문 스테이지",
+      "canonicalSolution": "LUUURRDLRDRDDLLURDRUU"
+    },
+    {
+      "slot": 2,
+      "candidateId": "world-0-proposal-002",
+      "name": "Bookshelf Turn",
+      "role": "ramp",
+      "difficulty": "easy",
+      "grid": [
+        "######",
+        "#...##",
+        "#G#Y##",
+        "#..P.#",
+        "#G.Y.#",
+        "###..#",
+        "######"
+      ],
+      "intendedCoreQuestion": "회전 공간을 남기려면 어느 쪽을 먼저 처리해야 하는가",
+      "authorNotes": "꺾이는 좁은 구조에서 회전 공간을 읽게 만드는 스테이지",
+      "canonicalSolution": "RDDLURULDLLUUURRDDLDLURRRDLL"
+    },
+    {
+      "slot": 3,
+      "candidateId": "world-0-proposal-003",
+      "name": "Twin Yarn Hall",
+      "role": "twist",
+      "difficulty": "medium",
+      "grid": [
+        "######",
+        "#..###",
+        "#..###",
+        "#.P###",
+        "#.YY.#",
+        "#G..G#",
+        "######"
+      ],
+      "intendedCoreQuestion": "이 하단 통로를 열어 두려면 무엇을 먼저 움직여야 하는가",
+      "authorNotes": "좁은 하단 공간에서 두 실타래 우선순위가 갈리는 스테이지",
+      "canonicalSolution": "LDDRUUDDRRULDLLUURDULUURDDLDDRRULULD"
+    },
+    {
+      "slot": 4,
+      "candidateId": "world-0-proposal-004",
+      "name": "Cushion Loop",
+      "role": "ramp",
+      "difficulty": "hard",
+      "grid": [
+        "######",
+        "#..###",
+        "#..###",
+        "#..Y.#",
+        "##*#G#",
+        "#..P.#",
+        "#....#",
+        "#..###",
+        "######"
+      ],
+      "intendedCoreQuestion": "지금 목표를 확정해도 통로를 계속 유지할 수 있는가",
+      "authorNotes": "목표 근처 회차와 좁은 통로 압박이 결합된 후반 스테이지",
+      "canonicalSolution": "LUULUURDDDDRRUULRDDLLLDDRULURRDRULLUULUURDD"
+    },
+    {
+      "slot": 5,
+      "candidateId": "world-0-proposal-005",
+      "name": "Three-Yarn Squeeze",
+      "role": "boss",
+      "difficulty": "expert",
+      "grid": [
+        "########",
+        "###..###",
+        "#....###",
+        "#...G###",
+        "###.#PG#",
+        "###.YY.#",
+        "###..Y.#",
+        "###G.###",
+        "########"
+      ],
+      "intendedCoreQuestion": "어떤 순서로 복도를 열고 닫아야 세 실타래가 모두 풀리는가",
+      "authorNotes": "세 실타래와 여러 좁은 구간을 압축한 boss 스테이지",
+      "canonicalSolution": "RDDLLDLUUUURUULDRDLDDDRRRUULDRDLLDLUUUURUULDDULLDRRDDDURRDRU"
+    }
+  ]
+}

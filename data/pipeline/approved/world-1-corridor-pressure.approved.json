@@ -1,0 +1,147 @@
+{
+  "worldId": "world-1",
+  "worldLabel": "World 1",
+  "constraintFamily": "corridor-pressure",
+  "reviewedAt": "2026-03-29",
+  "reviewSummary": "첫 월드. 좁은 공간을 막지 않도록 먼저 정리해야 하는 판단을 배우는 쉬운~중간 난이도 세트.",
+  "stages": [
+    {
+      "id": "1-1",
+      "name": "Cabinet Shuffle",
+      "difficulty": "easy",
+      "constraintFamily": "corridor-pressure",
+      "coreQuestion": "병목을 막지 않으려면 어느 실타래를 먼저 정리해야 하는가",
+      "approvalReason": "두 실타래가 작은 병목을 공유해 첫 월드 도입부로 적합하다.",
+      "grid": [
+        "######",
+        "#...##",
+        "#GYYG#",
+        "#.#..#",
+        "#.P..#",
+        "##...#",
+        "######"
+      ],
+      "solutionSet": {
+        "canonicalSolution": "LUUURRDLRDRDDLLURDRUU",
+        "solutionLength": 21,
+        "solverVerified": true,
+        "replayVerified": true
+      },
+      "teachingNotes": [
+        "World role: intro",
+        "작은 병목 공간을 남겨 두는 감각을 처음 가르친다."
+      ]
+    },
+    {
+      "id": "1-2",
+      "name": "Bookshelf Turn",
+      "difficulty": "easy",
+      "constraintFamily": "corridor-pressure",
+      "coreQuestion": "회전 공간을 남기려면 어느 쪽을 먼저 처리해야 하는가",
+      "approvalReason": "꺾이는 좁은 구조와 회전 공간 관리가 분명하다.",
+      "grid": [
+        "######",
+        "#...##",
+        "#G#Y##",
+        "#..P.#",
+        "#G.Y.#",
+        "###..#",
+        "######"
+      ],
+      "solutionSet": {
+        "canonicalSolution": "RDDLURULDLLUUURRDDLDLURRRDLL",
+        "solutionLength": 28,
+        "solverVerified": true,
+        "replayVerified": true
+      },
+      "teachingNotes": [
+        "World role: ramp",
+        "좁은 코너에서 어느 쪽을 먼저 비워야 하는지 묻는다."
+      ]
+    },
+    {
+      "id": "1-3",
+      "name": "Hallway Split",
+      "difficulty": "medium",
+      "constraintFamily": "corridor-pressure",
+      "coreQuestion": "가운데 통로를 살리려면 두 실타래를 어떤 순서로 움직여야 하는가",
+      "approvalReason": "좁은 중앙 공간을 기준으로 두 실타래 순서를 계획하게 만든다.",
+      "grid": [
+        "#######",
+        "#..####",
+        "#.G...#",
+        "#.PYY.#",
+        "##..###",
+        "##G.###",
+        "##..###",
+        "#######"
+      ],
+      "solutionSet": {
+        "canonicalSolution": "URDURRDLLDLDDRUULULUURDDDRURUL",
+        "solutionLength": 30,
+        "solverVerified": true,
+        "replayVerified": true
+      },
+      "teachingNotes": [
+        "World role: twist",
+        "좁은 중간 통로를 보존하는 순서를 더 명시적으로 요구한다."
+      ]
+    },
+    {
+      "id": "1-4",
+      "name": "Twin Yarn Hall",
+      "difficulty": "medium",
+      "constraintFamily": "corridor-pressure",
+      "coreQuestion": "이 하단 통로를 열어 두려면 무엇을 먼저 움직여야 하는가",
+      "approvalReason": "하단 복도처럼 좁은 공간에서 두 실타래의 우선순위가 갈린다.",
+      "grid": [
+        "######",
+        "#..###",
+        "#..###",
+        "#.P###",
+        "#.YY.#",
+        "#G..G#",
+        "######"
+      ],
+      "solutionSet": {
+        "canonicalSolution": "LDDRUUDDRRULDLLUURDULUURDDLDDRRULULD",
+        "solutionLength": 36,
+        "solverVerified": true,
+        "replayVerified": true
+      },
+      "teachingNotes": [
+        "World role: ramp",
+        "좁은 하단 공간을 유지하려면 선행 정리가 필요하다는 점을 강화한다."
+      ]
+    },
+    {
+      "id": "1-5",
+      "name": "Cushion Loop",
+      "difficulty": "hard",
+      "constraintFamily": "corridor-pressure",
+      "coreQuestion": "지금 목표를 확정해도 통로를 계속 유지할 수 있는가",
+      "approvalReason": "목표 주변 회차와 좁은 통로 관리가 결합되어 첫 월드 보스로 적절하다.",
+      "grid": [
+        "######",
+        "#..###",
+        "#..###",
+        "#..Y.#",
+        "##*#G#",
+        "#..P.#",
+        "#....#",
+        "#..###",
+        "######"
+      ],
+      "solutionSet": {
+        "canonicalSolution": "LUULUURDDDDRRUULRDDLLLDDRULURRDRULLUULUURDD",
+        "solutionLength": 43,
+        "solverVerified": true,
+        "replayVerified": true
+      },
+      "teachingNotes": [
+        "World role: boss",
+        "좁은 통로를 유지하면서 목표 확정 시점까지 관리해야 한다."
+      ]
+    }
+  ]
+}

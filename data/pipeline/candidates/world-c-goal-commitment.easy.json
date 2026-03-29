@@ -1,0 +1,68 @@
+{
+  "constraintFamily": "goal-commitment",
+  "worldId": "world-c",
+  "worldLabel": "World C",
+  "worldLearningGoal": "목표 칸에 올리는 타이밍이 전략적으로 중요하다는 점을 학습시킨다.",
+  "difficulty": "easy",
+  "mapSizeRange": {
+    "minWidth": 6,
+    "maxWidth": 8,
+    "minHeight": 6,
+    "maxHeight": 8
+  },
+  "boxCountRange": {
+    "min": 2,
+    "max": 2
+  },
+  "requiredFeatures": [
+    "목표 칸 확정 순서가 해법에 영향을 줄 것",
+    "한 실타래를 너무 일찍 고정하면 다른 동선이 줄어들 것"
+  ],
+  "forbiddenPatterns": [
+    "각 목표가 사실상 독립적으로 처리되는 구조",
+    "목표 칸이 단순 종착점일 뿐 순서 판단이 없는 구조"
+  ],
+  "targetSolutionLength": {
+    "min": 12,
+    "max": 28
+  },
+  "expectedCoreQuestion": "이 목표를 지금 확정해도 되는가",
+  "generatedAt": "2026-03-29",
+  "generator": {
+    "kind": "ai",
+    "model": "gpt-5.4",
+    "promptVersion": "world-c-easy-v1"
+  },
+  "candidates": [
+    {
+      "candidateId": "world-c-easy-001",
+      "name": "Too Early Cushion",
+      "grid": [
+        "#######",
+        "#.G.G.#",
+        "#.Y.Y.#",
+        "#..P..#",
+        "#.....#",
+        "#######"
+      ],
+      "intendedCoreQuestion": "한 목표를 먼저 확정하면 다른 실타래의 접근이 나빠지는가",
+      "authorNotes": "목표 순서의 의미를 가장 단순하게 실험하는 후보",
+      "reviewStatus": "candidate"
+    },
+    {
+      "candidateId": "world-c-easy-002",
+      "name": "Locking Mistake",
+      "grid": [
+        "########",
+        "#..G...#",
+        "#.Y#Y..#",
+        "#..P.G.#",
+        "#......#",
+        "########"
+      ],
+      "intendedCoreQuestion": "첫 목표 확정이 통로 잠금으로 이어지는가",
+      "authorNotes": "목표 순서와 공간 봉쇄를 같이 보는 후보",
+      "reviewStatus": "candidate"
+    }
+  ]
+}

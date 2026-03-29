@@ -1,0 +1,68 @@
+{
+  "constraintFamily": "corridor-pressure",
+  "worldId": "world-b",
+  "worldLabel": "World B",
+  "worldLearningGoal": "좁은 통로에 들어가기 전에 무엇을 먼저 처리해야 하는지 판단하게 만든다.",
+  "difficulty": "easy",
+  "mapSizeRange": {
+    "minWidth": 6,
+    "maxWidth": 8,
+    "minHeight": 6,
+    "maxHeight": 9
+  },
+  "boxCountRange": {
+    "min": 1,
+    "max": 2
+  },
+  "requiredFeatures": [
+    "최소 하나의 병목 통로가 있을 것",
+    "통로 진입 전에 판단해야 하는 상자 또는 목표가 있을 것"
+  ],
+  "forbiddenPatterns": [
+    "복도를 쓰지 않고도 해결 가능한 우회 구조",
+    "병목처럼 보이지만 실제 압박이 거의 없는 구조"
+  ],
+  "targetSolutionLength": {
+    "min": 10,
+    "max": 24
+  },
+  "expectedCoreQuestion": "지금 밀면 나중에 갇히지 않는가",
+  "generatedAt": "2026-03-29",
+  "generator": {
+    "kind": "ai",
+    "model": "gpt-5.4",
+    "promptVersion": "world-b-easy-v1"
+  },
+  "candidates": [
+    {
+      "candidateId": "world-b-easy-001",
+      "name": "Narrow Entry",
+      "grid": [
+        "########",
+        "#..G...#",
+        "###.##.#",
+        "#.Y.P..#",
+        "#..G...#",
+        "########"
+      ],
+      "intendedCoreQuestion": "통로를 통과하기 전에 어느 방향에서 정리해야 안전한가",
+      "authorNotes": "좁은 진입부를 먼저 막아 버리는 실수를 유도하는 후보",
+      "reviewStatus": "candidate"
+    },
+    {
+      "candidateId": "world-b-easy-002",
+      "name": "One Way Hall",
+      "grid": [
+        "########",
+        "#..G...#",
+        "#.###..#",
+        "#.Y.PY.#",
+        "#..G...#",
+        "########"
+      ],
+      "intendedCoreQuestion": "복도 안에서 처리할 것과 복도 밖에서 처리할 것을 어떻게 나눌 것인가",
+      "authorNotes": "2박스 구조에서 병목 압박을 보는 후보",
+      "reviewStatus": "candidate"
+    }
+  ]
+}

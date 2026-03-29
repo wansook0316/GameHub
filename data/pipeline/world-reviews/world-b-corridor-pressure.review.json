@@ -1,0 +1,37 @@
+{
+  "reviewedAt": "2026-03-29T07:20:57.221Z",
+  "proposalPath": "data/pipeline/world-proposals/world-b-corridor-pressure.proposal.json",
+  "worldId": "world-b",
+  "constraintFamily": "corridor-pressure",
+  "overallVerdict": "regenerate",
+  "progressionVerdict": "fail",
+  "bossVerdict": "fail",
+  "worldSummary": "The world proposal is not ready for promotion and needs regeneration.",
+  "stageReviews": [
+    {
+      "slot": 1,
+      "candidateId": "world-b-proposal-001",
+      "validityVerdict": "pass",
+      "gameplayVerdict": "approve",
+      "difficultyVerdict": "on-target",
+      "constraintFitVerdict": "strong",
+      "bossFit": "no",
+      "summary": "Stage is legal, solvable, and consistent with the current progression heuristic."
+    },
+    {
+      "slot": 2,
+      "candidateId": "world-b-proposal-002",
+      "validityVerdict": "pass",
+      "gameplayVerdict": "regenerate",
+      "difficultyVerdict": "on-target",
+      "constraintFitVerdict": "strong",
+      "bossFit": "no",
+      "summary": "Stage is valid but weakens the expected upward progression.",
+      "regenerationInstruction": "Make world-b-proposal-002 clearly harder than the previous slot or move it earlier in the world."
+    }
+  ],
+  "setLevelRegenerationNotes": [
+    "Stage count is 2, but the brief requires at least 5.",
+    "Boss stage is missing."
+  ]
+}
