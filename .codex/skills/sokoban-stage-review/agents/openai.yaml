@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: Sokoban Stage Review
+  short_description: Reviews generated Sokoban stage sets for validity and gameplay quality.
+  default_prompt: Review generated Sokoban candidates, validate their structure and solvability, judge gameplay quality, and decide approve, reject, or regenerate.
