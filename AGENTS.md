@@ -20,6 +20,8 @@ The main discussion topic for the next agent is:
 - which puzzle constraints should be tested first
 - how AI should generate puzzle candidates
 - how approved puzzles should be selected and grouped into worlds
+- how `AI review mandatory` should be enforced in the world pipeline
+- what UX/audio/BGM work is required so the prototype feels like an actual game
 
 Do not treat world theme text or final visual polish as the current main task.
 
@@ -60,6 +62,8 @@ The next agent should read these first:
 2. `docs/puzzle-constraint-framework.md`
 3. `docs/puzzle-generation-spec.md`
 4. `docs/implementation-spec.md`
+5. `docs/world-generator-spec.md`
+6. `docs/game-feel-spec.md`
 
 Reference after that:
 
@@ -68,6 +72,7 @@ Reference after that:
 - `docs/sokoban-research.md`
 - `docs/sokoban-essential-elements.md`
 - `docs/asset-sources.md`
+- `docs/letslogic-research-notes.md`
 
 ## Agreed Direction
 
@@ -104,6 +109,11 @@ The current MVP is puzzle-system-first:
 - replay-test them
 - expose them in-game
 
+And now also:
+
+- always run `AI review` before world approval
+- improve the game-feel layer so users perceive this as a real game, not a tool UI
+
 The current runtime foundation already includes:
 
 - tile-based level system
@@ -122,6 +132,8 @@ The current runtime foundation already includes:
 - Treat `docs/puzzle-constraint-framework.md` as the main design discussion document
 - Treat `docs/puzzle-generation-spec.md` as the AI puzzle generation contract
 - Treat `docs/implementation-spec.md` as the gameplay/UX runtime reference
+- Treat `docs/world-generator-spec.md` as the world-level generation/review contract
+- Treat `docs/game-feel-spec.md` as the current UX/audio/BGM execution brief
 - Treat `src/game/data/worlds.ts` as the current runtime content entry point
 - Prefer build-time content generation or assembly over runtime raw-data parsing
 - Every game-facing stage must include a solution string and pass replay tests
@@ -139,8 +151,19 @@ Use these commands before reporting work complete:
 
 ## Recommended Next Steps
 
-- define the first 5 to 7 puzzle constraint families
-- document AI puzzle generation rules
-- generate and validate first candidate sets per constraint
-- decide which constraints are rich enough to become worlds
-- only then attach flavor/theme descriptions
+The next agent should do the following, in order:
+
+1. Enforce `AI review mandatory` in the world pipeline so promotion cannot happen without it.
+2. Add explicit AI/world-review manifests and promotion gates for world approval.
+3. Start the real game-feel pass using `docs/game-feel-spec.md`.
+4. Upgrade `Title Screen`, `World Select`, `Stage Select`, and `Stage Clear` from scaffold UI to game-like screens.
+5. Define and begin integrating minimum viable audio:
+   - button click
+   - move
+   - push
+   - goal
+   - clear
+   - boss clear
+   - title/menu BGM
+   - in-game BGM
+6. Make `boss` stages clearly visible in the UX.

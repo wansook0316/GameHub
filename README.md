@@ -26,6 +26,9 @@
 3. `docs/puzzle-constraint-framework.md`
 4. `docs/puzzle-generation-spec.md`
 5. `docs/implementation-spec.md`
+6. `docs/letslogic-research-notes.md`
+7. `docs/world-generator-spec.md`
+8. `docs/game-feel-spec.md`
 
 ## 문서 구조
 
@@ -41,6 +44,12 @@
   어떤 퍼즐 제약을 검증할지 정의
 - `docs/puzzle-generation-spec.md`
   AI 퍼즐 생성 규칙과 승인 기준
+- `docs/letslogic-research-notes.md`
+  Let's Logic 기반 제약 조사와 월드 설계 메모
+- `docs/world-generator-spec.md`
+  월드 생성기와 월드 검증기의 역할, 상태 전이, 보스 스테이지 기준
+- `docs/game-feel-spec.md`
+  게임처럼 느껴지게 만드는 오디오, BGM, 화면 연출, UX 우선순위
 
 보조 문서:
 
@@ -60,11 +69,15 @@
 - replay 테스트 존재
 - 브라우저 smoke test 존재
 - 외부 퍼즐 import/generate 스캐폴딩 존재
+- 제약 기반 퍼즐 파이프라인용 candidate/approved manifest 초안 존재
 
 ## 실행
 
 - `npm install`
 - `npm run dev`
+- `npm run validate:world -- data/pipeline/world-proposals/<world>.proposal.json`
+- `npm run preview:world -- data/pipeline/world-proposals/<world>.proposal.json`
+- `npm run promote:world -- data/pipeline/world-proposals/<world>.proposal.json data/pipeline/world-reviews/<world>.review.json`
 - `npm run test`
 - `npm run e2e:smoke`
 - `npm run lint`
@@ -77,6 +90,8 @@
 - AI 퍼즐 생성 규칙 확정
 - 승인 기준 확정
 - 첫 월드 묶음 제작
+- `AI review mandatory`를 파이프라인에 고정
+- 사용자가 게임이라고 느낄 수 있는 UX/오디오/BGM 층 추가
 
 ## 검증 명령
 
