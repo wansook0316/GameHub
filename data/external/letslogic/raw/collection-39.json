@@ -1,0 +1,1187 @@
+{
+  "source": "letslogic",
+  "collectionId": "39",
+  "title": "Novoban",
+  "author": "François Marques",
+  "sourceUrl": "https://www.letslogic.com/collection/39",
+  "fetchedAt": "2026-03-29T05:55:01.555Z",
+  "levels": [
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2763",
+      "title": "Level 1",
+      "sourceUrl": "https://www.letslogic.com/level/2763",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "111177",
+        "100111",
+        "100321",
+        "105401",
+        "110001",
+        "711111"
+      ],
+      "width": 6,
+      "height": 6,
+      "records": {
+        "bestMoves": 30,
+        "bestPushes": 5
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2764",
+      "title": "Level 2",
+      "sourceUrl": "https://www.letslogic.com/level/2764",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "111177",
+        "100177",
+        "100111",
+        "100301",
+        "115141",
+        "100201",
+        "100001",
+        "100111",
+        "111177"
+      ],
+      "width": 6,
+      "height": 9,
+      "records": {
+        "bestMoves": 43,
+        "bestPushes": 14
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2765",
+      "title": "Level 3",
+      "sourceUrl": "https://www.letslogic.com/level/2765",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "111177",
+        "100177",
+        "100177",
+        "102111",
+        "103301",
+        "140041",
+        "111111"
+      ],
+      "width": 6,
+      "height": 7,
+      "records": {
+        "bestMoves": 36,
+        "bestPushes": 10
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2766",
+      "title": "Level 4",
+      "sourceUrl": "https://www.letslogic.com/level/2766",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "111117",
+        "100017",
+        "141311",
+        "100201",
+        "140301",
+        "111001",
+        "771111"
+      ],
+      "width": 6,
+      "height": 7,
+      "records": {
+        "bestMoves": 28,
+        "bestPushes": 8
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2767",
+      "title": "Level 5",
+      "sourceUrl": "https://www.letslogic.com/level/2767",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "771111",
+        "111001",
+        "143341",
+        "101001",
+        "102001",
+        "111001",
+        "771111"
+      ],
+      "width": 6,
+      "height": 7,
+      "records": {
+        "bestMoves": 41,
+        "bestPushes": 10
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2768",
+      "title": "Level 6",
+      "sourceUrl": "https://www.letslogic.com/level/2768",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "77111177",
+        "11100177",
+        "10000177",
+        "10004111",
+        "11101241",
+        "77103301",
+        "77100301",
+        "77140111",
+        "77111177"
+      ],
+      "width": 8,
+      "height": 9,
+      "records": {
+        "bestMoves": 60,
+        "bestPushes": 25
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2769",
+      "title": "Level 7",
+      "sourceUrl": "https://www.letslogic.com/level/2769",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7111117",
+        "1144411",
+        "1033341",
+        "1036301",
+        "1433301",
+        "1144001",
+        "7111111"
+      ],
+      "width": 7,
+      "height": 7,
+      "records": {
+        "bestMoves": 18,
+        "bestPushes": 11
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2770",
+      "title": "Level 8",
+      "sourceUrl": "https://www.letslogic.com/level/2770",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "71111117",
+        "11000017",
+        "10311011",
+        "10000001",
+        "11004241",
+        "71310111",
+        "71000177",
+        "71111177"
+      ],
+      "width": 8,
+      "height": 8,
+      "records": {
+        "bestMoves": 68,
+        "bestPushes": 15
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2771",
+      "title": "Level 9",
+      "sourceUrl": "https://www.letslogic.com/level/2771",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "71111777",
+        "11001111",
+        "10000001",
+        "10441301",
+        "11100301",
+        "77111201",
+        "77771111"
+      ],
+      "width": 8,
+      "height": 7,
+      "records": {
+        "bestMoves": 38,
+        "bestPushes": 14
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2772",
+      "title": "Level 10",
+      "sourceUrl": "https://www.letslogic.com/level/2772",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7777111117",
+        "7777100017",
+        "1111101011",
+        "1001030001",
+        "1000300101",
+        "1044010001",
+        "1112011111",
+        "7710017777",
+        "7711117777"
+      ],
+      "width": 10,
+      "height": 9,
+      "records": {
+        "bestMoves": 58,
+        "bestPushes": 15
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2773",
+      "title": "Level 11",
+      "sourceUrl": "https://www.letslogic.com/level/2773",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "771111177",
+        "771000111",
+        "111234001",
+        "100510001",
+        "100034011",
+        "111110017",
+        "777711117"
+      ],
+      "width": 9,
+      "height": 7,
+      "records": {
+        "bestMoves": 35,
+        "bestPushes": 12
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2774",
+      "title": "Level 12",
+      "sourceUrl": "https://www.letslogic.com/level/2774",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "1111777",
+        "1001111",
+        "1040001",
+        "1023301",
+        "1100111",
+        "7140177",
+        "7100177",
+        "7111177"
+      ],
+      "width": 7,
+      "height": 8,
+      "records": {
+        "bestMoves": 30,
+        "bestPushes": 12
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2775",
+      "title": "Level 13",
+      "sourceUrl": "https://www.letslogic.com/level/2775",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7111117",
+        "1100417",
+        "1031417",
+        "1000011",
+        "1101001",
+        "7130201",
+        "7100011",
+        "7111117"
+      ],
+      "width": 7,
+      "height": 8,
+      "records": {
+        "bestMoves": 64,
+        "bestPushes": 16
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2776",
+      "title": "Level 14",
+      "sourceUrl": "https://www.letslogic.com/level/2776",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "77711111",
+        "77710001",
+        "11110001",
+        "14500011",
+        "10310017",
+        "12010017",
+        "11111117"
+      ],
+      "width": 8,
+      "height": 7,
+      "records": {
+        "bestMoves": 56,
+        "bestPushes": 20
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2777",
+      "title": "Level 15",
+      "sourceUrl": "https://www.letslogic.com/level/2777",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "111177",
+        "142177",
+        "100111",
+        "103001",
+        "103401",
+        "100111",
+        "111177"
+      ],
+      "width": 6,
+      "height": 7,
+      "records": {
+        "bestMoves": 37,
+        "bestPushes": 12
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2778",
+      "title": "Level 16",
+      "sourceUrl": "https://www.letslogic.com/level/2778",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7771111777",
+        "7771001777",
+        "7771001777",
+        "1111001111",
+        "1000103201",
+        "1000003341",
+        "1110111001",
+        "7110411111",
+        "7100017777",
+        "7140017777",
+        "7111117777"
+      ],
+      "width": 10,
+      "height": 11,
+      "records": {
+        "bestMoves": 97,
+        "bestPushes": 42
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2779",
+      "title": "Level 17",
+      "sourceUrl": "https://www.letslogic.com/level/2779",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "77777177777",
+        "77771117777",
+        "77110201177",
+        "71040504017",
+        "10343534301",
+        "10011011001",
+        "10000000001",
+        "11111111111"
+      ],
+      "width": 11,
+      "height": 8,
+      "records": {
+        "bestMoves": 83,
+        "bestPushes": 14
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2780",
+      "title": "Level 18",
+      "sourceUrl": "https://www.letslogic.com/level/2780",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "71111111",
+        "71000041",
+        "71011141",
+        "11010001",
+        "10010301",
+        "10020311",
+        "10010017",
+        "11111117"
+      ],
+      "width": 8,
+      "height": 8,
+      "records": {
+        "bestMoves": 115,
+        "bestPushes": 22
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2781",
+      "title": "Level 19",
+      "sourceUrl": "https://www.letslogic.com/level/2781",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "771111777",
+        "111001111",
+        "100001241",
+        "100003341",
+        "100110341",
+        "111110001",
+        "777711111"
+      ],
+      "width": 9,
+      "height": 7,
+      "records": {
+        "bestMoves": 68,
+        "bestPushes": 21
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2782",
+      "title": "Level 20",
+      "sourceUrl": "https://www.letslogic.com/level/2782",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "71111177",
+        "71020111",
+        "71010001",
+        "11345101",
+        "10345001",
+        "10100111",
+        "10000177",
+        "11111177"
+      ],
+      "width": 8,
+      "height": 8,
+      "records": {
+        "bestMoves": 65,
+        "bestPushes": 12
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2783",
+      "title": "Level 21",
+      "sourceUrl": "https://www.letslogic.com/level/2783",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "771177777",
+        "710017777",
+        "713217777",
+        "714311777",
+        "114300117",
+        "104100011",
+        "100000001",
+        "111110001",
+        "777711111"
+      ],
+      "width": 9,
+      "height": 9,
+      "records": {
+        "bestMoves": 95,
+        "bestPushes": 33
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2784",
+      "title": "Level 22",
+      "sourceUrl": "https://www.letslogic.com/level/2784",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "1111777",
+        "1001117",
+        "1020017",
+        "1401311",
+        "1143001",
+        "1034101",
+        "1010001",
+        "1000011",
+        "1110017",
+        "7711117"
+      ],
+      "width": 7,
+      "height": 10,
+      "records": {
+        "bestMoves": 83,
+        "bestPushes": 23
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2785",
+      "title": "Level 23",
+      "sourceUrl": "https://www.letslogic.com/level/2785",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7111111177",
+        "1100100111",
+        "1030103001",
+        "1004240001",
+        "1130103111",
+        "7104040177",
+        "7111111177"
+      ],
+      "width": 10,
+      "height": 7,
+      "records": {
+        "bestMoves": 68,
+        "bestPushes": 18
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2786",
+      "title": "Level 24",
+      "sourceUrl": "https://www.letslogic.com/level/2786",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "11117777",
+        "10011111",
+        "10045401",
+        "10303021",
+        "10001111",
+        "11111777"
+      ],
+      "width": 8,
+      "height": 6,
+      "records": {
+        "bestMoves": 49,
+        "bestPushes": 16
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2787",
+      "title": "Level 25",
+      "sourceUrl": "https://www.letslogic.com/level/2787",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "1111111",
+        "1404041",
+        "1000101",
+        "1100301",
+        "7103311",
+        "7100217",
+        "7111117"
+      ],
+      "width": 7,
+      "height": 7,
+      "records": {
+        "bestMoves": 68,
+        "bestPushes": 18
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2788",
+      "title": "Level 26",
+      "sourceUrl": "https://www.letslogic.com/level/2788",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7111177",
+        "7100117",
+        "1100011",
+        "1023301",
+        "1010101",
+        "1440001",
+        "1111111"
+      ],
+      "width": 7,
+      "height": 7,
+      "records": {
+        "bestMoves": 65,
+        "bestPushes": 14
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2789",
+      "title": "Level 27",
+      "sourceUrl": "https://www.letslogic.com/level/2789",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7711117",
+        "7710417",
+        "1110011",
+        "1033001",
+        "1000001",
+        "1131011",
+        "7142417",
+        "7111117"
+      ],
+      "width": 7,
+      "height": 8,
+      "records": {
+        "bestMoves": 88,
+        "bestPushes": 21
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2790",
+      "title": "Level 28",
+      "sourceUrl": "https://www.letslogic.com/level/2790",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "77111117",
+        "77100017",
+        "11131011",
+        "10032301",
+        "10100001",
+        "14440111",
+        "11111177"
+      ],
+      "width": 8,
+      "height": 7,
+      "records": {
+        "bestMoves": 60,
+        "bestPushes": 18
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2791",
+      "title": "Level 29",
+      "sourceUrl": "https://www.letslogic.com/level/2791",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "1111117777",
+        "1000017777",
+        "1004311111",
+        "1156300001",
+        "7104310001",
+        "7110011111",
+        "7711117777"
+      ],
+      "width": 10,
+      "height": 7,
+      "records": {
+        "bestMoves": 82,
+        "bestPushes": 31
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2792",
+      "title": "Level 30",
+      "sourceUrl": "https://www.letslogic.com/level/2792",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "71111111",
+        "11040001",
+        "10353101",
+        "10120001",
+        "10040111",
+        "11111177"
+      ],
+      "width": 8,
+      "height": 6,
+      "records": {
+        "bestMoves": 81,
+        "bestPushes": 11
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2793",
+      "title": "Level 31",
+      "sourceUrl": "https://www.letslogic.com/level/2793",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "711111117",
+        "114444211",
+        "100301301",
+        "100300301",
+        "100110001",
+        "111111111"
+      ],
+      "width": 9,
+      "height": 6,
+      "records": {
+        "bestMoves": 73,
+        "bestPushes": 22
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2794",
+      "title": "Level 32",
+      "sourceUrl": "https://www.letslogic.com/level/2794",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7771111",
+        "1111021",
+        "1003301",
+        "1040301",
+        "1144011",
+        "7111117"
+      ],
+      "width": 7,
+      "height": 6,
+      "records": {
+        "bestMoves": 38,
+        "bestPushes": 12
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2795",
+      "title": "Level 33",
+      "sourceUrl": "https://www.letslogic.com/level/2795",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "11111111",
+        "10424001",
+        "10303001",
+        "11515111",
+        "10000017",
+        "10000017",
+        "10011117",
+        "11117777"
+      ],
+      "width": 8,
+      "height": 8,
+      "records": {
+        "bestMoves": 70,
+        "bestPushes": 16
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2796",
+      "title": "Level 34",
+      "sourceUrl": "https://www.letslogic.com/level/2796",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "11111117",
+        "10400017",
+        "10034417",
+        "11135111",
+        "10320001",
+        "10000001",
+        "11111111"
+      ],
+      "width": 8,
+      "height": 7,
+      "records": {
+        "bestMoves": 81,
+        "bestPushes": 27
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2797",
+      "title": "Level 35",
+      "sourceUrl": "https://www.letslogic.com/level/2797",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7711117",
+        "1110017",
+        "1000011",
+        "1010441",
+        "1033321",
+        "1110101",
+        "7710041",
+        "7711111"
+      ],
+      "width": 7,
+      "height": 8,
+      "records": {
+        "bestMoves": 73,
+        "bestPushes": 19
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2798",
+      "title": "Level 36",
+      "sourceUrl": "https://www.letslogic.com/level/2798",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7711111",
+        "1110001",
+        "1033321",
+        "1444011",
+        "1000017",
+        "1111117"
+      ],
+      "width": 7,
+      "height": 6,
+      "records": {
+        "bestMoves": 64,
+        "bestPushes": 16
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2799",
+      "title": "Level 37",
+      "sourceUrl": "https://www.letslogic.com/level/2799",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7711111",
+        "7110001",
+        "7102001",
+        "1103011",
+        "1035017",
+        "1014017",
+        "1004117",
+        "1111177"
+      ],
+      "width": 7,
+      "height": 8,
+      "records": {
+        "bestMoves": 81,
+        "bestPushes": 25
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2800",
+      "title": "Level 38",
+      "sourceUrl": "https://www.letslogic.com/level/2800",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "77111177",
+        "77100177",
+        "11130117",
+        "10030017",
+        "12154011",
+        "10054001",
+        "11100001",
+        "77111111"
+      ],
+      "width": 8,
+      "height": 8,
+      "records": {
+        "bestMoves": 82,
+        "bestPushes": 20
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2801",
+      "title": "Level 39",
+      "sourceUrl": "https://www.letslogic.com/level/2801",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "777711111",
+        "771112001",
+        "771403041",
+        "771003011",
+        "711101117",
+        "110300177",
+        "100000177",
+        "140011177",
+        "111117777"
+      ],
+      "width": 9,
+      "height": 9,
+      "records": {
+        "bestMoves": 105,
+        "bestPushes": 43
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2802",
+      "title": "Level 40",
+      "sourceUrl": "https://www.letslogic.com/level/2802",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "111177",
+        "100117",
+        "124017",
+        "144311",
+        "103301",
+        "100001",
+        "111111"
+      ],
+      "width": 6,
+      "height": 7,
+      "records": {
+        "bestMoves": 75,
+        "bestPushes": 18
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2803",
+      "title": "Level 41",
+      "sourceUrl": "https://www.letslogic.com/level/2803",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "77111177",
+        "77100111",
+        "11104001",
+        "12333001",
+        "10001401",
+        "11140011",
+        "77111117"
+      ],
+      "width": 8,
+      "height": 7,
+      "records": {
+        "bestMoves": 65,
+        "bestPushes": 17
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2804",
+      "title": "Level 42",
+      "sourceUrl": "https://www.letslogic.com/level/2804",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "71111777",
+        "71001777",
+        "71001111",
+        "71044501",
+        "11033201",
+        "10001111",
+        "10001777",
+        "11111777"
+      ],
+      "width": 8,
+      "height": 8,
+      "records": {
+        "bestMoves": 92,
+        "bestPushes": 32
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2805",
+      "title": "Level 43",
+      "sourceUrl": "https://www.letslogic.com/level/2805",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "111117777",
+        "100011177",
+        "100430111",
+        "110410301",
+        "710410321",
+        "711400301",
+        "771001111",
+        "771111777"
+      ],
+      "width": 9,
+      "height": 8,
+      "records": {
+        "bestMoves": 115,
+        "bestPushes": 24
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2806",
+      "title": "Level 44",
+      "sourceUrl": "https://www.letslogic.com/level/2806",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "111177777",
+        "100111117",
+        "100002011",
+        "104543501",
+        "110013001",
+        "711000111",
+        "771111177"
+      ],
+      "width": 9,
+      "height": 7,
+      "records": {
+        "bestMoves": 115,
+        "bestPushes": 23
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2807",
+      "title": "Level 45",
+      "sourceUrl": "https://www.letslogic.com/level/2807",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "777711117",
+        "111110017",
+        "100044311",
+        "103210301",
+        "113440001",
+        "710011001",
+        "711111111"
+      ],
+      "width": 9,
+      "height": 7,
+      "records": {
+        "bestMoves": 96,
+        "bestPushes": 22
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2808",
+      "title": "Level 46",
+      "sourceUrl": "https://www.letslogic.com/level/2808",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "7111117",
+        "7100017",
+        "7101311",
+        "1144201",
+        "1054301",
+        "1010311",
+        "1000017",
+        "1111117"
+      ],
+      "width": 7,
+      "height": 8,
+      "records": {
+        "bestMoves": 103,
+        "bestPushes": 19
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2809",
+      "title": "Level 47",
+      "sourceUrl": "https://www.letslogic.com/level/2809",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "111777777",
+        "141111177",
+        "144400177",
+        "101010111",
+        "100033021",
+        "111003301",
+        "771110001",
+        "777711111"
+      ],
+      "width": 9,
+      "height": 8,
+      "records": {
+        "bestMoves": 143,
+        "bestPushes": 36
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2810",
+      "title": "Level 48",
+      "sourceUrl": "https://www.letslogic.com/level/2810",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "711111111",
+        "710011041",
+        "110003001",
+        "100313041",
+        "100012011",
+        "140110017",
+        "111111117"
+      ],
+      "width": 9,
+      "height": 7,
+      "records": {
+        "bestMoves": 106,
+        "bestPushes": 43
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2811",
+      "title": "Level 49",
+      "sourceUrl": "https://www.letslogic.com/level/2811",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "71111177",
+        "71000177",
+        "11000111",
+        "10333301",
+        "10444401",
+        "11020111",
+        "71111177"
+      ],
+      "width": 8,
+      "height": 7,
+      "records": {
+        "bestMoves": 59,
+        "bestPushes": 18
+      }
+    },
+    {
+      "source": "letslogic",
+      "collectionId": "39",
+      "levelId": "2812",
+      "title": "Level 50",
+      "sourceUrl": "https://www.letslogic.com/level/2812",
+      "fetchedAt": "2026-03-29T05:55:01.555Z",
+      "rawMap": [
+        "111111117",
+        "144024417",
+        "100333017",
+        "111101111",
+        "100000001",
+        "100000301",
+        "100111111",
+        "111177777"
+      ],
+      "width": 9,
+      "height": 8,
+      "records": {
+        "bestMoves": 152,
+        "bestPushes": 63
+      }
+    }
+  ]
+}

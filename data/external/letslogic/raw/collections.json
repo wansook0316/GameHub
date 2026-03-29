@@ -1,0 +1,4916 @@
+[
+  {
+    "id": 888,
+    "title": "00XIAN",
+    "author": "XIAN",
+    "description": null,
+    "levels": 148
+  },
+  {
+    "id": 911,
+    "title": "0YZCS",
+    "author": "油纸成伞",
+    "description": "",
+    "levels": 2
+  },
+  {
+    "id": 588,
+    "title": "1",
+    "author": "ztc",
+    "description": "",
+    "levels": 0
+  },
+  {
+    "id": 998,
+    "title": "1 box",
+    "author": "Double2048",
+    "description": "My levels with 1 box",
+    "levels": 6
+  },
+  {
+    "id": 645,
+    "title": "1,000,001 candlelights",
+    "author": "A1master",
+    "description": "In 1989 I played Sokoban for the first time. And in 2012 for the second :)",
+    "levels": 100
+  },
+  {
+    "id": 650,
+    "title": "1,000,002 candlelights",
+    "author": "A1master",
+    "description": "",
+    "levels": 28
+  },
+  {
+    "id": 124,
+    "title": "100 Boxes",
+    "author": "François Marques",
+    "description": "This collection includes 10 small levels of 10 packages each. It is intended for the expert who has a few (many) hours in front of them.   ",
+    "levels": 10
+  },
+  {
+    "id": 125,
+    "title": "100,000 moves only",
+    "author": "Vipul Patel",
+    "description": "Goal is to solve the levels with maximum 100,000 moves.   ",
+    "levels": 10
+  },
+  {
+    "id": 54,
+    "title": "12 Blocks",
+    "author": "xbluejimx",
+    "description": "",
+    "levels": 25
+  },
+  {
+    "id": 925,
+    "title": "1sokogood",
+    "author": "湘江",
+    "description": "",
+    "levels": 17
+  },
+  {
+    "id": 999,
+    "title": "2 boxes",
+    "author": "Double2048",
+    "description": null,
+    "levels": 10
+  },
+  {
+    "id": 467,
+    "title": "23x11",
+    "author": "Carlos Montiers",
+    "description": "Three puzzles of 23x11",
+    "levels": 3
+  },
+  {
+    "id": 964,
+    "title": "25 etudes romantiques oubliees",
+    "author": "Přemysl Zíka",
+    "description": "",
+    "levels": 25
+  },
+  {
+    "id": 1000,
+    "title": "3 boxes",
+    "author": "Double2048",
+    "description": "",
+    "levels": 4
+  },
+  {
+    "id": 1001,
+    "title": "4 boxes",
+    "author": "Double2048",
+    "description": null,
+    "levels": 2
+  },
+  {
+    "id": 290,
+    "title": "4:55 am",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 36
+  },
+  {
+    "id": 646,
+    "title": "4REC",
+    "author": "xbluejimx",
+    "description": "",
+    "levels": 30
+  },
+  {
+    "id": 1009,
+    "title": "4x4s",
+    "author": "Double2048",
+    "description": "4x4 (not including walls)",
+    "levels": 11
+  },
+  {
+    "id": 1010,
+    "title": "4x5s",
+    "author": "Double2048",
+    "description": null,
+    "levels": 3
+  },
+  {
+    "id": 1019,
+    "title": "4xN Fibo-Likes",
+    "author": "Double2048",
+    "description": "",
+    "levels": 6
+  },
+  {
+    "id": 996,
+    "title": "5 boxes",
+    "author": "Double2048",
+    "description": "My levels with 5 boxes",
+    "levels": 3
+  },
+  {
+    "id": 1003,
+    "title": "6 boxes",
+    "author": "Double2048",
+    "description": null,
+    "levels": 1
+  },
+  {
+    "id": 306,
+    "title": "696",
+    "author": "Dries de Clercq",
+    "description": "   ",
+    "levels": 696
+  },
+  {
+    "id": 105,
+    "title": "81",
+    "author": "Thomas Reinke",
+    "description": "25 fairly easy levels.   ",
+    "levels": 25
+  },
+  {
+    "id": 614,
+    "title": "90,000 Moves Only",
+    "author": "MikeArcher",
+    "description": "",
+    "levels": 3
+  },
+  {
+    "id": 718,
+    "title": "92017135（群内关卡）",
+    "author": "shamying、西北飞狐、裳不起、油纸成伞、liuyi、时落",
+    "description": "",
+    "levels": 55
+  },
+  {
+    "id": 100,
+    "title": "A.K.K. Informatika",
+    "author": "Péter Asztalos",
+    "description": "These levels were created by Péter Asztalos, Budapest, Hungary   ",
+    "levels": 32
+  },
+  {
+    "id": 826,
+    "title": "ABHT 01",
+    "author": "Archanfel",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 829,
+    "title": "ABHT 02",
+    "author": "Archanfel",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 843,
+    "title": "ABHT 03",
+    "author": "Archanfel",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 938,
+    "title": "ABHT 04",
+    "author": "Archanfel",
+    "description": null,
+    "levels": 98
+  },
+  {
+    "id": 893,
+    "title": "AC 2021/22",
+    "author": "AndrejCerjak",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 919,
+    "title": "AC 2023",
+    "author": "AndrejCerjak",
+    "description": "",
+    "levels": 77
+  },
+  {
+    "id": 943,
+    "title": "AC 2024-26",
+    "author": "AndrejCerjak",
+    "description": "",
+    "levels": 145
+  },
+  {
+    "id": 678,
+    "title": "AC Diamonds",
+    "author": "Andrej Cerjak",
+    "description": "This small collection starts with easy puzzles (first eleven) continues with more challenging ones in the second half with those try to avoid \"deadlocks\", especially \"closed diagonals\" that can occur due to a limited space some hints and methods of solving those challenging puzzles are described in collection \"AC_Diamonds_Training\".",
+    "levels": 21
+  },
+  {
+    "id": 677,
+    "title": "AC Easy",
+    "author": "Andrej Cerjak",
+    "description": "",
+    "levels": 20
+  },
+  {
+    "id": 680,
+    "title": "AC Passing",
+    "author": "Andrej Cerjak",
+    "description": "",
+    "levels": 15
+  },
+  {
+    "id": 679,
+    "title": "AC Selected",
+    "author": "Andrej Cerjak",
+    "description": "This collection is as its name suggests the selection of my best sokoban puzzles. The puzzles have been created during a long period of time, some of them more than 15 years ago. Many puzzles almost got lost (some others did), after creating them I forgot about them and rediscovered some of them much later only by chance. In order not to get lost something I enjoyed doing from time to time many years, I finally decided to make this effort of making final arrangements and publish them. So here they are, I hope You enjoy solving them :-)Puzzles are arranged from easier to more challenging, with some exception - obviously the last one, which is probabli not the most difficult one, but it certainly requires the largest number of moves (approx. 15k moves of which 5k pushes) Very easy can be considered also puzzles 13 & 14 (Butterflies 1&2), while Butterfly 3 requires a little bit more solving effort. Some good puzzles are already a part of my other collections, my personal favourite would be number 1 of my AC_Diamonds collection.",
+    "levels": 46
+  },
+  {
+    "id": 682,
+    "title": "AC Smileys 1",
+    "author": "Andrej Cerjak",
+    "description": "A small collection in the shape of Smileys, arranged from very easy to not so easy, the harder ones probably require a little imagination to see the Smileys, on the other hand, those are more interesting to solve  ;-)",
+    "levels": 21
+  },
+  {
+    "id": 688,
+    "title": "AC Smileys 2",
+    "author": "Andrej Cerjak",
+    "description": "",
+    "levels": 106
+  },
+  {
+    "id": 689,
+    "title": "AC Smileys 3",
+    "author": "Andrej Cerjak",
+    "description": "",
+    "levels": 202
+  },
+  {
+    "id": 891,
+    "title": "AC Smileys 4",
+    "author": "Andrej Cerjak",
+    "description": "A collection created 2017, all levels have the same frame as my previous Smileys coll. Starts with intermediate difficulty, at the end some challenging",
+    "levels": 151
+  },
+  {
+    "id": 903,
+    "title": "Advanced",
+    "author": "SLTCPE",
+    "description": null,
+    "levels": 10
+  },
+  {
+    "id": 601,
+    "title": "Aeternus",
+    "author": "Razorflame",
+    "description": "A special level set that contains the largest level I have ever made, taking me over 10 hours to build, and even longer to test.",
+    "levels": 1
+  },
+  {
+    "id": 1007,
+    "title": "Aigonan",
+    "author": "Jk47",
+    "description": "",
+    "levels": 3
+  },
+  {
+    "id": 502,
+    "title": "Alakina",
+    "author": "Eric F. Tchong",
+    "description": "Dedicated to my Granddaughter Alakina.",
+    "levels": 15
+  },
+  {
+    "id": 436,
+    "title": "Albe",
+    "author": "Alberto Borella",
+    "description": "",
+    "levels": 80
+  },
+  {
+    "id": 76,
+    "title": "Alberto",
+    "author": "Alberto García",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 126,
+    "title": "Alberto García 1-1",
+    "author": "Alberto García",
+    "description": "Levels created by Alberto García. Enjoy these beutiful levels created in several categories, Easy, Middle, Hard and Extra Hard (With many steps...) About me: I'm a boy of 18 years-old. Comments Are Welcome: Feel free to contact me for suggestions or anything regarding my levels using the e-mail provided below. Thank You for playing.  Enjoy It....!!!!!!   ",
+    "levels": 50
+  },
+  {
+    "id": 127,
+    "title": "Alberto García 1-2",
+    "author": "Alberto García",
+    "description": "Enjoy these beutiful levels created in several categories, Easy, Middle, Hard and Extra Hard (With many steps...) About me: I'm a boy of 18 years-old. Comments Are Welcome: Feel free to contact me for suggestions or anything regarding my levels using the e-mail provided below. Thank You for playing.  Enjoy It....!!!!!!   ",
+    "levels": 49
+  },
+  {
+    "id": 128,
+    "title": "Alberto García 1-3",
+    "author": "Alberto García",
+    "description": "Enjoy these beutiful levels created in several categories, Easy, Middle, Hard and Extra Hard (With many steps...) About me: I'm a boy of 18 years-old. Comments Are Welcome: Feel free to contact me for suggestions or anything regarding my levels using the e-mail provided below. Thank You for playing.  Enjoy It....!!!!!!   ",
+    "levels": 50
+  },
+  {
+    "id": 556,
+    "title": "Alberto Garcia Arranged",
+    "author": "Alberto García & Spiros Mantzoukis",
+    "description": "This set contains 245 remodel levels. The originals were made by Alberto García and the remodels by Spiros Mantzoukis.",
+    "levels": 245
+  },
+  {
+    "id": 129,
+    "title": "Alberto García Best 4 U",
+    "author": "Alberto García",
+    "description": "Enjoy these beutiful levels created in several categories, Easy, Middle, Hard and Extra Hard (With many steps...) About me: I'm a boy of 18 years-old. Comments Are Welcome: Feel free to contact me for suggestions or anything regarding my levels using the e-mail provided below. Thank You for playing.  Enjoy It....!!!!!!   ",
+    "levels": 50
+  },
+  {
+    "id": 230,
+    "title": "Alberto García Plus 2",
+    "author": "Alberto García",
+    "description": "",
+    "levels": 199
+  },
+  {
+    "id": 508,
+    "title": "Alberto Garcia remixed",
+    "author": "Jordi Doménech",
+    "description": "In a few months, between June and December 2002, Alberto Garcia published\\r\\n1000 puzzles, distributed in several collections. Alberto was a student\\r\\nof 18 years old. All of puzzles are very simple and easy, but there are \\r\\nsome good ideas. I\\'ve remodeled some puzzles, and I have ordered according \\r\\nto increasing difficulty, although none of them exceeds the medium difficulty,\\r\\ntypical of the Thinking Rabbit puzzles. I am sure that in this \\\"remixed\\\" set,\\r\\nSokoban fans will discover a new Alberto Garcia. - J.D.\\r\\n\\r\\n\\r\\nThese levels are copyright (c) by Alberto Garcia and Jordi Doménech and may\\r\\nbe freely distributed for non-commercial use provided they remain unchanged,\\r\\ncredited with the author\\'s name, and provided the author is notified.\\r\\n\\r\\nThis collection was downloaded from:\\r\\n\\\"Sokoban. The beautiful world of remodels\\\"\\r\\nhttp://sokoban-jd.blogspot.com/",
+    "levels": 90
+  },
+  {
+    "id": 562,
+    "title": "Alberto Multipack",
+    "author": "Alberto García",
+    "description": "The multipack contains collections by Alberto García: Boxes, Bonus, SokoBoxes, The best 4U, Sokomania, Fantasy; with removed duplicates, which were already on the site.",
+    "levels": 247
+  },
+  {
+    "id": 112,
+    "title": "Albizia",
+    "author": "Thomas Reinke",
+    "description": "Handmade levels. Feel free to comment.",
+    "levels": 25
+  },
+  {
+    "id": 501,
+    "title": "Alejandro Sol",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 13
+  },
+  {
+    "id": 924,
+    "title": "All But One",
+    "author": "qualskalf",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 460,
+    "title": "All remodels",
+    "author": "Zhenying",
+    "description": "zhenying - All remodels\r\nEmail: jd_sokoban@abelmartin.com\r\nDate: March 2013\r\n\r\nCollection of the remodels of zhenying, collected by Jordi Domenech.\r\n\r\nThis collection was downloaded from: \"Sokoban. The beautiful world of remodels\"\r\n\r\nhttp://sokoban-jd.blogspot.com/\r\n\r\nThese levels are copyright (c) by zhenying and the authors of each puzzle and may be freely distributed for non-commercial use provided they remain unchanged, credited with the author\\'s name, and provided the author is notified.",
+    "levels": 179
+  },
+  {
+    "id": 954,
+    "title": "Alonsodel Arte Collection",
+    "author": "Alonsodel Arte",
+    "description": "",
+    "levels": 223
+  },
+  {
+    "id": 209,
+    "title": "Alphabet Soup",
+    "author": "Michael C Falk",
+    "description": "26 very simple levels using the alphabet as a guide.   ",
+    "levels": 26
+  },
+  {
+    "id": 951,
+    "title": "AmiAmi Collection",
+    "author": "AmiAmi",
+    "description": "copied from http://www.game-sokoban.com/index.php?mode=ucollection&cid=433",
+    "levels": 80
+  },
+  {
+    "id": 37,
+    "title": "Anomaly 1",
+    "author": "Thomas Reinke",
+    "description": "30 small levels.",
+    "levels": 30
+  },
+  {
+    "id": 38,
+    "title": "Anomaly 2",
+    "author": "Thomas Reinke",
+    "description": "30 smallish levels, arranged in rough order of difficulty. All have some sort of pattern to them.",
+    "levels": 30
+  },
+  {
+    "id": 289,
+    "title": "Anomaly 3",
+    "author": "Thomas Reinke",
+    "description": "Another installment of my Anomaly series. This one contains 50 levels of between 4-6 boxes. I tried to arrange each puzzle so that the goals and boxes had some form of symmetry, while also maintaining difficulty. This set is much harder than the previous ones in the anomaly series. Enjoy!   ",
+    "levels": 50
+  },
+  {
+    "id": 463,
+    "title": "Armada Collection 1",
+    "author": "Milutin Negovanovic",
+    "description": "Armada collection by Milutin Negovanovic\\r\\n  ",
+    "levels": 9
+  },
+  {
+    "id": 424,
+    "title": "Arrangements",
+    "author": "Marcus Palstra",
+    "description": "Set: Marcus Palstra arrangements;;amp;;#x0A;\\r\\nRemarks:\\r\\n- The remodels notation (a, b, c...) is given by the authors of the remodels\\r\\n- The \\\"Comment\\\" belong to the authors of the remodels\\r\\n\\r\\nThese levels are copyright (c) by the authors of each puzzle and may be \\r\\nfreely distributed for non-commercial use provided they remain unchanged,\\r\\ncredited with the author\\'s name, and provided the author is notified.\\r\\n\\r\\nThis collection was downloaded from:\\r\\n\\\"Sokoban. The beautiful world of remodels\\\"\\r\\nhttp://sokoban-jd.blogspot.com/",
+    "levels": 76
+  },
+  {
+    "id": 70,
+    "title": "Aruba 01",
+    "author": "Eric F. Tchong",
+    "description": "My first set from Aruba. Easy kids stuff. Lowest moves or pushes makes it still interesting.",
+    "levels": 10
+  },
+  {
+    "id": 121,
+    "title": "Aruba 02",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 12
+  },
+  {
+    "id": 120,
+    "title": "Aruba 03",
+    "author": "Eric F. Tchong",
+    "description": "Serie no.3 Between all those very difficult ones I start with easy to diffcult. Thanks for giving Aruba a way to express himself.   ",
+    "levels": 46
+  },
+  {
+    "id": 123,
+    "title": "Aruba 04",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 40
+  },
+  {
+    "id": 131,
+    "title": "Aruba 05",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 47
+  },
+  {
+    "id": 132,
+    "title": "Aruba 06",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 40
+  },
+  {
+    "id": 133,
+    "title": "Aruba 07",
+    "author": "Eric F. Tchong",
+    "description": "Lucky set no.7",
+    "levels": 40
+  },
+  {
+    "id": 134,
+    "title": "Aruba 08",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 40
+  },
+  {
+    "id": 135,
+    "title": "Aruba 09",
+    "author": "Eric F. Tchong",
+    "description": "Series no. 9 I'm getting a lot of good reactions on my series.   ",
+    "levels": 40
+  },
+  {
+    "id": 468,
+    "title": "Aruba 10",
+    "author": "Eric F. Tchong",
+    "description": "The last one of Aruba series 100 levels.",
+    "levels": 100
+  },
+  {
+    "id": 69,
+    "title": "Atlas 01",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 119,
+    "title": "Atlas 02",
+    "author": "Eric F. Tchong",
+    "description": "Second level of my atlas series.",
+    "levels": 100
+  },
+  {
+    "id": 122,
+    "title": "Atlas 03",
+    "author": "Eric F. Tchong",
+    "description": "After a fine 3 weeks vacation in Holland I hereby present you my new atlas03 series. I hope you enjoy these levels as much as I do when developing them and tell me if you did like them.   ",
+    "levels": 100
+  },
+  {
+    "id": 136,
+    "title": "Atlas 04",
+    "author": "Eric F. Tchong",
+    "description": "Here we go again atlas no.4 Enjoy and tell me how U like it...   ",
+    "levels": 100
+  },
+  {
+    "id": 137,
+    "title": "Atlas 05",
+    "author": "Eric F. Tchong",
+    "description": "With love from Aruba!!!   ",
+    "levels": 100
+  },
+  {
+    "id": 138,
+    "title": "Atlas 06",
+    "author": "Eric F. Tchong",
+    "description": "My christmas present 2006. Enjoy.   ",
+    "levels": 100
+  },
+  {
+    "id": 139,
+    "title": "Atlas 07",
+    "author": "Eric F. Tchong",
+    "description": "100 new levels for 2007. Enjoy.   ",
+    "levels": 100
+  },
+  {
+    "id": 140,
+    "title": "Atlas 08",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 141,
+    "title": "Atlas 09",
+    "author": "Eric F. Tchong",
+    "description": "The Atlas 09 collection.",
+    "levels": 101
+  },
+  {
+    "id": 142,
+    "title": "Atlas 10",
+    "author": "Eric F. Tchong",
+    "description": "Atlas 10 is the last one of the atlas series. Enjoy and give me your comments on these levels.   ",
+    "levels": 100
+  },
+  {
+    "id": 85,
+    "title": "Attrition 01",
+    "author": "Razorflame",
+    "description": "30 levels that I made by hand, including a variety of 30 different levels.",
+    "levels": 30
+  },
+  {
+    "id": 86,
+    "title": "Attrition 02",
+    "author": "Razorflame",
+    "description": "These levels are getting harder for me to solve. In fact, I was unable to solve most of the levels after Level 10, however, I did use a solver to make sure that they were solvable.  This level collection is the 2nd part of my Attrition level set.  Hope you enjoy them!  Please leave me comments at my email address.  Thanks!",
+    "levels": 30
+  },
+  {
+    "id": 519,
+    "title": "Attrition 03",
+    "author": "Razorflame",
+    "description": "My third set of hand-made levels.  These levels include some of my best hand-made levels to date, and are designed with the design and difficulty of each puzzle in mind.",
+    "levels": 100
+  },
+  {
+    "id": 594,
+    "title": "Attrition 04",
+    "author": "Razorflame",
+    "description": "My fourth set of hand-made levels.  All levels are made with the attention to level design and difficulty in mind.",
+    "levels": 30
+  },
+  {
+    "id": 665,
+    "title": "Attrition 05",
+    "author": "Razorflame",
+    "description": "My fifth set of handmade levels.  All levels are made with the attention to level design and difficulty in mind.",
+    "levels": 1
+  },
+  {
+    "id": 953,
+    "title": "Auxial Collection",
+    "author": "auxial",
+    "description": "copied from http://www.game-sokoban.com/index.php?mode=ucollection&cid=318",
+    "levels": 163
+  },
+  {
+    "id": 480,
+    "title": "Avala",
+    "author": "Milutin Negovanovic",
+    "description": "Avala collection by Milutin Negovanovic\\r\\n  ",
+    "levels": 18
+  },
+  {
+    "id": 913,
+    "title": "Average Levels",
+    "author": "RIBOYO",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 291,
+    "title": "Ay Carumba",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 16
+  },
+  {
+    "id": 469,
+    "title": "Back to origins",
+    "author": "Tolle",
+    "description": "Classic-type levels.That means that goals are not randomly placed all\\r\\nover the screen, unlike most of the other creators do.Everyone who\\r\\nplayed classic 50 levels know what I mean by that.It contains only 3\\r\\nlevels because I want to know what do you think about them and should\\r\\nI create more.Please tell me what do you think.Thanks\\r\\n  ",
+    "levels": 3
+  },
+  {
+    "id": 434,
+    "title": "Banja Koviljaca",
+    "author": "Zivojin Trifunovic",
+    "description": "Banja Koviljaca by Zivojin Trifunovic\\r\\n  ",
+    "levels": 25
+  },
+  {
+    "id": 143,
+    "title": "Barona",
+    "author": "Stanislav Kanev",
+    "description": "A set of 14 levels so far that explore the limits of 12x12 square. The levels are not hard at all. However I am staying open to any suggestions and/or improvements that might help make the level more interesting and/or difficult!!    ",
+    "levels": 14
+  },
+  {
+    "id": 840,
+    "title": "beear",
+    "author": "Milan",
+    "description": "",
+    "levels": 199
+  },
+  {
+    "id": 34,
+    "title": "Beijing Olympics",
+    "author": "Eduardo Santos",
+    "description": "",
+    "levels": 35
+  },
+  {
+    "id": 497,
+    "title": "Big Ben",
+    "author": "Milan Vukosavljevic",
+    "description": "Big Ben levels\\r\\n  ",
+    "levels": 24
+  },
+  {
+    "id": 878,
+    "title": "Big World",
+    "author": "wcgbg",
+    "description": "Each level has a huge map. They are not designed for pure human players. You probably need some automation tools to solve them.",
+    "levels": 6
+  },
+  {
+    "id": 561,
+    "title": "Birthday",
+    "author": "Alberto García",
+    "description": "",
+    "levels": 200
+  },
+  {
+    "id": 55,
+    "title": "Blazz 01",
+    "author": "Blaz Nikolic",
+    "description": "Hope you will enjoy playing my levels.",
+    "levels": 18
+  },
+  {
+    "id": 87,
+    "title": "Blazz 02",
+    "author": "Blaz Nikolic",
+    "description": "My 2nd level set :)",
+    "levels": 17
+  },
+  {
+    "id": 307,
+    "title": "Blocks",
+    "author": "Dries de Clercq",
+    "description": "   ",
+    "levels": 11
+  },
+  {
+    "id": 931,
+    "title": "bob's levels",
+    "author": "theorphanmake",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 437,
+    "title": "Bonus",
+    "author": "François Marques",
+    "description": "Set:       Bonus",
+    "levels": 26
+  },
+  {
+    "id": 292,
+    "title": "Boring",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 35
+  },
+  {
+    "id": 988,
+    "title": "boring_1",
+    "author": "anian",
+    "description": null,
+    "levels": 1
+  },
+  {
+    "id": 9,
+    "title": "Boxxle 01",
+    "author": "Thinking Rabbit",
+    "description": "Levels from the Game Boy.",
+    "levels": 108
+  },
+  {
+    "id": 10,
+    "title": "Boxxle 02",
+    "author": "Thinking Rabbit",
+    "description": "Levels from the Game Boy.",
+    "levels": 120
+  },
+  {
+    "id": 520,
+    "title": "Brainsport",
+    "author": "Ian Hammond",
+    "description": "Easy Level From Brainsport, Sokoban Clone or was that Brainstorm, I forgot the other levels if anyone remembers the orginals please email me.",
+    "levels": 1
+  },
+  {
+    "id": 860,
+    "title": "Bruna Maria",
+    "author": "Jorge Gloria",
+    "description": "Very easy levels, just for a bit fun.",
+    "levels": 61
+  },
+  {
+    "id": 276,
+    "title": "Bruno Druille",
+    "author": "Bruno Druille",
+    "description": "",
+    "levels": 29
+  },
+  {
+    "id": 196,
+    "title": "Bugs 509 collection",
+    "author": "Buddy Casamis",
+    "description": "Hello to all Sokoban Lovers.I'm an avid player of this mind games.to date I have more than 8,000 levels all with solutions.It's like a medicine whenever I solve some levels with much difficulty.It took me sometimes, days before I solve it.If your interested in obtaining solutions to some levels you can e-mail me together with a copy of the levels you want to be solve.I would recommend to use the ysokoban program because it is much easier to use and besides less tiring for your hands because all you need to use is your mouse keys just click the box and the destination and presto! it will go there to the shortest possible route.besides you will be able to save your solutions and go back to it in case you are wondering how you will be able to solve it.I have gone also to some sokoban solutions site but the one that I'm most interested to solve are not in their database.I even downloaded some sokoban solver program but to my dismay some failed to solve them even those that are easiest.So I make it a challenge that those level which these solver were'nt able to solve.I try to solve it myself.I get the feeling that If I solve some levels which the computer failed to solve.I feel like superior to the computer.So now here's your chance to solve that nagging levels which even in your sleep still lingering in your mind.You can contact me at this number 00639054446676  .I will give you my full support 24 hours a day.I even convert levels from other sokoban games into txt or xsb format.Pls specify which format you like to send to you.thank you.     ",
+    "levels": 493
+  },
+  {
+    "id": 197,
+    "title": "Bugs 550 collection",
+    "author": "Buddy Casamis",
+    "description": "Hello to all Sokoban Lovers.I'm an avid player of this mind games.to date I have more than 8,000 levels all with solutions.It's like a medicine whenever I solve some levels with much difficulty.It took me sometimes, days before I solve it.If your interested in obtaining solutions to some levels you can e-mail me together with a copy of the levels you want to be solve.I would recommend to use the ysokoban program because it is much easier to use and besides less tiring for your hands because all you need to use is your mouse keys just click the box and the destination and presto! it will go there to the shortest possible route.besides you will be able to save your solutions and go back to it in case you are wondering how you will be able to solve it.I have gone also to some sokoban solutions site but the one that I'm most interested to solve are not in their database.I even downloaded some sokoban solver program but to my dismay some failed to solve them even those that are easiest.So I make it a challenge that those level which these solver were'nt able to solve.I try to solve it myself.I get the feeling that If I solve some levels which the computer failed to solve.I feel like superior to the computer.So now here's your chance to solve that nagging levels which even in your sleep still lingering in your mind.You can contact me at this number 00639054446676  .I will give you my full support 24 hours a day.I even convert levels from other sokoban games into txt or xsb format.Pls specify which format you like to send to you.thank you.    ",
+    "levels": 507
+  },
+  {
+    "id": 61,
+    "title": "Bugs Collection",
+    "author": "Buddy Casamis",
+    "description": "Bugs collections Enjoy and greetings from Philippines.",
+    "levels": 90
+  },
+  {
+    "id": 193,
+    "title": "Bugs Collection 138",
+    "author": "Buddy Casamis",
+    "description": "Bugs collections Enjoy and greetings from Philippines.   ",
+    "levels": 136
+  },
+  {
+    "id": 190,
+    "title": "Bugs collection 2",
+    "author": "Buddy Casamis",
+    "description": "Bugs collection 2 by Buddy Casamis from Philippines   ",
+    "levels": 98
+  },
+  {
+    "id": 191,
+    "title": "Bugs collection 3",
+    "author": "Buddy Casamis",
+    "description": "Bugs collection 3 by Buddy Casamis from Philippines   ",
+    "levels": 112
+  },
+  {
+    "id": 192,
+    "title": "Bugs Collection 97",
+    "author": "Buddy Casamis",
+    "description": "bugs collections Enjoy and greetings from Philippines.   ",
+    "levels": 93
+  },
+  {
+    "id": 194,
+    "title": "Bugs special collection",
+    "author": "Buddy Casamis",
+    "description": "Hello to all Sokoban Lovers.I'm an avid player of this mind games.to date I have more than 8,000 levels all with solutions.It's like a medicine whenever I solve some levels with much difficulty.It took me sometimes, days before I solve it.If your interested in obtaining solutions to some levels you can e-mail me together with a copy of the levels you want to be solve.I would recommend to use the ysokoban program because it is much easier to use and besides less tiring for your hands because all you need to use is your mouse keys just click the box and the destination and presto! it will go there to the shortest possible route.besides you will be able to save your solutions and go back to it in case you are wondering how you will be able to solve it.I have gone also to some sokoban solutions site but the one that I'm most interested to solve are not in their database.I even downloaded some sokoban solver program but to my dismay some failed to solve them even those that are easiest.So I make it a challenge that those level which these solver were'nt able to solve.I try to solve it myself.I get the feeling that If I solve some levels which the computer failed to solve.I feel like superior to the computer.So now here's your chance to solve that nagging levels which even in your sleep still lingering in your mind.You can contact me at this number 00639054446676  .I will give you my full support 24 hours a day.I even convert levels from other sokoban games into txt or xsb format.Pls specify which format you like to send to you.thank you.   ",
+    "levels": 66
+  },
+  {
+    "id": 195,
+    "title": "Bugs1005 collections",
+    "author": "Buddy Casamis",
+    "description": "Hello to all Sokoban Lovers.I'm an avid player of this mind games.to date I have more than 8,000 levels all with solutions.It's like a medicine whenever I solve some levels with much difficulty.It took me sometimes, days before I solve it.If your interested in obtaining solutions to some levels you can e-mail me together with a copy of the levels you want to be solve.I would recommend to use the ysokoban program because it is much easier to use and besides less tiring for your hands because all you need to use is your mouse keys just click the box and the destination and presto! it will go there to the shortest possible route.besides you will be able to save your solutions and go back to it in case you are wondering how you will be able to solve it.I have gone also to some sokoban solutions site but the one that I'm most interested to solve are not in their database.I even downloaded some sokoban solver program but to my dismay some failed to solve them even those that are easiest.So I make it a challenge that those level which these solver were'nt able to solve.I try to solve it myself.I get the feeling that If I solve some levels which the computer failed to solve.I feel like superior to the computer.So now here's your chance to solve that nagging levels which even in your sleep still lingering in your mind.You can contact me at this number 00639054446676  .I will give you my full support 24 hours a day.I even convert levels from other sokoban games into txt or xsb format.Pls specify which format you like to send to you.thank you.   ",
+    "levels": 995
+  },
+  {
+    "id": 481,
+    "title": "C-Soko",
+    "author": "MB",
+    "description": "C-Soko level collection (Collection license: WTFPL\\r\\n[http://www.wtfpl.net/txt/copying/])\\r\\n  ",
+    "levels": 51
+  },
+  {
+    "id": 823,
+    "title": "Cadushi",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 113
+  },
+  {
+    "id": 107,
+    "title": "Calx",
+    "author": "Thomas Reinke",
+    "description": "Handmade levels. This is a pretty hard level set.   ",
+    "levels": 25
+  },
+  {
+    "id": 93,
+    "title": "Cargo Bay Deluxe",
+    "author": "MVP Software",
+    "description": "",
+    "levels": 60
+  },
+  {
+    "id": 465,
+    "title": "Cer",
+    "author": "Zivojin Trifunovic",
+    "description": "Cer collection by Zivojin Trifunovic\\r\\n  ",
+    "levels": 35
+  },
+  {
+    "id": 293,
+    "title": "Challenge",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 5
+  },
+  {
+    "id": 591,
+    "title": "Chaotic Attrition",
+    "author": "Razorflame",
+    "description": "A set of handmade levels fashioned in my own design, based off of some of the levels found in the pack, Infinity.",
+    "levels": 10
+  },
+  {
+    "id": 707,
+    "title": "Chaotic Catalysts 01",
+    "author": "Razorflame",
+    "description": "A set of hand-made levels based off of the \"Infinity\" level set by Marko Dzekic.  All puzzles are of my own design and have the difficulty and design in mind.",
+    "levels": 13
+  },
+  {
+    "id": 47,
+    "title": "Choriban",
+    "author": "Marti Homs Caussa",
+    "description": "This collection name derives from 'choripan', an spanish word that means 'sandwich of sausage'. This collection includes two subsets called 'chorimalism' (7) and 'susi' (10). The 'chorimalism' subset (that is, minimal levels for Choriban collection) is composed by levels of 2 boxes, and the subcollection called 'susi' is formed by levels of small dimensions, experimenting with different number of boxes, from 2 to 7. The rest of the levels have a small size, normally with 3 boxes. Finally, the last two levels are based in David W. Skinner's 'Microban 60', that I have called 'stack-machines'.",
+    "levels": 59
+  },
+  {
+    "id": 277,
+    "title": "Christian Eggermont",
+    "author": "Christian Eggermont",
+    "description": "",
+    "levels": 5
+  },
+  {
+    "id": 288,
+    "title": "Chrysalis Collection 01",
+    "author": "David Buchweitz",
+    "description": "The 1st collection of 50 puzzles taken from my creations in the members section of letslogic.com - roughly in order of publish date.",
+    "levels": 50
+  },
+  {
+    "id": 321,
+    "title": "Chrysalis Collection 02",
+    "author": "David Buchweitz",
+    "description": "The 2nd collection of 50 puzzles taken from my creations in the members section of letslogic.com - roughly in order of publish date.",
+    "levels": 50
+  },
+  {
+    "id": 323,
+    "title": "Chrysalis Collection 03",
+    "author": "David Buchweitz",
+    "description": "The 3rd collection of 50 puzzles taken from my creations in the members section of letslogic.com - roughly in order of publish date.",
+    "levels": 50
+  },
+  {
+    "id": 403,
+    "title": "Chrysalis Collection 04",
+    "author": "David Buchweitz",
+    "description": "The 4th collection of 50 puzzles taken from my creations in the members section of letslogic.com - roughly in order of publish date.",
+    "levels": 50
+  },
+  {
+    "id": 429,
+    "title": "Chrysalis Collection 05",
+    "author": "David Buchweitz",
+    "description": "The 5th collection of 50 puzzles taken from my creations in the members section of letslogic.com - roughly in order of publish date.",
+    "levels": 50
+  },
+  {
+    "id": 457,
+    "title": "Chrysalis Collection 06",
+    "author": "David Buchweitz",
+    "description": "The 6th collection of 50 puzzles taken from my creations in the members section of letslogic.com - roughly in order of publish date.",
+    "levels": 50
+  },
+  {
+    "id": 487,
+    "title": "Chrysalis Collection 07",
+    "author": "David Buchweitz",
+    "description": "The 7th collection of 50 puzzles taken from my creations in the members section of letslogic.com - roughly in order of publish date.",
+    "levels": 50
+  },
+  {
+    "id": 494,
+    "title": "Chrysalis Collection 08",
+    "author": "David Buchweitz",
+    "description": "The 8th collection of 50 puzzles taken from my creations in the members section of letslogic.com - roughly in order of publish date.",
+    "levels": 50
+  },
+  {
+    "id": 551,
+    "title": "Chrysalis Collection 09",
+    "author": "David Buchweitz",
+    "description": "The 9th collection of 50 puzzles taken from my creations in the members section of letslogic.com - roughly in order of publish date.",
+    "levels": 50
+  },
+  {
+    "id": 640,
+    "title": "Chrysalis Collection 10",
+    "author": "David Buchweitz",
+    "description": "The 10th collection of 50 puzzles taken from my creations in the members section of letslogic.com - roughly in order of publish date.",
+    "levels": 50
+  },
+  {
+    "id": 693,
+    "title": "Chrysalis Collection 11",
+    "author": "David Buchweitz",
+    "description": "Current Pack...",
+    "levels": 20
+  },
+  {
+    "id": 484,
+    "title": "Chrysalis Variations 01",
+    "author": "Jordi Doménech",
+    "description": "Chrysalis variations;;amp;;#x0A;\\r\\nAuthors: David Buchweitz and Jordi Domenech\\r\\nEmail: jd_sokoban@abelmartin.com\\r\\nWebsite:\\r\\n- David Buchweitz:\\r\\nhttp://www.letslogic.com\\r\\n- Jordi Domenech:\\r\\nhttp://www.abelmartin.com/rj/sokoban.html\\r\\nDate: July 2012\\r\\n\\r\\nAuthor\\'s note:\\r\\nDavid Buchweitz has a great ability to create very imaginative structures.\\r\\nAs the structure is the most important thing a puzzle, it is sometimes\\r\\npossible to obtain very good and amazing puzzles. These \\\"variations\\\" are \\r\\nmodifications of some of his puzzles.\\r\\n\\r\\nFor years, David Buchweitz keeps animated his website \\\"Let\\'s Logic\\\"\\r\\n(www.letslogic.com), in which he posted his puzzles in the \\\"Member Puzzles\\\" \\r\\nsection. - J.D.\\r\\n\\r\\n\\r\\nThese levels are copyright (c) by David Buchweitz and Jordi Domenech and may \\r\\nbe freely distributed for non-commercial use provided they remain unchanged, \\r\\ncredited with the author\\'s name, and provided the author is notified.",
+    "levels": 70
+  },
+  {
+    "id": 485,
+    "title": "Chrysalis Variations 02",
+    "author": "Jordi Doménech",
+    "description": "Chrysalis variations 2;;amp;;#x0A;\\r\\nAuthors: David Buchweitz and Jordi Domenech\\r\\nEmail: jd_sokoban@abelmartin.com\\r\\nWebsite:\\r\\n- David Buchweitz:\\r\\nhttp://www.letslogic.com\\r\\n- Jordi Domenech:\\r\\nhttp://www.abelmartin.com/rj/sokoban.html\\r\\nDate: August 2013\\r\\n\\r\\nAuthor\\'s note:\\r\\nDavid Buchweitz has a great ability to create very imaginative structures.\\r\\nAs the structure is the most important thing a puzzle, it is sometimes\\r\\npossible to obtain very good and amazing puzzles. These \\\"variations\\\" are\\r\\nmodifications of some of his puzzles.\\r\\n\\r\\nFor years, David Buchweitz keeps animated his website \\\"Let\\'s Logic\\\"\\r\\n(www.letslogic.com), in which he posted his puzzles in the \\\"Member Puzzles\\\"\\r\\nsection. - J.D.\\r\\n\\r\\nThese levels are copyright (c) by David Buchweitz and Jordi Domenech and may\\r\\nbe freely distributed for non-commercial use provided they remain unchanged,\\r\\ncredited with the author\\'s name, and provided the author is notified.",
+    "levels": 29
+  },
+  {
+    "id": 71,
+    "title": "Chuchubi 01",
+    "author": "Eric F. Tchong",
+    "description": "Chuchubi is a beautiful singing bird from Aruba. This new series in honor of this singing bird. Enjoy!",
+    "levels": 100
+  },
+  {
+    "id": 144,
+    "title": "Chuchubi 02",
+    "author": "Eric F. Tchong",
+    "description": "More chuchubi's. Singing birds from Aruba   ",
+    "levels": 100
+  },
+  {
+    "id": 145,
+    "title": "Chuchubi 03",
+    "author": "Eric F. Tchong",
+    "description": "100 new chuchubi levels to enjoy.   ",
+    "levels": 100
+  },
+  {
+    "id": 146,
+    "title": "Chuchubi 04",
+    "author": "Eric F. Tchong",
+    "description": "Enjoy new 100 levels in chuchubi04 set.   ",
+    "levels": 100
+  },
+  {
+    "id": 147,
+    "title": "Chuchubi 05",
+    "author": "Eric F. Tchong",
+    "description": "100 new levels for the Xmas and New Year season. Enjoy!!!   ",
+    "levels": 100
+  },
+  {
+    "id": 148,
+    "title": "Chuchubi 06",
+    "author": "Eric F. Tchong",
+    "description": "50 new levels. Enjoy!   ",
+    "levels": 50
+  },
+  {
+    "id": 149,
+    "title": "Chuchubi 07",
+    "author": "Eric F. Tchong",
+    "description": "50 new chuchubi levels from Aruba. Enjoy   ",
+    "levels": 50
+  },
+  {
+    "id": 150,
+    "title": "Chuchubi 08",
+    "author": "Eric F. Tchong",
+    "description": "50 new to enjoy   ",
+    "levels": 50
+  },
+  {
+    "id": 151,
+    "title": "Chuchubi 09",
+    "author": "Eric F. Tchong",
+    "description": "New levels for New Year 2010. Enjoy!   ",
+    "levels": 50
+  },
+  {
+    "id": 152,
+    "title": "Chuchubi 10",
+    "author": "Eric F. Tchong",
+    "description": "New 50 chuchubi's from Aruba.   ",
+    "levels": 50
+  },
+  {
+    "id": 153,
+    "title": "Chuchubi 11",
+    "author": "Eric F. Tchong",
+    "description": "Dedicated to Jordi Domenech and remodelers from China, Japan, Europe.",
+    "levels": 50
+  },
+  {
+    "id": 154,
+    "title": "Chuchubi 12",
+    "author": "Eric F. Tchong",
+    "description": "Chuchubi 12 last set for this year. Enjoy.   ",
+    "levels": 50
+  },
+  {
+    "id": 221,
+    "title": "Chuchubi 13",
+    "author": "Eric F. Tchong",
+    "description": "50 new levels for your enjoyment.   ",
+    "levels": 50
+  },
+  {
+    "id": 223,
+    "title": "Chuchubi 14",
+    "author": "Eric F. Tchong",
+    "description": "50 new chuchubi's   ",
+    "levels": 50
+  },
+  {
+    "id": 239,
+    "title": "Chuchubi 15",
+    "author": "Eric F. Tchong",
+    "description": "Last chuchubi level. Happy 2012.   ",
+    "levels": 50
+  },
+  {
+    "id": 294,
+    "title": "Churros-like",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 16
+  },
+  {
+    "id": 947,
+    "title": "Circular Challenge",
+    "author": "Dr Fogh",
+    "description": "I made quite a bit circular levels before, but started seriously making circular levels for a collection april 2019. I decided I needed 50+ levels for the collection and this obviously took a few years.\r\nThe levels are not in chronological order, but arranged with small but not necessarily easiest levels first. And then growing in size and probably mostly also in difficulty.\r\nQuite a few sokoban entusiasts have suggested changes and improvements. I am very thankful for that. Some flaws has been corrected and better levels are the result. Thanks a lot.\r\nMost of the levels have been published at sokoban.dk\r\nDrFogh 2024-01-06",
+    "levels": 50
+  },
+  {
+    "id": 656,
+    "title": "City Life and remodels",
+    "author": "gyjgw and some from zhouxh",
+    "description": "This set contains all before and after levels of the MF8 37th Sokoban Competition level, City Life (城市生活).\r\n\r\nDue to the way it's setup here, it is difficult to write out the entire history  behind it.\r\n\r\nLike all MF8 Sokoban Competition levels, there is a story behind it and all the details that leads up to the creation of the competition level.\r\n\r\nThis set shows all of the levels that was created prior to the competition level  and also those levels created afterward.\r\n\r\nNOTE:  The City Life version used for the 37th MF8 Sokoban Competition is not included in this set.    Please look at the MF8 Sokoban Competition set for that level.",
+    "levels": 3
+  },
+  {
+    "id": 973,
+    "title": "cjcjc",
+    "author": "cjcjc",
+    "description": null,
+    "levels": 6
+  },
+  {
+    "id": 1014,
+    "title": "cjcjc-2x2-10x10",
+    "author": "Matthias Meger and Brian Damgaard",
+    "description": "cjcjc-type puzzles, also called \"zero-space\" puzzles, are a type of Sokoban puzzles created by cjcjc and first introduced on a Chinese Sokoban forum.\r\nFor more information, visit: https://groups.io/g/sokoban/topic/zero_space_puzzles/113333167",
+    "levels": 36
+  },
+  {
+    "id": 879,
+    "title": "Classic",
+    "author": "Jorge Gloria",
+    "description": null,
+    "levels": 81
+  },
+  {
+    "id": 1018,
+    "title": "Classic-Type collection",
+    "author": "TolleDev",
+    "description": "A bunch of levels created in the classic style",
+    "levels": 19
+  },
+  {
+    "id": 295,
+    "title": "Close to solution",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 31
+  },
+  {
+    "id": 833,
+    "title": "Cocktail",
+    "author": "Various Authors",
+    "description": "",
+    "levels": 15
+  },
+  {
+    "id": 857,
+    "title": "Cogumelum",
+    "author": "Jorge Gloria",
+    "description": null,
+    "levels": 4
+  },
+  {
+    "id": 334,
+    "title": "Comet",
+    "author": "Evgeny Grigoriev",
+    "description": "Date of Last Change:   Set:       GRIGoRusha Comet Email:     grigr@yandex.ru Homepage:  http://grigr.narod.ru/   This Sokoban level set is published here with the author's permission.  The level set is distributed in a text format, that can be imported by most of the major Sokoban programs.  For Microsoft Windows Â® we recommend using ;;amp;;quot;Sokoban YASC\", which can be downloaded from: http://sourceforge.net/projects/sokobanyasc/  Enjoy!  SOKOBAN Project         at http://sokobano.de/ Sokoban WIKI            at http://sokobano.de/wiki/   ",
+    "levels": 30
+  },
+  {
+    "id": 617,
+    "title": "Compact Catalysts 01",
+    "author": "Razorflame",
+    "description": "These puzzles are small hand-made puzzles that are made with the design and difficulty in mind.",
+    "levels": 140
+  },
+  {
+    "id": 637,
+    "title": "Compact Catalysts 02",
+    "author": "Razorflame",
+    "description": "These puzzles are small hand-made puzzles that are made with the design and difficulty in mind.",
+    "levels": 205
+  },
+  {
+    "id": 663,
+    "title": "Compact Catalysts 03",
+    "author": "Razorflame",
+    "description": "These puzzles are small hand-made puzzles that are made with the design and difficulty in mind.",
+    "levels": 115
+  },
+  {
+    "id": 937,
+    "title": "Compact Catalysts 04",
+    "author": "Razorflame",
+    "description": "Another set of small hand-made levels.",
+    "levels": 9
+  },
+  {
+    "id": 664,
+    "title": "Compact Chaos 01",
+    "author": "Razorflame",
+    "description": "This pack contains the same kind of levels that can be found in Chaotic Catalysts, only they will be made in the same vein as my Compact Catalyst level sets.\r\n\r\nThese kinds of puzzles always seem to be very interesting to optimize as there always seems to be solutions with fewer moves and pushes found pretty often.\r\n\r\nThat being said, these are all hand-made and are made with the difficulty and fascination in mind.\r\n\r\nEnjoy!",
+    "levels": 21
+  },
+  {
+    "id": 856,
+    "title": "Cookie ",
+    "author": "Jorge Gloria",
+    "description": "",
+    "levels": 11
+  },
+  {
+    "id": 72,
+    "title": "Cosmac 01",
+    "author": "Eric F. Tchong",
+    "description": "Unique series in rememberance of my very first homebuilt COSMAC Elf computer.",
+    "levels": 36
+  },
+  {
+    "id": 155,
+    "title": "Cosmac 02",
+    "author": "Eric F. Tchong",
+    "description": "Here are 100 levels Cosmac2 series, Enjoy.   ",
+    "levels": 100
+  },
+  {
+    "id": 156,
+    "title": "Cosmac 03",
+    "author": "Eric F. Tchong",
+    "description": "Cosmac3: 50 levels.   ",
+    "levels": 50
+  },
+  {
+    "id": 157,
+    "title": "Cosmac 04",
+    "author": "Eric F. Tchong",
+    "description": "Cosmac4: 100 levels.   ",
+    "levels": 100
+  },
+  {
+    "id": 158,
+    "title": "Cosmac 05",
+    "author": "Eric F. Tchong",
+    "description": "Cosmac5: 75 levels.   ",
+    "levels": 75
+  },
+  {
+    "id": 159,
+    "title": "Cosmac 06",
+    "author": "Eric F. Tchong",
+    "description": "New levels from Aruba. Enjoy!!!   ",
+    "levels": 55
+  },
+  {
+    "id": 160,
+    "title": "Cosmac 07",
+    "author": "Eric F. Tchong",
+    "description": "40 new levels from Aruba. Enjoy   ",
+    "levels": 40
+  },
+  {
+    "id": 161,
+    "title": "Cosmac 08",
+    "author": "Eric F. Tchong",
+    "description": "New levels   ",
+    "levels": 61
+  },
+  {
+    "id": 162,
+    "title": "Cosmac 09",
+    "author": "Eric F. Tchong",
+    "description": "Cosmac no.9 50 levels   ",
+    "levels": 50
+  },
+  {
+    "id": 163,
+    "title": "Cosmac 10",
+    "author": "Eric F. Tchong",
+    "description": "Final level of the Cosmac series.   ",
+    "levels": 50
+  },
+  {
+    "id": 164,
+    "title": "Cosmonotes",
+    "author": "Aymeric du Peloux",
+    "description": "Cosmonotes by Aymeric du Peloux   ",
+    "levels": 20
+  },
+  {
+    "id": 284,
+    "title": "Cosmopoly",
+    "author": "Various Authors",
+    "description": "",
+    "levels": 22
+  },
+  {
+    "id": 296,
+    "title": "Couloured Apples",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 15
+  },
+  {
+    "id": 895,
+    "title": "covid",
+    "author": "erim sever",
+    "description": "",
+    "levels": 0
+  },
+  {
+    "id": 1016,
+    "title": "ctcewiwweut",
+    "author": "Double2048",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 64,
+    "title": "Cubes & Tubes",
+    "author": "Doreen & Rainer Kaufmann",
+    "description": "This is our second collection of Sokoban Levels. Have fun playing, D & R.",
+    "levels": 20
+  },
+  {
+    "id": 1002,
+    "title": "Cyclic",
+    "author": "Double2048",
+    "description": null,
+    "levels": 5
+  },
+  {
+    "id": 977,
+    "title": "daji01",
+    "author": "daji2600",
+    "description": "",
+    "levels": 636
+  },
+  {
+    "id": 567,
+    "title": "David W. Skinner Arranged",
+    "author": "David W. Skinner",
+    "description": "Various remodels of David W. Skinner's levels (with duplicates, mostly in Sasquatch remodels, removed).",
+    "levels": 367
+  },
+  {
+    "id": 285,
+    "title": "DD-1",
+    "author": "David Dahlem",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 286,
+    "title": "DD-2",
+    "author": "David Dahlem",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 63,
+    "title": "Demons & Diamonds",
+    "author": "Doreen & Rainer Kaufmann",
+    "description": "This is our first collection of Sokoban levels. The theme Demons & Diamonds is inspired from the vintage Atari game of the same name. Of cause, it's only the pattern of goals and boxes that reminds of the game. The levels are of varying difficulty, but not too hard all in all. Have fun playing! D & R.",
+    "levels": 20
+  },
+  {
+    "id": 297,
+    "title": "Device-based",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 6
+  },
+  {
+    "id": 327,
+    "title": "dh1",
+    "author": "David Holland",
+    "description": "Date of Last Change:   Set:       dh1 Email:     david@clickfest88.freeserve.co.uk Homepage:  http://www.clickfest88.freeserve.co.uk/  Archives:  http://web.archive.org/web/*/http://clickfest88.freeserve.co.uk/            http://web.archive.org/web/20040606032319/www.clickfest88.freeserve.co.uk/dh1/index.html            http://web.archive.org/web/20040529083926/www.clickfest88.freeserve.co.uk/dh1/dh1.txt   This Sokoban level set is published here with the author's permission.  The level set is distributed in a text format, that can be imported by most of the major Sokoban programs.  For Microsoft Windows Â® we recommend using ;;amp;;quot;Sokoban YASC\", which can be downloaded from: http://sourceforge.net/projects/sokobanyasc/  Enjoy!  SOKOBAN Project         at http://sokobano.de/ Sokoban WIKI            at http://sokobano.de/wiki/   The dh1 Sokoban levels by David Holland  Original release date: October 2000  Author's note: I have experimented with computer-generation for several of the smaller puzzles hence the \"co-authorship\" with sokgen (a computer program of mine). If you like the puzzles email me and if you have stylistic criticisms direct them to sokgen :-)  For those interested in the programming: sokgen uses exhaustive search of a puzzle space (backwards from a solved position). This can only be achieved for (very) small puzzles (about 100,000 \"nodes\" is the limit for my computer system, where a \"node\" represents a single legal push and movements of the man are not represented for brevity). For the co-authored puzzles, I designed the maze and placed the goals, and sokgen generated start positions of stones and (usually) push-minimal solutions at the largest push-depth possible.  These levels may be distributed freely as long as this copyright message is retained.   ",
+    "levels": 10
+  },
+  {
+    "id": 328,
+    "title": "dh2",
+    "author": "David Holland",
+    "description": "Date of Last Change:   Set:       dh2 Email:     david@clickfest88.freeserve.co.uk Homepage:  http://www.clickfest88.freeserve.co.uk/  Archives:  http://web.archive.org/web/*/http://clickfest88.freeserve.co.uk/            http://web.archive.org/web/20040606033328/www.clickfest88.freeserve.co.uk/dh2/index.html            http://web.archive.org/web/20040619181519/www.clickfest88.freeserve.co.uk/dh2/dh2.txt   This Sokoban level set is published here with the author's permission.  The level set is distributed in a text format, that can be imported by most of the major Sokoban programs.  For Microsoft Windows Â® we recommend using ;;amp;;quot;Sokoban YASC\", which can be downloaded from: http://sourceforge.net/projects/sokobanyasc/  Enjoy!  SOKOBAN Project         at http://sokobano.de/ Sokoban WIKI            at http://sokobano.de/wiki/   The dh2 Sokoban levels by David Holland  Original release date: June 2001  Author's note: There are no computer-generated levels as I am trying to evolve a puzzle-making style, and so experimenting with as many different forms as possible. Some of the puzzles are very, or slightly, symmetrical as a stylistic device (in this I am influenced by David W. Skinner's excellent Sasquatch puzzle sets at his Sokoban page). Others are completely unsymmetrical and the style is in the variations alone.  These levels may be distributed freely as long as this copyright message is retained.   ",
+    "levels": 10
+  },
+  {
+    "id": 167,
+    "title": "dh5",
+    "author": "David Holland",
+    "description": "This is my latest collection. I haven't made puzzles for many years and forgot how many collections I had published! There is as yet no dh3 or dh4, until my next collection comes out. The levels are hand-made with solutions originally found by hand. They have varying difficulty and are in no particular order   ",
+    "levels": 20
+  },
+  {
+    "id": 62,
+    "title": "Dimitri & Yorick",
+    "author": "Jacques Duthen",
+    "description": "This is a series of simple sokoban puzzles for (my) kids",
+    "levels": 61
+  },
+  {
+    "id": 99,
+    "title": "Disciple",
+    "author": "Crazy Monk",
+    "description": "Crazy Monk is Copyright (c) 2008 by Jean-Pierre MARTEL and Matthias MEGER. These levels may be freely distributed provided they remain credited with this copyright and all commentaries.  The Disciple levels range from easy to moderately difficult. They have been designed for Sokoban players who enjoy \"optimizing\" solutions. Some levels present an arranged version designed by Matthias Meger (codified changes). Those remodels are more difficult than the initial mazes.  Send comments and best solutions to: sokomonk@laposte.net   ",
+    "levels": 50
+  },
+  {
+    "id": 454,
+    "title": "Drina",
+    "author": "Zivojin Trifunovic",
+    "description": "Drina collection by Zivojin Trifunovic\\r\\n  ",
+    "levels": 68
+  },
+  {
+    "id": 466,
+    "title": "Dunav",
+    "author": "Zivojin Trifunovic",
+    "description": "Dunav collection by Zivojin Trifunovic\\r\\n  ",
+    "levels": 50
+  },
+  {
+    "id": 342,
+    "title": "Dushi 01",
+    "author": "Eric F. Tchong",
+    "description": "Dushi=sweet. Enjoy new series from Aruba.\\r\\n  ",
+    "levels": 50
+  },
+  {
+    "id": 404,
+    "title": "Dushi 02",
+    "author": "Eric F. Tchong",
+    "description": "52 new sweets for your enjoyment\\r\\n  ",
+    "levels": 52
+  },
+  {
+    "id": 409,
+    "title": "Dushi 03",
+    "author": "Eric F. Tchong",
+    "description": "This dushi 03 series is dedicated to my friend Jordi Domenech.",
+    "levels": 50
+  },
+  {
+    "id": 451,
+    "title": "Dushi 04",
+    "author": "Eric F. Tchong",
+    "description": "New 50 dushi levels from Aruba.\\r\\n  ",
+    "levels": 50
+  },
+  {
+    "id": 489,
+    "title": "Dushi 05",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 47
+  },
+  {
+    "id": 510,
+    "title": "Dushi 06",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 51
+  },
+  {
+    "id": 639,
+    "title": "Dushi 07",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 61
+  },
+  {
+    "id": 648,
+    "title": "Dushi 08",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 654,
+    "title": "Dushi 09",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 54
+  },
+  {
+    "id": 670,
+    "title": "Dushi 10",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 690,
+    "title": "Dushi 11",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 704,
+    "title": "Dushi 12",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 726,
+    "title": "Dushi 13",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 876,
+    "title": "Easy 3 boxes",
+    "author": "Jorge Gloria",
+    "description": null,
+    "levels": 13
+  },
+  {
+    "id": 875,
+    "title": "Easy 5 boxes",
+    "author": "Jorge Gloria",
+    "description": "Easy puzzles built with 5 boxes. I hope you like it.",
+    "levels": 50
+  },
+  {
+    "id": 930,
+    "title": "Easy Version",
+    "author": "XIAN",
+    "description": "Easy versions of certain levels.\r\nVery loose level.\r\nEasy level.",
+    "levels": 201
+  },
+  {
+    "id": 932,
+    "title": "Entertainment Levels",
+    "author": "XIAN",
+    "description": "Entertainment oriented, simple levels.",
+    "levels": 27
+  },
+  {
+    "id": 568,
+    "title": "Eric F. Tchong Arranged",
+    "author": "Eric F. Tchong",
+    "description": "Various remodels of Eric F. Tchong's levels (with duplicates removed).",
+    "levels": 180
+  },
+  {
+    "id": 461,
+    "title": "Erika",
+    "author": "Schindler Zoltán",
+    "description": "I know, to solve this is very easy. But the target was for me, to\\r\\ncreate this to make a little memory of my beloved girlfriend, who died\\r\\nin the saddest day of my life, 2013 may 14th. Dear ERIKA ! I WILL LOVE\\r\\nYOU ALWAYS !!!\\r\\n  ",
+    "levels": 1
+  },
+  {
+    "id": 881,
+    "title": "Erim181-remodel",
+    "author": "jason111",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 470,
+    "title": "Essai",
+    "author": "Sylvie from France",
+    "description": "Novice levels realised by a novice player (Sylvie from France)\\r\\n  ",
+    "levels": 7
+  },
+  {
+    "id": 835,
+    "title": "essai 1",
+    "author": "landier",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 957,
+    "title": "Fairyland Collection",
+    "author": "Fairyland",
+    "description": "copied from http://www.game-sokoban.com/index.php?mode=ucollection&cid=457",
+    "levels": 50
+  },
+  {
+    "id": 961,
+    "title": "Farm Collection",
+    "author": "Farm",
+    "description": "copied from http://www.game-sokoban.com/index.php?mode=ucollection&cid=304",
+    "levels": 25
+  },
+  {
+    "id": 521,
+    "title": "Faux Pas",
+    "author": "Pat Perrodon",
+    "description": "Mon premier level. Not so easy.",
+    "levels": 1
+  },
+  {
+    "id": 842,
+    "title": "Fibo & Bibo",
+    "author": "Aymeric du Peloux + Dries de Clercq + Minglw + Mark + Jordi Domenech + Premysl Zika + anian + Archanfel",
+    "description": "",
+    "levels": 5
+  },
+  {
+    "id": 630,
+    "title": "Fibo Challenge",
+    "author": "Dries de Clercq and Minglw and Mark",
+    "description": "Non-conventional challenge soko level. The level can be made as a part of any Sokoban program, as long as the Authors are credited. Note, your program must be capable of storing solutions with lots of moves and pushes.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 1
+  },
+  {
+    "id": 651,
+    "title": "Fibolandia",
+    "author": "Various Authors",
+    "description": "Authors: Aymeric du Peloux, Dries de Clercq, kevincassol, Minglw, Bobby, Mark.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n\r\n\r\nThe authors do not allow to make this collection a part of those Sokoban programs, which are not freeware (ie the collection must not be uploaded to Bjorn Kallmarks site or sites with similar non-freeware software).",
+    "levels": 97
+  },
+  {
+    "id": 552,
+    "title": "Fiery Catalysts",
+    "author": "Razorflame",
+    "description": "Remodeled levels that I made unique unto my own kind of design.",
+    "levels": 17
+  },
+  {
+    "id": 963,
+    "title": "First steps - Advanced",
+    "author": "Jordi Domènech",
+    "description": "Author: Jordi Domènech and other authors\r\nCollection: First steps - Advanced\r\nEmail: jdomenech2020@gmail.com\r\nBlog: sokoban-jd.blogspot.com\r\nCopyright: (c) by Jordi Domènech, and the authors of each level\r\n\r\nAuthor's note:\r\nIf you have solved all levels of First steps - Beginner, try to solve this set. Warning: some levels are quite difficult, and in general they are for experienced players. If you can't solve some level, leave it for tomorrow and try to solve the next level.\r\n\r\nSome levels are arrangements of levels by other authors: my thanks to them all.\r\n\r\nEnjoy!\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\r\n\r\nThese levels are copyright (c) by Jordi Domènech and the authors of each\r\nlevel, and may be freely distributed for non-commercial use provided them\r\nremain unchanged, credited with the author's name, and provided the author\r\nis notified.\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
+    "levels": 45
+  },
+  {
+    "id": 962,
+    "title": "First steps - Beginner",
+    "author": "Jordi Domènech",
+    "description": "Author: Jordi Domènech and other authors\r\nCollection: First steps - Beginner\r\nEmail: jdomenech2020@gmail.com\r\nBlog: sokoban-jd.blogspot.com\r\nCopyright: (c) by Jordi Domènech, and the authors of each level\r\n\r\nAuthor's note:\r\nFirst steps - Beginner is a selection of small levels from Magic Sokoban and other collections of mine for those who start playing Sokoban. Despite their simple appearance, they are not easy: it is rare to find the solution on the first attempt, and you always have to think to solve them.\r\n\r\nA tip to learn Sokoban: the most important thing is not to find the solution, but to \"understand it\". When you have solved a level, don't leave it: try to solve it again.\r\n\r\nEvery level shows the limit of moves to solve it optimally. It is ideal for learning to play with limitation of moves.\r\n\r\nSome levels are arrangements of levels by other authors: my thanks to them all.\r\n\r\nEnjoy!\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\r\n\r\nThese levels are copyright (c) by Jordi Domènech and the authors of each\r\nlevel, and may be freely distributed for non-commercial use provided them\r\nremain unchanged, credited with the author's name, and provided the author\r\nis notified.\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
+    "levels": 100
+  },
+  {
+    "id": 1033,
+    "title": "First Steps 1",
+    "author": "cmontiers",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 91,
+    "title": "Flatland",
+    "author": "Edwin Abbot",
+    "description": "Enjoy",
+    "levels": 20
+  },
+  {
+    "id": 959,
+    "title": "Flower Collection",
+    "author": "Flower",
+    "description": "copied from http://www.game-sokoban.com/index.php?mode=ucollection&cid=448",
+    "levels": 26
+  },
+  {
+    "id": 522,
+    "title": "Fly",
+    "author": "Tim LeFevre",
+    "description": "Simple Microban-style levels.",
+    "levels": 3
+  },
+  {
+    "id": 432,
+    "title": "Fontana",
+    "author": "Zivojin Trifunovic",
+    "description": "The Fontana collection by Zivojin Trifunovic\\r\\n  ",
+    "levels": 31
+  },
+  {
+    "id": 329,
+    "title": "Frantisek Pokorny",
+    "author": "Frantisek Pokorny",
+    "description": "Date of Last Change:   Set:       Frantisek Pokorny Email:     fpok@seznam.cz Homepage:  http://kantorek.webzdarma.cz/sokobana.htm   This Sokoban level set is published here with the author's permission.  The level set is distributed in a text format, that can be imported by most of the major Sokoban programs.  For Microsoft Windows Â® we recommend using ;;amp;;quot;Sokoban YASC\", which can be downloaded from: http://sourceforge.net/projects/sokobanyasc/  Enjoy!  SOKOBAN Project         at http://sokobano.de/ Sokoban WIKI            at http://sokobano.de/wiki/   ",
+    "levels": 103
+  },
+  {
+    "id": 616,
+    "title": "fun levels",
+    "author": "Various Authors",
+    "description": "Interesting levels, not recommended for beginners.",
+    "levels": 39
+  },
+  {
+    "id": 166,
+    "title": "Funny Template Levels",
+    "author": "Marti Homs Caussa",
+    "description": "This is a collection of levels designed purely with templates. Some maps are difficult, some sound simple, but they all are graceful, compact and entertaining.   ",
+    "levels": 99
+  },
+  {
+    "id": 80,
+    "title": "Gabi & Jenny",
+    "author": "Gabi Hanisch",
+    "description": "These Levels are not too hard. I hope you like it.  Have fun.  Greetings from Germany!",
+    "levels": 5
+  },
+  {
+    "id": 825,
+    "title": "Game of Thrones",
+    "author": "Archanfel",
+    "description": null,
+    "levels": 12
+  },
+  {
+    "id": 308,
+    "title": "gate",
+    "author": "Dries de Clercq",
+    "description": "   ",
+    "levels": 4
+  },
+  {
+    "id": 1005,
+    "title": "General",
+    "author": "Double2048",
+    "description": null,
+    "levels": 5
+  },
+  {
+    "id": 569,
+    "title": "Ghislain Martin Arranged",
+    "author": "Ghislain Martin",
+    "description": "Various remodels of Ghislain Martin's levels.",
+    "levels": 90
+  },
+  {
+    "id": 641,
+    "title": "Green Machine!",
+    "author": "Mike McKee & Joe Hitchens",
+    "description": "",
+    "levels": 30
+  },
+  {
+    "id": 245,
+    "title": "Grig Challenge Variation",
+    "author": "Buddy Casamis",
+    "description": "Buddy Casamis Grig challenge variations of Evgeny Grigoriev level   ",
+    "levels": 50
+  },
+  {
+    "id": 23,
+    "title": "Grigr 2001",
+    "author": "Evgeniy Grigoriev",
+    "description": "My name is Evgeniy Grigoriev. I live in Russia, in the city of Cheboksary.",
+    "levels": 100
+  },
+  {
+    "id": 24,
+    "title": "Grigr 2002",
+    "author": "Evgeniy Grigoriev",
+    "description": "My name is Evgeniy Grigoriev. I live in Russia, in the city of Cheboksary.",
+    "levels": 40
+  },
+  {
+    "id": 246,
+    "title": "Grigr Challenge",
+    "author": "Evgeniy Grigoriev",
+    "description": "Grigr Challenge.   ",
+    "levels": 5
+  },
+  {
+    "id": 472,
+    "title": "Grigr Challenge Remodeled",
+    "author": "Vipul Patel",
+    "description": "This is remodeled version of Evgeny Grigoriev\\'s \\\"Grigr Challenge\\\"\\r\\ncollection.\\r\\n  ",
+    "levels": 6
+  },
+  {
+    "id": 25,
+    "title": "Grigr Special",
+    "author": "Evgeniy Grigoriev",
+    "description": "",
+    "levels": 40
+  },
+  {
+    "id": 431,
+    "title": "Gucevo",
+    "author": "Zivojin Trifunovic",
+    "description": "Gucevo collection by Zivojin Trifunovic\\r\\n  ",
+    "levels": 28
+  },
+  {
+    "id": 336,
+    "title": "Guichard",
+    "author": "Guichard",
+    "description": "Date Created: Date of Last Change: 2005-11-06  01:59:47   ",
+    "levels": 46
+  },
+  {
+    "id": 558,
+    "title": "Gyjgw Arranged",
+    "author": "Gyjgw",
+    "description": "Levels by Gyjgw, which were remodeled by other authors.",
+    "levels": 49
+  },
+  {
+    "id": 557,
+    "title": "Gyjgw Collection",
+    "author": "Gyjgw",
+    "description": "Levels and remodels by Gyjgw (a.k.a. jgw). The collection has been reviewed for duplicates already on the site. These duplicates were removed.",
+    "levels": 295
+  },
+  {
+    "id": 56,
+    "title": "Haikemono Collection",
+    "author": "Jordi Doménech",
+    "description": "35 big levels easy and fun, from Spain. Enjoy!",
+    "levels": 35
+  },
+  {
+    "id": 995,
+    "title": "haiku",
+    "author": "haiku",
+    "description": null,
+    "levels": 21
+  },
+  {
+    "id": 298,
+    "title": "Hail and solve",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 38
+  },
+  {
+    "id": 108,
+    "title": "Hand-Made",
+    "author": "Yoshio Murase",
+    "description": "Handmade levels.   ",
+    "levels": 54
+  },
+  {
+    "id": 299,
+    "title": "Handmade",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 6
+  },
+  {
+    "id": 462,
+    "title": "Help",
+    "author": "Milutin Negovanovic",
+    "description": "Help collection by Milutin Negovanovic.\\r\\n  ",
+    "levels": 10
+  },
+  {
+    "id": 949,
+    "title": "Hodgepodge Collection",
+    "author": "Vi2Sokoban",
+    "description": "",
+    "levels": 104
+  },
+  {
+    "id": 60,
+    "title": "Howard's Levels 01",
+    "author": "Howard Abed",
+    "description": "Howard 1 level set, created by Howard Abed.",
+    "levels": 100
+  },
+  {
+    "id": 198,
+    "title": "Howard's Levels 02",
+    "author": "Howard Abed",
+    "description": "In this set, there is just one box out of place on each level.   ",
+    "levels": 40
+  },
+  {
+    "id": 199,
+    "title": "Howard's Levels 03",
+    "author": "Howard Abed",
+    "description": "These levels all have 4 boxes to move and aren't very difficult.   ",
+    "levels": 40
+  },
+  {
+    "id": 200,
+    "title": "Howard's Levels 04",
+    "author": "Howard Abed",
+    "description": "This set contains edited versions of some of the standard levels. Howard has deleted unnecessary space and added more boxes.   ",
+    "levels": 32
+  },
+  {
+    "id": 922,
+    "title": "HX",
+    "author": "hhhh+XIAN",
+    "description": "Some hhhh levels remodel and some original levels. This collection of all levels will not be too difficult.",
+    "levels": 101
+  },
+  {
+    "id": 894,
+    "title": "Inaro's Art",
+    "author": "InaroG",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 341,
+    "title": "Initial Trouble",
+    "author": "Andre Bernier",
+    "description": "Family initials which are hard and harder.",
+    "levels": 12
+  },
+  {
+    "id": 547,
+    "title": "Ionic Catalysts Reprisal 01",
+    "author": "Razorflame",
+    "description": "A level set containing elite auto-generated, small levels that take 70 or more pushes to solve.",
+    "levels": 81
+  },
+  {
+    "id": 643,
+    "title": "Ionic Catalysts Reprisal 02",
+    "author": "Razorflame",
+    "description": "A level set containing elite auto-generated, small levels that take 60 moves or more to solve.\r\n\r\n3-7 puzzles per generation seed are picked for the pack (only the best of that generation seed).",
+    "levels": 56
+  },
+  {
+    "id": 837,
+    "title": "It's All Greek",
+    "author": "DrFogh",
+    "description": "Download and play as you wish.\r\nDon't publish uninteresting variations. You are the judge.\r\nGive proper credit.\r\nFree to publish.\r\nRight through the greek alphabeth. You only need to get one box to its\r\ngoal so that should be easy.\r\nThe goal with this collection was to construct the levels so it\r\nis necessary to move all the boxes to solve the level.\r\nSometimes I simply didn't succed with the chosen layout of the\r\nletter.\r\nCan you do it better? Mail me and I will publish your level.\r\nYou can check the resemblance of the letters at \r\nhttps://www.omniglot.com/writing/greek.htm\r\nThanks to Anian in particular but also to Brian Damgaard, Jordi Domenech \r\nand Matthias Meger for valuable input to make a better collection.\r\nRegards\r\nDrFogh",
+    "levels": 35
+  },
+  {
+    "id": 81,
+    "title": "JCD Levels",
+    "author": "John C Davis",
+    "description": "There are two different ways of playing Level 2.  The first is the normal way, moving any ball anywhere at any time.  The second way, which is more interesting and difficult, and the way it was designed to be played, is treating it as eight levels in one. Each letter of 'SOKOBAN!' must be completed before the next is started, using only the balls arranged below each letter in the shape of that letter.  These can be put into the letter goals in any order. While doing any letter all the other balls must be considered locked, becoming walls.  After any letter is finished, the balls used for that letter become locked and the ones in the following letter become unlocked. Your target is 635 moves (or better!). Instead of doing Level 2 this way as one big level, you can do it as eight separate levels using levels 3 - 10 to progress automatically. In these the locked balls are walls and the goals for other letters are floor. This looks a bit peculiar, but the playability is correct. Note that the start position for the man for each letter is the end position for one way of doing the previous letter. You might have done it a different way.... When you've finished all eight letters, you've earned the right to do the one-push small reward level, where all the balls are shown in their goals, looking normal again. The last few levels are joke levels, mostly needing just two clicks to solve. Hey, let the program do the work!",
+    "levels": 17
+  },
+  {
+    "id": 103,
+    "title": "Jean-Pierre Kent",
+    "author": "Jean-Pierre Kent",
+    "description": "Collection of 75 levels by Jean-Pierre Kent.   ",
+    "levels": 75
+  },
+  {
+    "id": 1030,
+    "title": "Jiang Collection",
+    "author": "jiang",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 523,
+    "title": "Joke",
+    "author": "Perka",
+    "description": "Just a joke...",
+    "levels": 4
+  },
+  {
+    "id": 935,
+    "title": "Jupe Collection 01",
+    "author": "Juan Jupe",
+    "description": "",
+    "levels": 30
+  },
+  {
+    "id": 967,
+    "title": "Jupe Collection 02",
+    "author": "Juan Jupe",
+    "description": "",
+    "levels": 31
+  },
+  {
+    "id": 969,
+    "title": "Jupe Collection 03",
+    "author": "Juan Jupe",
+    "description": "",
+    "levels": 42
+  },
+  {
+    "id": 974,
+    "title": "Jupe Collection 04",
+    "author": "Juan Jupe",
+    "description": "",
+    "levels": 60
+  },
+  {
+    "id": 976,
+    "title": "Jupe Collection 05",
+    "author": "Juan Jupe",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 978,
+    "title": "Jupe Collection 06",
+    "author": "Juan Jupe",
+    "description": "",
+    "levels": 51
+  },
+  {
+    "id": 721,
+    "title": "jw2005",
+    "author": "Joris Wit",
+    "description": "",
+    "levels": 5
+  },
+  {
+    "id": 248,
+    "title": "Kalle",
+    "author": "Karl-Heinz Böhm",
+    "description": "Kalle1 level collection.   ",
+    "levels": 12
+  },
+  {
+    "id": 247,
+    "title": "KEAS Collection",
+    "author": "Keijo Sopuli",
+    "description": "All levels are made with BjÃ¶rn's Sokoban for Windows level editor. I think that averagely they are near medium difficulty. Levels are guite big so there is plenty of room to wander...   ",
+    "levels": 26
+  },
+  {
+    "id": 101,
+    "title": "Kenyam Set A",
+    "author": "Kenya Maruyama",
+    "description": "The Kenyam Set A collection   ",
+    "levels": 45
+  },
+  {
+    "id": 940,
+    "title": "Kevin Collection",
+    "author": "Kevin29",
+    "description": null,
+    "levels": 64
+  },
+  {
+    "id": 980,
+    "title": "Kevin Collection 2",
+    "author": "Kevin29",
+    "description": null,
+    "levels": 67
+  },
+  {
+    "id": 1023,
+    "title": "Kevin Collection 3",
+    "author": "Kevin29",
+    "description": null,
+    "levels": 10
+  },
+  {
+    "id": 863,
+    "title": "Kids intro 8x8",
+    "author": "vasconqs",
+    "description": "Really easy levels, to introduce the basic concepts to children.",
+    "levels": 20
+  },
+  {
+    "id": 249,
+    "title": "Kisser",
+    "author": "Kirill",
+    "description": "Nothing special it's my first level.   ",
+    "levels": 4
+  },
+  {
+    "id": 74,
+    "title": "Kobus Theron Collection",
+    "author": "Kobus Theron",
+    "description": "",
+    "levels": 107
+  },
+  {
+    "id": 77,
+    "title": "Kokoban",
+    "author": "François Marques",
+    "description": "I place in this collection, the levels which cannot be in the other packages of levels.",
+    "levels": 41
+  },
+  {
+    "id": 872,
+    "title": "kolibri",
+    "author": "francis",
+    "description": null,
+    "levels": 106
+  },
+  {
+    "id": 438,
+    "title": "Kos",
+    "author": "Konstantinos Bozeberg",
+    "description": "Set:       Kos",
+    "levels": 16
+  },
+  {
+    "id": 503,
+    "title": "Kurt Nittel 1",
+    "author": "Kurt Nittel",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 504,
+    "title": "Kurt Nittel 2",
+    "author": "Kurt Nittel",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 251,
+    "title": "La Golondrina",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 12
+  },
+  {
+    "id": 571,
+    "title": "Laizhufu and LZY Arranged",
+    "author": "Laizhufu and LZY",
+    "description": "Various remodels of Laizhufu's and LZY's levels.",
+    "levels": 104
+  },
+  {
+    "id": 27,
+    "title": "Learning Sokoban",
+    "author": "Draku",
+    "description": "38 levels from very easy to hard. I'm a 30 years-old boy from Spain. Enjoy my levels!",
+    "levels": 37
+  },
+  {
+    "id": 684,
+    "title": "Level Design Contest",
+    "author": "Various Authors",
+    "description": "Levels from the 1st edition of Gil Dogon's level design contest. More information at http://sokoban-gild.com/",
+    "levels": 150
+  },
+  {
+    "id": 928,
+    "title": "Levels",
+    "author": "theorphanmake",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 602,
+    "title": "Lexical Catalysts",
+    "author": "Razorflame",
+    "description": "This series of puzzles consists of puzzles that are words, names (both first and last), and places, all designed with my own personal flair and also designed with the difficulty of the puzzle in mind.",
+    "levels": 2
+  },
+  {
+    "id": 642,
+    "title": "Lexical Catalysts 01-2",
+    "author": "Razorflame",
+    "description": "A continuation of a collection of levels that are made up of words or names of people in many different languages.\r\n\r\nAll levels are made with the difficulty and design of the levels in mind.",
+    "levels": 1
+  },
+  {
+    "id": 566,
+    "title": "Li Jin You Collection",
+    "author": "Li Jin You",
+    "description": "Li Jin You made a lot of remodels and he also made special collections of levels with only 2 boxes, 3 boxes etc. of other authors. This collection contains only his personal levels, with all duplicates removed.",
+    "levels": 361
+  },
+  {
+    "id": 728,
+    "title": "Life",
+    "author": "Jordi Domènech",
+    "description": "Author: Jordi Domènech\r\nCollection: Life\r\nEmail: jdomenech2020@gmail.com\r\nBlog: sokoban-jd.blogspot.com\r\nCopyright: (c) by Jordi Domènech, and the authors of each level\r\nDate: November-December 2015. In 2017-2018 and 2021 I added other levels.\r\n\r\nAuthor's note:\r\nI've done this collection Life in a few days, a puzzle after another, between November and December 2015. My purpose in this collection was to offer a repertoire of typical Sokoban problems. There are some difficult puzzles, others are easier, all mixed, and there are two hard levels (#34 and #52): If you can't solve them, leave them. Experience is important in Sokoban, and the puzzle that seems impossible to solve today may be solved in a while.\r\n\r\nI have built this collection for peace in the world, and most especially to Syria, where there never had to be a war!\r\n\r\nThe best puzzles are: 10, 20, 37, 40, 41, 43, 44, 49, 58, 60, 62, 63, 65, 66-70.\r\n\r\nI dedicate Life to the friend Laizhufu, author of incredible and imaginative puzzles.\r\n\r\nLife is one of my favorite collections. I hope you like it. \r\n\r\nSee more comments in the post \"Life\":\r\nsokoban-jd.blogspot.com/p/life.html\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\r\n\r\nThese levels are copyright (c) by Jordi Domènech and may be freely distributed for non-commercial use, provided they remain unchanged and credited with the author's name and original web site.\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
+    "levels": 0
+  },
+  {
+    "id": 960,
+    "title": "Life 2",
+    "author": "Jordi Domènech",
+    "description": "Author: Jordi Domènech\r\nEmail: jdomenech2020@gmail.com\r\nBlog: sokoban-jd.blogspot.com\r\nCopyright: (c) by Jordi Domènech, and the authors of each level",
+    "levels": 1
+  },
+  {
+    "id": 309,
+    "title": "Lined",
+    "author": "Dries de Clercq",
+    "description": "   ",
+    "levels": 38
+  },
+  {
+    "id": 655,
+    "title": "Lines of Wisdom",
+    "author": "Mark",
+    "description": "Very easy levels, but the goal here is to find minimal moves. Can you do it?\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 100
+  },
+  {
+    "id": 662,
+    "title": "Lines of Wisdom and Agony",
+    "author": "Findus",
+    "description": "",
+    "levels": 56
+  },
+  {
+    "id": 41,
+    "title": "Loma",
+    "author": "Various Authors",
+    "description": "Levels Of Multi Authors collected by Aymeric du Peloux.",
+    "levels": 60
+  },
+  {
+    "id": 518,
+    "title": "Longevity",
+    "author": "Razorflame",
+    "description": "A collection of levels that take a while to solve that were designed with the design and difficulty of the levels in mind.\r\n\r\nPlease note that these levels WILL take you a while to solve!",
+    "levels": 6
+  },
+  {
+    "id": 652,
+    "title": "Lost Rooms",
+    "author": "Bobby",
+    "description": "Includes those levels, that were not included in Bobby's \"Rooms\", but are a logical derivate to solve them.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 3
+  },
+  {
+    "id": 300,
+    "title": "Louder than hell",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 7
+  },
+  {
+    "id": 596,
+    "title": "MacTommy inventions",
+    "author": "MacTommy",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 439,
+    "title": "Magic Pearls",
+    "author": "Ward de Langhe",
+    "description": "Set:       Magic Pearls",
+    "levels": 100
+  },
+  {
+    "id": 358,
+    "title": "Magic Sokoban",
+    "author": "Jordi Doménech",
+    "description": "Small handmade puzzles, simple and beautiful. This is my favorite\\r\\ncollection ... Is the collection that I had always wanted to do. - J.D.\\r\\n\\r\\nThese levels are copyright (c) by Jordi Domenech and Kevin Cassol and may \\r\\nbe freely distributed for non-commercial use provided they remain unchanged, \\r\\ncredited with the author\\'s name, and provided the author is notified.",
+    "levels": 100
+  },
+  {
+    "id": 359,
+    "title": "Magic Sokoban 2",
+    "author": "Jordi Doménech",
+    "description": "Small puzzles, simple and beautiful for beginners. Many of these levels are \\r\\nbased on the puzzles of other authors: all them I am grateful. Thanks also \\r\\nto Niels Wadsholt by their accurate remarks.\\r\\n\\r\\nThese levels are copyright (c) by Jordi Domenech and the authors of each\\r\\npuzzle, and may be freely distributed for non-commercial use provided they\\r\\nremain unchanged, credited with the author\\'s name, and provided the author\\r\\nis notified.",
+    "levels": 100
+  },
+  {
+    "id": 405,
+    "title": "Magic Sokoban 3",
+    "author": "Jordi Doménech",
+    "description": "Small puzzles, simple and beautiful for beginners. Many of these levels are\\r\\nbased on the puzzles of other authors: all them I am grateful. This set is\\r\\ndedicated to Kevin B. Reilly.\\r\\n\\r\\nThese levels are copyright (c) by Jordi Domenech and the authors of each\\r\\npuzzle, and may be freely distributed for non-commercial use provided they\\r\\nremain unchanged, credited with the author\\'s name, and provided the author\\r\\nis notified.",
+    "levels": 100
+  },
+  {
+    "id": 408,
+    "title": "Magic Sokoban 4",
+    "author": "Jordi Doménech",
+    "description": "Magic Sokoban 4;;amp;;#x0A;\\r\\nAuthors: Jordi Domenech, Marcus Hof and David Buchweitz\\r\\nEmail: jd_sokoban@abelmartin.com\\r\\nWebsite:\\r\\nwww.abelmartin.com/rj/sokoban.html\\r\\nsokoban-jd.blogspot.com\\r\\nDate: October 2012\\r\\n\\r\\nAuthor\\'s note:\\r\\nSmall puzzles, simple and beautiful for beginners. Many of these levels are\\r\\nbased on the puzzles of other authors: all them I am grateful. \\r\\n\\r\\nIn this fourth set have intervened Marcus Hof and David Buchweitz (from Let\\'s \\r\\nLogic www.letslogic.com). Thanks a lot! - J.D.\\r\\n\\r\\nThese levels are copyright (c) by Jordi Domenech, Marcus Hof and David Buchweitz, \\r\\nand may be freely distributed for non-commercial use provided they remain \\r\\nunchanged, credited with the author\\'s name, and provided the author is notified.",
+    "levels": 100
+  },
+  {
+    "id": 486,
+    "title": "Magic Sokoban 5",
+    "author": "Jordi Doménech",
+    "description": "Magic Sokoban 5\\r\\nAuthors: Jordi Domenech, Marcus Hof and Marcis Berzins\\r\\nEmail: jd_sokoban@abelmartin.com\\r\\nWebsite: www.abelmartin.com/rj/sokoban.html\\r\\nsokoban-jd.blogspot.com\\r\\nMarcis Berzins: mb13.allalla.com/csoko/\\r\\nDate: September 2013\\r\\n\\r\\nAuthor\\'s note:\\r\\nThis collection is dedicated to Sokoban master and friend Premysl Zíka. - J.D.\\r\\n\\r\\nThese levels are copyright (c) by Jordi Domenech, Marcus Hof and Marcis Berzins,\\r\\nand may be freely distributed for non-commercial use provided they remain \\r\\nunchanged, credited with the author\\'s name, and provided the author is notified.",
+    "levels": 105
+  },
+  {
+    "id": 696,
+    "title": "Mango",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 243,
+    "title": "Many Boxes",
+    "author": "Reinhard Hielscher",
+    "description": "Many Boxes by Reinhard Hielscher   ",
+    "levels": 6
+  },
+  {
+    "id": 301,
+    "title": "Maps after all",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 153
+  },
+  {
+    "id": 282,
+    "title": "Marcus Palstra",
+    "author": "Marcus Palstra",
+    "description": "",
+    "levels": 30
+  },
+  {
+    "id": 65,
+    "title": "Mario Bonenfant Collection",
+    "author": "Mario Bonenfant",
+    "description": "All levels are presented in chronological order. The levels were designed using Sokofun Pro's editor function.  Thanks to :  Mic (Germany)",
+    "levels": 30
+  },
+  {
+    "id": 846,
+    "title": "Mariposa",
+    "author": "rikitin",
+    "description": null,
+    "levels": 42
+  },
+  {
+    "id": 600,
+    "title": "Mass Remodel",
+    "author": "Various Authors",
+    "description": "A mass collection of remodels, made by various authors. Each level has the original author and the remodelist(s) stated. The collection has also been scaned for duplicates.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 2309
+  },
+  {
+    "id": 66,
+    "title": "Master Head",
+    "author": "Union Software of Silesia",
+    "description": "Levels from Master Head - Polish Atari XL/XE game",
+    "levels": 45
+  },
+  {
+    "id": 46,
+    "title": "MasterVIP",
+    "author": "Vipul Patel",
+    "description": "",
+    "levels": 66
+  },
+  {
+    "id": 1015,
+    "title": "Matt314",
+    "author": "Matt314",
+    "description": "",
+    "levels": 37
+  },
+  {
+    "id": 254,
+    "title": "Maximum 100,000 moves",
+    "author": "Vipul Patel",
+    "description": "Maximum 100000 moves allowed in each level   ",
+    "levels": 15
+  },
+  {
+    "id": 968,
+    "title": "Mechanics",
+    "author": "Cosmopolitain",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 1,
+    "title": "Member Levels",
+    "author": "Let's Logic Members",
+    "description": "Levels created by Let's Logic Members.",
+    "levels": 995
+  },
+  {
+    "id": 488,
+    "title": "MF8 Sokoban Competition",
+    "author": "Various Authors",
+    "description": "MF8 推箱子比赛\r\nMF8 Sokoban Competition -\r\nhttp://sokoban.cn/",
+    "levels": 505
+  },
+  {
+    "id": 30,
+    "title": "Micro Cosmos",
+    "author": "Aymeric du Peloux",
+    "description": "",
+    "levels": 40
+  },
+  {
+    "id": 6,
+    "title": "Microban 01",
+    "author": "David W. Skinner",
+    "description": "Microban (155 puzzles, revised April, 2000) This is a good set for beginners and children. Most of the puzzles are small and illustrate a particular concept. More experienced players should also find them interesting, since they are as different from each other as I could make them given their size. Sokoholics could perhaps time themselves on completing the whole set. This set also contains puzzles which I thought were interesting but too easy to include in my regular sets.",
+    "levels": 155
+  },
+  {
+    "id": 367,
+    "title": "Microban 01 Arranged",
+    "author": "York Shen",
+    "description": "Arrangements of David W. Skinner\\'s levels\\r\\nThey are published with David W. Skinner\\'s permission\\r\\noriginal level page: http://users.bentonrea.com/~sasquatch/sokoban/",
+    "levels": 3
+  },
+  {
+    "id": 346,
+    "title": "Microban 01 Variations",
+    "author": "Jordi Doménech",
+    "description": "These levels are copyright (c) by David W. Skinner and Jordi Domenech and may \\r\\nbe freely distributed for non-commercial use provided they remain unchanged, \\r\\ncredited with the author\\'s name, and provided the author is notified.",
+    "levels": 38
+  },
+  {
+    "id": 12,
+    "title": "Microban 02",
+    "author": "David W. Skinner",
+    "description": "Like Microban, this set is for beginners and children. Most of the puzzles are small and illustrate a particular concept. At the end of the set are four \"mega\" puzzles which are fun to watch on programs which can handle oversize levels and allow \"automated extended\" pushes.",
+    "levels": 135
+  },
+  {
+    "id": 368,
+    "title": "Microban 02 Arranged",
+    "author": "York Shen",
+    "description": "Arrangements of David W. Skinner\\'s levels\\r\\nThey are published with David W. Skinner\\'s permission\\r\\noriginal level page: http://users.bentonrea.com/~sasquatch/sokoban/",
+    "levels": 11
+  },
+  {
+    "id": 347,
+    "title": "Microban 02 Variations",
+    "author": "Jordi Doménech",
+    "description": "These levels are copyright (c) by David W. Skinner and Jordi Domenech and may \\r\\nbe freely distributed for non-commercial use provided they remain unchanged, \\r\\ncredited with the author\\'s name, and provided the author is notified.",
+    "levels": 47
+  },
+  {
+    "id": 89,
+    "title": "Microban 03",
+    "author": "David W. Skinner",
+    "description": "",
+    "levels": 101
+  },
+  {
+    "id": 348,
+    "title": "Microban 03 Variations",
+    "author": "Jordi Doménech",
+    "description": "These levels are copyright (c) by David W. Skinner and Jordi Domenech and may \\r\\nbe freely distributed for non-commercial use provided they remain unchanged, \\r\\ncredited with the author\\'s name, and provided the author is notified.",
+    "levels": 31
+  },
+  {
+    "id": 205,
+    "title": "Microban 04",
+    "author": "David W. Skinner",
+    "description": "Microban IV (102 puzzles, August 2010) This set includes a series of alphabet puzzles.    ",
+    "levels": 102
+  },
+  {
+    "id": 349,
+    "title": "Microban 04 Variations",
+    "author": "Jordi Doménech",
+    "description": "These levels are copyright (c) by David W. Skinner and Jordi Domenech and may \\r\\nbe freely distributed for non-commercial use provided they remain unchanged, \\r\\ncredited with the author\\'s name, and provided the author is notified.",
+    "levels": 33
+  },
+  {
+    "id": 310,
+    "title": "mill",
+    "author": "Dries de Clercq",
+    "description": "   ",
+    "levels": 1
+  },
+  {
+    "id": 553,
+    "title": "Mill Remodel",
+    "author": "Dries de Clercq, Mark, Anian",
+    "description": "Anian made a fantastic remodel of Big Mill. I found his remodel by accident, so I decided to create 4 more remodels.",
+    "levels": 5
+  },
+  {
+    "id": 873,
+    "title": "mini",
+    "author": "francis",
+    "description": "",
+    "levels": 106
+  },
+  {
+    "id": 29,
+    "title": "Mini Cosmos",
+    "author": "Aymeric du Peloux",
+    "description": "This set is inpired from the sets Microcosmos and Nabokosmos.  I created it for people who never played Sokoban before. This set contains some twin levels which allow you to learn progressively this game by adding a box. An expert should solve it in less than one hour. This set contains 2 levels \"1box\", 16 levels \"2boxes\" and 22 levels \"3boxes\".",
+    "levels": 40
+  },
+  {
+    "id": 355,
+    "title": "Miniatures - Part One (easy)",
+    "author": "Jordi Doménech",
+    "description": "Small handmade puzzles for beginners, beautiful and fun.\\r\\n\\r\\nThese levels are copyright (c) by Jordi Domenech and may be freely distributed \\r\\nfor non-commercial use provided they remain unchanged, credited with the \\r\\nauthor\\'s name, and provided the author is notified.",
+    "levels": 60
+  },
+  {
+    "id": 356,
+    "title": "Miniatures - Part Two (hard)",
+    "author": "Jordi Doménech",
+    "description": "Continued \\\"Miniatures - Part One\\\", with 30 hard levels.\\r\\n\\r\\nThese levels are copyright (c) by Jordi Domenech and may be freely distributed \\r\\nfor non-commercial use provided they remain unchanged, credited with the \\r\\nauthor\\'s name, and provided the author is notified.",
+    "levels": 30
+  },
+  {
+    "id": 534,
+    "title": "Mitija",
+    "author": "Milutin Negovanovic",
+    "description": ":) ",
+    "levels": 20
+  },
+  {
+    "id": 343,
+    "title": "Mitija 1",
+    "author": "Milutin Negovanovic",
+    "description": "Mitija 1, collection by Milutin Negovanovic\\r\\n  ",
+    "levels": 40
+  },
+  {
+    "id": 427,
+    "title": "Mitija 2",
+    "author": "Milutin Negovanovic",
+    "description": "Pour mes Ã©lÃ¨ves en mathÃ©matiques.\\r\\n  ",
+    "levels": 50
+  },
+  {
+    "id": 433,
+    "title": "Mitija 3",
+    "author": "Milutin Negovanovic",
+    "description": "Mitija 3 collection by Milutin Negovanovic\\r\\n  ",
+    "levels": 16
+  },
+  {
+    "id": 453,
+    "title": "Mitija 4",
+    "author": "Milutin Negovanovic",
+    "description": "Mitija 4 collection by Milutin Negovanovic\\r\\n  ",
+    "levels": 40
+  },
+  {
+    "id": 354,
+    "title": "Monde variations",
+    "author": "Jordi Doménech",
+    "description": "This collection brings together 95 \\\"variations\\\" of the puzzles of Ghislain \\r\\nMartin, most of them belonging to his fantastic collection \\\"Monde\\\". Some of \\r\\nthese \\\"variations\\\" are very difficult. I hesitated if include them in this \\r\\nselection, because all that is gained in difficulty, is lost in fun \\r\\n(especially difficult are the \\\"chessboards\\\" #31 and #42). Ghislain Martin\\r\\npuzzles are very clever and very fun, however, these \\\"variations\\\" are at risk\\r\\nof being difficult and boring. I recommend this: If you can\\'t solve a \\r\\npuzzle, leave it for last, and try to solve the following. Enjoy! - J.D.\\r\\n\\r\\nThese levels are copyright (c) by Ghislain Martin and Jordi Domenech and may \\r\\nbe freely distributed for non-commercial use provided they remain unchanged, \\r\\ncredited with the author\\'s name, and provided the author is notified.",
+    "levels": 95
+  },
+  {
+    "id": 573,
+    "title": "Monry and Panda Arranged",
+    "author": "Monry and Panda",
+    "description": "Various remodels of Monry's and Panda's levels.",
+    "levels": 118
+  },
+  {
+    "id": 559,
+    "title": "Monry Collection",
+    "author": "Monry",
+    "description": "Easy and difficult levels by Monry, collected in one pack.",
+    "levels": 339
+  },
+  {
+    "id": 609,
+    "title": "Monster Sokoban",
+    "author": "Hirohiko Nakamiya",
+    "description": "",
+    "levels": 56
+  },
+  {
+    "id": 201,
+    "title": "More Bugs collections",
+    "author": "Buddy Casamis",
+    "description": "Hello to all Sokoban Lovers.I'm an avid player of this mind games.to date I have more than 8,000 levels all with solutions.It's like a medicine whenever I solve some levels with much difficulty.It took me sometimes, days before I solve it.If your interested in obtaining solutions to some levels you can e-mail me together with a copy of the levels you want to be solve.I would recommend to use the ysokoban program because it is much easier to use and besides less tiring for your hands because all you need to use is your mouse keys just click the box and the destination and presto! it will go there to the shortest possible route.besides you will be able to save your solutions and go back to it in case you are wondering how you will be able to solve it.I have gone also to some sokoban solutions site but the one that I'm most interested to solve are not in their database.I even downloaded some sokoban solver program but to my dismay some failed to solve them even those that are easiest.So I make it a challenge that those level which these solver were'nt able to solve.I try to solve it myself.I get the feeling that If I solve some levels which the computer failed to solve.I feel like superior to the computer.So now here's your chance to solve that nagging levels which even in your sleep still lingering in your mind.You can contact me at this number 00639054446676  .I will give you my full support 24 hours a day.I even convert levels from other sokoban games into txt or xsb format.Pls specify which format you like to send to you.thank you.   ",
+    "levels": 740
+  },
+  {
+    "id": 440,
+    "title": "More Magic Pearls",
+    "author": "Ward de Langhe",
+    "description": "Set:       More Magic Pearls",
+    "levels": 15
+  },
+  {
+    "id": 972,
+    "title": "Moves = Pushes Challenge",
+    "author": "Kevin29",
+    "description": null,
+    "levels": 20
+  },
+  {
+    "id": 189,
+    "title": "Mulholland 2",
+    "author": "Shaggath",
+    "description": "Levels by Shaggath & Yasgen   ",
+    "levels": 73
+  },
+  {
+    "id": 48,
+    "title": "Mulholland D",
+    "author": "Shaggath",
+    "description": "",
+    "levels": 57
+  },
+  {
+    "id": 936,
+    "title": "my levels",
+    "author": "quelhrelp",
+    "description": null,
+    "levels": 1
+  },
+  {
+    "id": 281,
+    "title": "Myrio cosmos",
+    "author": "Aymeric du Peloux",
+    "description": "",
+    "levels": 20
+  },
+  {
+    "id": 31,
+    "title": "Nabo Cosmos",
+    "author": "Aymeric du Peloux",
+    "description": "This set was published progressively on the site of Paul Voyer, Gerald Holler and Frantisek Pokorny. I wanted this set more difficult than Microcosmos, but still with small levels. And why Nabokosmos ? Read backwards \"Som(e)sokoban\" ;-) This set contains 2 levels \"3boxes\", 8 levels \"4boxes\", 21 levels \"5boxes\", 7 levels \"6boxes\" and 2 levels \"7boxes\".",
+    "levels": 40
+  },
+  {
+    "id": 416,
+    "title": "Nakamiya",
+    "author": "Hirohiko Nakamiya",
+    "description": "Collection by Hirohiko Nakamiya\\r\\n  ",
+    "levels": 10
+  },
+  {
+    "id": 417,
+    "title": "Nakamiya joy",
+    "author": "Hirohiko Nakamiya",
+    "description": "Joy collection by Hirohiko Nakamiya\\r\\n  ",
+    "levels": 8
+  },
+  {
+    "id": 418,
+    "title": "Nakamiya Limit",
+    "author": "Hirohiko Nakamiya",
+    "description": "Collection ;;amp;;quot;Limit\\\" by Hirohiko Nakamiya\\r\\n  ",
+    "levels": 6
+  },
+  {
+    "id": 419,
+    "title": "Nakamiya Practice",
+    "author": "Hirohiko Nakamiya",
+    "description": "Collection ;;amp;;quot;Practise\\\" by Hirohiko Nakamiya\\r\\n  ",
+    "levels": 12
+  },
+  {
+    "id": 722,
+    "title": "Namo",
+    "author": "Vipul Patel",
+    "description": "",
+    "levels": 37
+  },
+  {
+    "id": 869,
+    "title": "Nanajyang",
+    "author": "Nanajyang",
+    "description": null,
+    "levels": 2
+  },
+  {
+    "id": 830,
+    "title": "Nebula",
+    "author": "Nebula",
+    "description": "",
+    "levels": 41
+  },
+  {
+    "id": 862,
+    "title": "nethack 4a",
+    "author": "couriermojave",
+    "description": null,
+    "levels": 1
+  },
+  {
+    "id": 563,
+    "title": "New Year",
+    "author": "Alberto García",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 821,
+    "title": "newp",
+    "author": "brubent",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 660,
+    "title": "nielda03",
+    "author": "nielda",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 39,
+    "title": "Novoban",
+    "author": "François Marques",
+    "description": "This collection of 50 levels is intended for beginners. The difficulty of the levels is increasing. The collection ends with some medium levels. I submitted these problems to my 10 and 14 year old nephews who completed all in one day (which is not bad at all for complete beginners). However, if you are an expert, solving the whole collection in less than 45 minutes is quite a challenge.",
+    "levels": 50
+  },
+  {
+    "id": 621,
+    "title": "Numbered",
+    "author": "Erim Sever",
+    "description": "The levels in this set were collected, documented and published by Sokoplaza members. Pack author: Erim Sever. Pack supervisor: Findus.\r\n\r\nPublished on Let's logic by Mark, with the permission of author and at the wish of Findus. At the request of author and supervisor, this collection must not be uploaded to Bjorn Kallmark's site, and must not be a part of any shareware Sokoban program.\r\n\r\nThe collection has no duplicates according to other collections, already on Let's logic site.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n\r\n",
+    "levels": 21
+  },
+  {
+    "id": 441,
+    "title": "Numbers",
+    "author": "François Marques",
+    "description": "Set:       Numbers",
+    "levels": 10
+  },
+  {
+    "id": 719,
+    "title": "Numbers",
+    "author": "DrFogh",
+    "description": "Collection: Numbers\r\nAuthor: DrFogh\r\nEmail: bjertrup58@gmail.com\r\nURL: www.sokoban.dk\r\nFirstdate: 2016-06-20\r\nLastdate: 2016-08-28\r\n\r\nFirst published at www.sokoban.dk\r\n\r\nThese puzzles can be freely distributed.",
+    "levels": 12
+  },
+  {
+    "id": 252,
+    "title": "Ode",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 10
+  },
+  {
+    "id": 847,
+    "title": "Old beautiful remodels",
+    "author": "Various authors",
+    "description": "",
+    "levels": 1
+  },
+  {
+    "id": 302,
+    "title": "Orange",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 26
+  },
+  {
+    "id": 8,
+    "title": "Original + Extra",
+    "author": "Thinking Rabbit",
+    "description": "The 50 original levels from Sokoban plus the 40 from Extra.",
+    "levels": 90
+  },
+  {
+    "id": 442,
+    "title": "Original 51-90 remodeled",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 40
+  },
+  {
+    "id": 822,
+    "title": "Original Extra Sharpen",
+    "author": "DrFogh, Archanfel, Joseph L Traub",
+    "description": "Sharpened and reduced versions of most of the levels 51-90 in the \r\ncollection \"Original Plus Extra\".\r\nThe levels were originally collected and/or made by Joseph Traub and \r\nothers and supplied with the XSokoban player.\r\nThe changes here are solely by me (DrFogh). If anyone come up with \r\nchanges I like I will include these in the levelset published at \r\nsokoban.dk.\r\nMore about the project at http://sokoban.dk/original-extra-sharpen/\r\n\r\nI think nobody claims any legal rights to these levels.\r\nPlease publish the collection on your site if you wish but don't \r\nchange this information.",
+    "levels": 41
+  },
+  {
+    "id": 357,
+    "title": "Original remixed",
+    "author": "Jordi Doménech",
+    "description": "It is the \\\"Original\\\" collection (1988) of Thinking Rabbit, but highly \\r\\nremodeled. Most of the puzzles are easy, although some are a little \\r\\nmore difficult, especially from the puzzle #20. Levels #2 and #13 have been \\r\\nremodeled by Eric F. Tchong.\\r\\n\\r\\nThese levels are copyright (c) by Jordi Domenech and may be freely distributed \\r\\nfor non-commercial use provided they remain unchanged, credited with the \\r\\nauthor\\'s name, and provided the author is notified.",
+    "levels": 50
+  },
+  {
+    "id": 725,
+    "title": "Original01",
+    "author": "DrFogh",
+    "description": "Mail: bjertrup58@gmail.com\r\nUrl: www.sokoban.dk\r\nFirstdate: 2013-07-31\r\nLastdate: 2015-11-19\r\n\r\n50 original puzzles arranged roughly chronologically.\r\n\r\nA few previously published variations only differing slightly from the puzzles here are omitted.",
+    "levels": 50
+  },
+  {
+    "id": 827,
+    "title": "Original02",
+    "author": "DrFogh",
+    "description": "50 original puzzles arranged roughly chronologically.\r\nA few previously published variations only differing slightly from the puzzles here are omitted.\r\nThe puzzles can be freely distributed.\r\nDon't publish any changed levels without my permission. \r\n\r\nRegards \r\nDrFogh",
+    "levels": 50
+  },
+  {
+    "id": 852,
+    "title": "Original03",
+    "author": "DrFogh",
+    "description": "50 original levels arranged roughly chronologically.\r\nA few previously published variations are omitted only differing \r\nslightly from the levels in this collection.\r\n\r\nMost published at www.sokoban.dk\r\nThese levels can be freely distributed.\r\nPlease quote me as the original author with name, email and url.\r\nDrFogh",
+    "levels": 50
+  },
+  {
+    "id": 311,
+    "title": "orimaze",
+    "author": "Dries de Clercq",
+    "description": "   ",
+    "levels": 5
+  },
+  {
+    "id": 724,
+    "title": "Orimaze - Maximum Solution Length Puzzles",
+    "author": "Brian Damgaard, Matthias Meger, anian",
+    "description": "Orimaze is a sliding block puzzle similar to the 15 puzzle, where the player moves tiles around on a board with only one free slot. But in contrast to the 15 puzzle, each tile is labeled \"horizontal\" or \"vertical\" and can only move along its designated axis.\r\n\r\nOrimaze puzzles can be converted to Sokoban puzzles. This Sokoban puzzle collection contains Sokoban puzzles based on all the maximum solution length Orimaze puzzles with dimensions 1x1..8x4, 5x5, 6x5, 7x5, and 6x6. As of 2017, an exhaustive search for maximum solution lengths is impractical for Orimaze puzzles with larger dimensions.\r\n\r\nDuplicates have been discarded. They appear in the Orimaze game not only as the result of rotations and reflections, but also because the start position and the end position are interchangeable.",
+    "levels": 40
+  },
+  {
+    "id": 313,
+    "title": "orimaze-variations",
+    "author": "Dries de Clercq",
+    "description": "   ",
+    "levels": 12
+  },
+  {
+    "id": 312,
+    "title": "orimaze2",
+    "author": "Dries de Clercq",
+    "description": "   ",
+    "levels": 3
+  },
+  {
+    "id": 303,
+    "title": "Other",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 14
+  },
+  {
+    "id": 560,
+    "title": "Pacov",
+    "author": "Zivojin Trifunovic",
+    "description": "",
+    "levels": 33
+  },
+  {
+    "id": 883,
+    "title": "pajarito",
+    "author": "francis",
+    "description": null,
+    "levels": 49
+  },
+  {
+    "id": 858,
+    "title": "ParaBox",
+    "author": "diceman",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 455,
+    "title": "Park",
+    "author": "Zivojin Trifunovic",
+    "description": "Park collection by Zivojin Trifunovic\\r\\n  ",
+    "levels": 43
+  },
+  {
+    "id": 732,
+    "title": "Passion Fruit",
+    "author": "Eric F. Tchong",
+    "description": "",
+    "levels": 99
+  },
+  {
+    "id": 533,
+    "title": "Patera",
+    "author": "Thomas Reinke",
+    "description": "A set of 10 levels with a common theme. Feel free to comment about this and other level sets at: thoms545@yahoo.com",
+    "levels": 10
+  },
+  {
+    "id": 901,
+    "title": "Pathfinder",
+    "author": "SLTCPE",
+    "description": null,
+    "levels": 10
+  },
+  {
+    "id": 1004,
+    "title": "Pathology / Sokopath",
+    "author": "Double2048",
+    "description": null,
+    "levels": 3
+  },
+  {
+    "id": 483,
+    "title": "Paulje",
+    "author": "Zivojin Trifunovic",
+    "description": "Paulje collection by Zivojin Trifunovic\\r\\n  ",
+    "levels": 54
+  },
+  {
+    "id": 240,
+    "title": "Payback 01",
+    "author": "Findus",
+    "description": "Some remodels. Have fun!   ",
+    "levels": 100
+  },
+  {
+    "id": 244,
+    "title": "Payback 02",
+    "author": "Findus",
+    "description": "Some remodels. Have fun!   ",
+    "levels": 100
+  },
+  {
+    "id": 320,
+    "title": "Payback 03",
+    "author": "Findus",
+    "description": "Have fun!   ",
+    "levels": 100
+  },
+  {
+    "id": 322,
+    "title": "Payback 04",
+    "author": "Findus",
+    "description": "Have more fun!   ",
+    "levels": 100
+  },
+  {
+    "id": 344,
+    "title": "Payback 05",
+    "author": "Findus",
+    "description": "Have fun!\\r\\n  ",
+    "levels": 100
+  },
+  {
+    "id": 402,
+    "title": "Payback 06",
+    "author": "Findus",
+    "description": "more fun\\r\\n  ",
+    "levels": 100
+  },
+  {
+    "id": 420,
+    "title": "Payback 07",
+    "author": "Findus",
+    "description": "Findus - Payback 07\\r\\n  ",
+    "levels": 100
+  },
+  {
+    "id": 421,
+    "title": "Payback 08",
+    "author": "Findus",
+    "description": "Have fun!\\r\\n  ",
+    "levels": 100
+  },
+  {
+    "id": 428,
+    "title": "Payback 09",
+    "author": "Findus",
+    "description": "have fun!\\r\\n  ",
+    "levels": 100
+  },
+  {
+    "id": 430,
+    "title": "Payback 10",
+    "author": "Findus",
+    "description": "Set: Findus - Payback 10;;amp;;#x0A;Number of levels: 100",
+    "levels": 100
+  },
+  {
+    "id": 338,
+    "title": "Perfect",
+    "author": "Thinking Rabbit",
+    "description": "   ",
+    "levels": 306
+  },
+  {
+    "id": 32,
+    "title": "Pico Cosmos",
+    "author": "Aymeric du Peloux",
+    "description": "This set is the logical continuation of the sets Minicosmos-Microcosmos-Nabokosmos (It sounds like Milli-Micro-Nano-Pico !). It's intented to the fanatics of Sokoban. This set contains 3 levels \"6boxes\", 7 levels \"7boxes\" and 10 levels \"8boxes\".",
+    "levels": 20
+  },
+  {
+    "id": 50,
+    "title": "Picolevels",
+    "author": "Marti Homs Caussa",
+    "description": "All the levels have been created by Marti Homs Any possible matching of levels with those of another collection is a coincidence.",
+    "levels": 45
+  },
+  {
+    "id": 579,
+    "title": "Piramida",
+    "author": "Zivojin Trifunovic",
+    "description": "",
+    "levels": 22
+  },
+  {
+    "id": 456,
+    "title": "Podrinje",
+    "author": "Zivojin Trifunovic",
+    "description": "Podrinje collection by Zivojin Trifunovic\\r\\n  ",
+    "levels": 50
+  },
+  {
+    "id": 884,
+    "title": "preciosa",
+    "author": "francis",
+    "description": null,
+    "levels": 37
+  },
+  {
+    "id": 443,
+    "title": "Přemysl Zíka",
+    "author": "Přemysl Zíka",
+    "description": "",
+    "levels": 270
+  },
+  {
+    "id": 422,
+    "title": "Primus gradus ad Olympo",
+    "author": "Přemysl Zíka",
+    "description": "Name of the collection: Primus gradus ad Olympo (First steps to Olympo)\r\nE-mail: premyslzika@centrum.cz\r\nDate: December 2012\r\nDedication: This collection \"Primus gradus ad Olympo\" I dedicated to my friend Jordi Doménech (nhttp://sokoban-jd.blogspot.com)\r\nMy webpage: http://www.zusbreznice.cz/rozvrhy-zika-premysl-sokoban.cz",
+    "levels": 111
+  },
+  {
+    "id": 727,
+    "title": "Pufiban",
+    "author": "Jordi Domènech",
+    "description": "170 levels\r\nEmail: jdomenech2020@gmail.com\r\nWebsite: sokoban-jd.blogspot.com/\r\nCopyright: (c) Jordi Domenech\r\nDate: June 2009\r\n\r\nAuthor's note:\r\n170 authentic tiny \"pufis\" with only 3 or 4 boxes. \r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\r\n\r\nThese levels are copyright (c) by Jordi Domènech and may be freely distributed for non-commercial use, provided they remain unchanged and credited with the author's name and original web site.\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
+    "levels": 0
+  },
+  {
+    "id": 67,
+    "title": "Puzzle",
+    "author": "Alberto García",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 75,
+    "title": "Quagmire",
+    "author": "Thomas Reinke",
+    "description": "This is a set of 50 levels of variable difficulty. Some of them aren't the greatest, hence the name \"Quagmire\". Level #43 is a (harder?) remake of Patera level #8. Comments are always appreciated.",
+    "levels": 50
+  },
+  {
+    "id": 236,
+    "title": "Quagmire 2",
+    "author": "Thomas Reinke",
+    "description": "As with the first Quagmire set, there is a wide range of difficult, although this set tends on the harder side. There are some recurring themes throughout the levels, especially my recent infatuation with nearly solved layouts.   ",
+    "levels": 50
+  },
+  {
+    "id": 635,
+    "title": "Quagmire 3",
+    "author": "Thomas Reinke",
+    "description": "E-Mail: thoms545@yahoo.com\r\n; Web Site: \r\n;\r\n; 100 levels of varying difficulty from easy-ish to pretty dang hard. Several\r\n; years in the making, with lots of breaks. My fascination with patterns and\r\n; symmetry continues, combined with a lot of nearly-solved initial states. Hope\r\n; you enjoy.\r\n",
+    "levels": 100
+  },
+  {
+    "id": 923,
+    "title": "qualevels",
+    "author": "qualskalf",
+    "description": null,
+    "levels": 3
+  },
+  {
+    "id": 983,
+    "title": "Random Levels",
+    "author": "Hayderbopper",
+    "description": "",
+    "levels": 4
+  },
+  {
+    "id": 683,
+    "title": "Randoms",
+    "author": "Morganine",
+    "description": "",
+    "levels": 94
+  },
+  {
+    "id": 1026,
+    "title": "Rarefaction",
+    "author": "Many Authors",
+    "description": "",
+    "levels": 11
+  },
+  {
+    "id": 577,
+    "title": "Rdlom",
+    "author": "Roger Delaporte",
+    "description": "",
+    "levels": 166
+  },
+  {
+    "id": 464,
+    "title": "Rebus 1",
+    "author": "Milutin Negovanovic",
+    "description": "Rebus 1 collection by Milutin Negovanovic\\r\\nLevel 5 is a remodel from Labyrinth of Agony collection level 7. Level\\r\\n11 is a remodel from Labyrinth of Agony collection level 10. Level 16\\r\\nis a remodel from Labyrinth of Agony collection level 9. Labyrinth of\\r\\nAgony is copyrighted by Marko Dzekic also known as MD or mark.\\r\\nAdditional edit, Level 11 correctly oriented.\\r\\n  ",
+    "levels": 16
+  },
+  {
+    "id": 632,
+    "title": "Recreation",
+    "author": "Werner Ettinger",
+    "description": "The levels in this set were collected, documented and published by Sokoplaza members. Pack author: Werner Ettinger in a combination with xht to xsb restorer program. Pack supervisor: Findus.\r\n\r\nPublished on Let's logic by Mark, with the permission of author and at the wish of Findus. At the request of author and supervisor, this collection must not be uploaded to Bjorn Kallmark's site, and must not be a part of any shareware Sokoban program.\r\n\r\nThe collection has no duplicates according to other collections, already on Let's logic site.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 1104
+  },
+  {
+    "id": 314,
+    "title": "Rectangled",
+    "author": "Dries de Clercq",
+    "description": "   ",
+    "levels": 11
+  },
+  {
+    "id": 304,
+    "title": "Red mini",
+    "author": "Marti Homs Caussa",
+    "description": "Date of Last Change: 2011/09/11  02:54:22  Set:       Marti Homs Caussa - Red mini Email:      Homepage:    Number of levels: 17   ",
+    "levels": 17
+  },
+  {
+    "id": 482,
+    "title": "Red Star",
+    "author": "Milutin Negovanovic",
+    "description": "Red Star collection by Milutin Negovanovic.\\r\\n  ",
+    "levels": 21
+  },
+  {
+    "id": 335,
+    "title": "Remodel Club",
+    "author": "Evgeny Grigoriev",
+    "description": "Date of Last Change:   Set:       Remodel Club Email:     grigr@yandex.ru Homepage:  http://grigr.narod.ru/   This Sokoban level set is published here with the author's permission.  The level set is distributed in a text format, that can be imported by most of the major Sokoban programs.  For Microsoft Windows Â® we recommend using ;;amp;;quot;Sokoban YASC\", which can be downloaded from: http://sourceforge.net/projects/sokobanyasc/  Enjoy!  SOKOBAN Project         at http://sokobano.de/ Sokoban WIKI            at http://sokobano.de/wiki/   ",
+    "levels": 108
+  },
+  {
+    "id": 956,
+    "title": "remodeled_cn",
+    "author": "stopheart",
+    "description": "_##########_______\r\n_#######--#####___\r\n_###-$-*-$-$@-#___\r\n_#-$--.#----$-#___\r\n_#-$-#.*.#########\r\n_#-###.*.*..##---#\r\n_#---..*.**.##-#-#\r\n_#-####*.-.....$-#\r\n_#---####-###-#-##\r\n##-#$---#--$--#-#_\r\n#--$-$-$--#.$.#-#_\r\n#---$-$$###$$##-#_\r\n#####------$-##-#_\r\n____###-####-##-#_\r\n______#---------#_\r\n______########--#_\r\n_____________####_\r\n\r\nTitle:level72 b\r\nAuthor:thinking Rabbitg,lnc + 麦英 + stopheart\r\n",
+    "levels": 37
+  },
+  {
+    "id": 517,
+    "title": "Remodeling",
+    "author": "Mark",
+    "description": "The collection of remodels by Mark, which is getting hard and harder. All authors of original levels are stated in each level individually.",
+    "levels": 27
+  },
+  {
+    "id": 339,
+    "title": "Revenge",
+    "author": "Thinking Rabbit",
+    "description": "   ",
+    "levels": 306
+  },
+  {
+    "id": 106,
+    "title": "Revenge 01",
+    "author": "Marcus Hof",
+    "description": "A set of 90 small levels. The difficulty ranges from easy to \"a little bit tricky\".",
+    "levels": 90
+  },
+  {
+    "id": 109,
+    "title": "Revenge 02",
+    "author": "Marcus Hof",
+    "description": "The second part of the Revenge-Collection is a mixture of easy and medium levels. But how difficult they are for you ? That is what you must decide for yourself. But don't worry if you get stuck - they are all solvable and not that hard that it would take hours to find a solution. Have fun and keep thinking like a Sokoban. ;-)",
+    "levels": 76
+  },
+  {
+    "id": 110,
+    "title": "Revenge 03",
+    "author": "Marcus Hof",
+    "description": "The third part of the Revenge-Collection is a mixture of small and not too easy levels. These levels are more tricky than those in the first and second part. They are all solvable. Enjoy, have fun and keep thinking like a sokoban.",
+    "levels": 105
+  },
+  {
+    "id": 173,
+    "title": "Revenge 04",
+    "author": "Marcus Hof",
+    "description": "The fourth part of the Revenge-Collection. They are all solvable. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 105
+  },
+  {
+    "id": 174,
+    "title": "Revenge 05",
+    "author": "Marcus Hof",
+    "description": "The fifth part of the Revenge-Collection. This set is totally handmade. They are all solvable. Enjoy, have fun and keep thinking like a sokoban/warehousekeeper. Greetings from good old Germany. Comments from other authors are welcome.   ",
+    "levels": 62
+  },
+  {
+    "id": 175,
+    "title": "Revenge 06",
+    "author": "Marcus Hof",
+    "description": "The sixth part of the Revenge-Collection. They are all solvable. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 58
+  },
+  {
+    "id": 176,
+    "title": "Revenge 07",
+    "author": "Marcus Hof",
+    "description": "The seventh part of the Revenge-Collection. All levels are handmade and solvable. Level #20 of this collection was inspired by the 'dh1'-level #7 from David Holland. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 177,
+    "title": "Revenge 08",
+    "author": "Marcus Hof",
+    "description": "The eigth part of the Revenge-Collection. All levels are handmade and solvable.  Level 45 and 46 were inspired by Microban-levels from David W. Skinner. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 178,
+    "title": "Revenge 09",
+    "author": "Marcus Hof",
+    "description": "Part nine of the Revenge-Collection. Level #1 was inspired by a level from Thomas Reinke and level #2 by a remodeled level from Aymeric du Peloux and FranÃƒÂ§ois Marques. All levels are handmade and solvable. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 179,
+    "title": "Revenge 10",
+    "author": "Marcus Hof",
+    "description": "The tenth part contains 126 small levels which first had been generated with the YASGen-generator and then had been modified by hand. For sure they are all solvable. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 126
+  },
+  {
+    "id": 180,
+    "title": "Revenge 11",
+    "author": "Marcus Hof",
+    "description": "The eleventh part of the Revenge-Collection again contains a series of handmade levels, which are all solvable. Level #13 is a remodel from a level by Kevin B. Reilly. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 52
+  },
+  {
+    "id": 208,
+    "title": "Revenge 12",
+    "author": "Marcus Hof",
+    "description": "Part 12 of the Revenge Collection is totally handmade. All levels have been tested and they are all solvable. Level #42 and #43 were inspired by levels from Thomas Reinke. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 210,
+    "title": "Revenge 13",
+    "author": "Marcus Hof",
+    "description": "The 13th part of the RevengeCollection-series, which from now on is named 'Revenge' only, again is handmade (except level #41 which was generated with YASGen 1.42), tested and solvable. Level #2 and #3 are remodeled versions of Level #44 and #41 from the MasterHead-levelset. Level #26 is a remodeled version of a Sasquatch-Level by David W. Skinner. Level #39 is a remodeled version of a level by Sven Egevad. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 211,
+    "title": "Revenge 14",
+    "author": "Marcus Hof",
+    "description": "Part 14 contains 55 handmade, tested and solvable puzzles. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 55
+  },
+  {
+    "id": 212,
+    "title": "Revenge 15",
+    "author": "Marcus Hof",
+    "description": "Part 15 is a mixture of remodeled versions and handmade levels. Levels #1 to #5 are remodeled versions from levels of the kevin19-levelset created by Kevin B. Reilly.  Level #6 is a remodeled version of level #67 from my own RevengeCollection02 which was also remodeled by Jordi DomÃƒÂ©nech. Level #27 and #28 are two remodeled versions of a puzzle originally created by Dries DeClerq. Level #31 to #33 are remodeled versions from levels of the V2010-levelset created by Shaggath. All levels have been tested and are solvable. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 51
+  },
+  {
+    "id": 213,
+    "title": "Revenge 16",
+    "author": "Marcus Hof",
+    "description": "Part 16 again is handmade, tested and solvable. Level#7 is a remodeled version of Level#2 from the Blazz2-levelset, created by Blaz Nikolic. Level #16 is a variation of Level#21 from the MicrobanIV-levelset, created by David W. Skinner. Level #18 is a variation of Level#20 from the Sven04-levelset, created by Sven Egevad. Level#31 and #32 are variations of Level#1 from the MulhollandD-levelset, created by Shaggath. Level#42 is a variation from the svb495-level from Serg Belyaev. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 215,
+    "title": "Revenge 17",
+    "author": "Marcus Hof",
+    "description": "Part 17 is totally handmade (except #8 which was generated), tested and solvable. Level #32 is a remodeled version of my own level #67 from 'Revenge Collection 02' which was also remodeled by Jordi Domenech. #33 is another variation of the same level. #34 is a remodeled version of MicrobanIII-#27, originally created by David W. Skinner. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 216,
+    "title": "Revenge 18",
+    "author": "Marcus Hof",
+    "description": "Part 18 is handmade, tested and solvable. #5 is a variation of level #58 from the 'Miniatures'-levelset, copyright by Jordi Domenech. #26 is a remodeled version of level SE1190 from the 'Sven12'-levelset, copyright by Sven Egevad. This collection is copyright by Marcus Hof. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 217,
+    "title": "Revenge 19",
+    "author": "Marcus Hof",
+    "description": "Part 19 is handmade and solvable. Levels #1 to #4, #18 and #32 are variations of level #176, #177, #206, #227, #239 and #297 from the 'Sven_YASGMind'-levelset, copyright by Sven Egevad. #34 is based on a level by Dries DeClerq. #39 is a variation of level#17 from the 'GrigoSpecial'-levelset, created by GRIGoRusha. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 219,
+    "title": "Revenge 20",
+    "author": "Marcus Hof",
+    "description": "The 20th part is handmade, tested and solvable. This collection contains just small levels, except #27 which is based on a 'Chuchubi'-level by Eric F. Tchong. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 220,
+    "title": "Revenge 21",
+    "author": "Marcus Hof",
+    "description": "Part 21 is handmade. #29 and #30 are based on level #67 from the 'Atlas02'-levelset, created by Eric F. Tchong. #39 and #40 are inspired by levels from Dries DeClerq. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 228,
+    "title": "Revenge 22",
+    "author": "Marcus Hof",
+    "description": "The 22nd part also is handmade, tested and solvable. Level #55 is a remodeled version of 'Atlas08'-level #69, originally created by Eric F. Tchong. Level #64 is a variation of 'Aruba08'-level #3, originally created by Eric F. Tchong. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 109
+  },
+  {
+    "id": 222,
+    "title": "Revenge 23",
+    "author": "Marcus Hof",
+    "description": "Part 23 is handmade. Levels #1 and #2 are based on level #3 from the Soloban-levelset originally created by Francois Marques. Enjoy, have fun and keep thinking like a sokoban.",
+    "levels": 75
+  },
+  {
+    "id": 224,
+    "title": "Revenge 24",
+    "author": "Marcus Hof",
+    "description": "Part 24 is handmade, tested, solvable and easier than the parts 22 and 23. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 225,
+    "title": "Revenge 25",
+    "author": "Marcus Hof",
+    "description": "The 25th part also is handmade, tested and solvable. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 226,
+    "title": "Revenge 26",
+    "author": "Marcus Hof",
+    "description": "The 26th part also is handmade, tested and solvable. Level #34 is based on level #69 from the SokEvo-levelset created by Lee J. Haywood. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 227,
+    "title": "Revenge 27",
+    "author": "Marcus Hof",
+    "description": "The 27th part is handmade, tested and solvable. Level #8 is a variation of #39 from the MagicSokoban-levelset by Jordi Domenech. Level #9 is a remodeled version of my own #21 from RevengeCollcetion08. Level #18 is based on the level 'Sokogravity1' by Dries DeClerq.  Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 229,
+    "title": "Revenge 28",
+    "author": "Marcus Hof",
+    "description": "The 28th part contains 50 handmade levels. Level #8 is based on level SE1190 by Sven Egevad. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 231,
+    "title": "Revenge 29",
+    "author": "Marcus Hof",
+    "description": "The 29th part contains 50 handmade, tested and solvable levels. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 232,
+    "title": "Revenge 30",
+    "author": "Marcus Hof",
+    "description": "The 30th part contains 50 handmade levels. #18 is based on level #35 from the kevin4-levelset by Kevin B. Reilly. #36 is a variation of level #64 from the kevin8-levelset by Kevin B. Reilly. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 233,
+    "title": "Revenge 31",
+    "author": "Marcus Hof",
+    "description": "The 31st part contains 50 handmade levels. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 234,
+    "title": "Revenge 32",
+    "author": "Marcus Hof",
+    "description": "The 32nd part contains 50 handmade levels. Level 35 is a variation of MicrobanV level 2 (from the unofficial release) orginally created by David W. Skinner. Level 48 is a variation of level Kevin1405 created by Kevin B. Reilly. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 235,
+    "title": "Revenge 33",
+    "author": "Marcus Hof",
+    "description": "Part 33 contains 50 handmade levels. Level 8 is a remodeled version of level Kevin1312 created by Kevin B. Reilly. Level 31 is a remodeled version of level 4 from the dh1-levelset by David Holland. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 237,
+    "title": "Revenge 34",
+    "author": "Marcus Hof",
+    "description": "Part 34 contains 66 handmade levels. Level 4 is a variation of level 26 from the KenyamSetA created by Kenya Maruyama. Level 8 is a variation of level 7 from the SasquatchX-levelset by David W. Skinner. Level 41 is based on level 2 from the SasquatchII-levelset by David W. Skinner. Level 64 is a variation of level 9 from the SasquatchVI-levelset by David W. Skinner. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 66
+  },
+  {
+    "id": 238,
+    "title": "Revenge 35",
+    "author": "Marcus Hof",
+    "description": "Part 35 contains 50 handmade levels. Level 47 is a variation of level 32 from MicrobanIV created by David W. Skinner. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 50
+  },
+  {
+    "id": 242,
+    "title": "Revenge 36",
+    "author": "Marcus Hof",
+    "description": "Part 36 contains 130 handmade levels. Level 37 is a variation of MicrobanII level 94, created by David W. Skinner. Level 124 is dedicated to the great sci-fi-movies Starship Troopers and Starship Troopers 3 : Marauder, created by Paul Verhoeven. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 130
+  },
+  {
+    "id": 319,
+    "title": "Revenge 37",
+    "author": "Marcus Hof",
+    "description": "140 new levels. Enjoy, have fun and keep thinking like a sokoban.   ",
+    "levels": 140
+  },
+  {
+    "id": 345,
+    "title": "Revenge 38",
+    "author": "Marcus Hof",
+    "description": "56 new levels. Enjoy, have fun and keep thinking like a sokoban.\\r\\n  ",
+    "levels": 56
+  },
+  {
+    "id": 423,
+    "title": "Revenge 39",
+    "author": "Marcus Hof",
+    "description": "50 new levels. It is the last \\'RevengeXX\\'-collection. Thank you for\\r\\nplaying. I hope you had fun playing and solving the puzzles. Enjoy,\\r\\nhave fun and keep thinking as a sokoban.\\r\\n  ",
+    "levels": 50
+  },
+  {
+    "id": 914,
+    "title": "RIBOYO",
+    "author": "RIBOYO",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 117,
+    "title": "Richard Weston Collection",
+    "author": "Richard Weston",
+    "description": "The following levels are best for ages 10+. Some (Levels 1,3 and 10) are deviously difficult, but ARE possible.",
+    "levels": 10
+  },
+  {
+    "id": 845,
+    "title": "rikyman",
+    "author": "rikitin",
+    "description": null,
+    "levels": 52
+  },
+  {
+    "id": 506,
+    "title": "Roger Delaporte",
+    "author": "Roger Delaporte",
+    "description": "",
+    "levels": 151
+  },
+  {
+    "id": 622,
+    "title": "Roland collection",
+    "author": "Soko6",
+    "description": "The levels in this set were collected, documented and published by Sokoplaza members. Pack author: Soko6. Pack supervisor: Findus.\r\n\r\nPublished on Let's logic by Mark, with the permission of author and at the wish of Findus. At the request of author and supervisor, this collection must not be uploaded to Bjorn Kallmark's site, and must not be a part of any shareware Sokoban program.\r\n\r\nThe collection has no duplicates according to other collections, already on Let's logic site.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 70
+  },
+  {
+    "id": 644,
+    "title": "Rooms",
+    "author": "Bobby",
+    "description": "Mathematical puzzles ;-)",
+    "levels": 8
+  },
+  {
+    "id": 859,
+    "title": "Saquarema",
+    "author": "Jorge Gloria",
+    "description": "Saquarema is my beautiful city in the State of Rio de Janeiro, Brazil",
+    "levels": 40
+  },
+  {
+    "id": 13,
+    "title": "Sasquatch 01",
+    "author": "David W. Skinner",
+    "description": "Sasquatch (50 puzzles, released January, 1999) This is my first set. Scott Lindhurst describes them as generally of just the right difficulty to be fun: not too easy, but (usually) not so hard that you get frustrated.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 50
+  },
+  {
+    "id": 360,
+    "title": "Sasquatch 01 Arranged",
+    "author": "York Shen",
+    "description": "Arrangements of David W. Skinner\\'s levels\\r\\nThey are published with David W. Skinner\\'s permission\\r\\noriginal level page: http://users.bentonrea.com/~sasquatch/sokoban/",
+    "levels": 37
+  },
+  {
+    "id": 14,
+    "title": "Sasquatch 02",
+    "author": "David W. Skinner",
+    "description": "Mas Sasquatch (50 puzzles, released August, 1999)",
+    "levels": 50
+  },
+  {
+    "id": 361,
+    "title": "Sasquatch 02 Arranged",
+    "author": "York Shen",
+    "description": "Arrangements of David W. Skinner\\'s levels\\r\\nThey are published with David W. Skinner\\'s permission\\r\\noriginal level page: http://users.bentonrea.com/~sasquatch/sokoban/",
+    "levels": 52
+  },
+  {
+    "id": 15,
+    "title": "Sasquatch 03",
+    "author": "David W. Skinner",
+    "description": "Sasquatch III (50 puzzles, released June, 2000) This set ranges in difficulty from medium to very hard. Thirtyone of these levels explore some form of design symmetry. It is interesting (to me at least) to solve levels in which sections are reversed or rotated. Each transformation often suggests different approaches to the solution. However, sometimes the confusion created requires that each section be solved from scratch. Sometimes, I find levels in my earlier sets which I would do differently today. Included here are improved versions of two previous levels. Sasquatch III (41) = Mas Sasquatch (46) Sasquatch III (48) = Sasquatch (49)",
+    "levels": 50
+  },
+  {
+    "id": 362,
+    "title": "Sasquatch 03 Arranged",
+    "author": "York Shen",
+    "description": "Arrangements of David W. Skinner\\'s levels\\r\\nThey are published with David W. Skinner\\'s permission\\r\\noriginal level page: http://users.bentonrea.com/~sasquatch/sokoban/",
+    "levels": 99
+  },
+  {
+    "id": 16,
+    "title": "Sasquatch 04",
+    "author": "David W. Skinner",
+    "description": "Sasquatch IV (50 puzzles, released March 2001) These range in difficulty about like Sasquatch III. As always, I've tried to explore a wide variety of puzzle types.",
+    "levels": 50
+  },
+  {
+    "id": 363,
+    "title": "Sasquatch 04 Arranged",
+    "author": "York Shen",
+    "description": "Arrangements of David W. Skinner\\'s levels\\r\\nThey are published with David W. Skinner\\'s permission\\r\\noriginal level page: http://users.bentonrea.com/~sasquatch/sokoban/",
+    "levels": 39
+  },
+  {
+    "id": 17,
+    "title": "Sasquatch 05",
+    "author": "David W. Skinner",
+    "description": "Sasquatch V (50 puzzles, released December, 2001) Again, a wide variety. This set contains several puzzles which exceed the 31x18 size limit of my previous sets.",
+    "levels": 50
+  },
+  {
+    "id": 364,
+    "title": "Sasquatch 05 Arranged",
+    "author": "York Shen",
+    "description": "Arrangements of David W. Skinner\\'s levels\\r\\nThey are published with David W. Skinner\\'s permission\\r\\noriginal level page: http://users.bentonrea.com/~sasquatch/sokoban/",
+    "levels": 62
+  },
+  {
+    "id": 18,
+    "title": "Sasquatch 06",
+    "author": "David W. Skinner",
+    "description": "Sasquatch VI (50 puzzles, released October, 2002) This set, is a symmetrical feast. Forty of these levels involve some form of symmetry. There is also a sequence of levels where I explore the possibilities of working within squares of various sizes. This set contains several puzzles which exceed the 31x18 size limit of my first sets.",
+    "levels": 50
+  },
+  {
+    "id": 365,
+    "title": "Sasquatch 06 Arranged",
+    "author": "York Shen",
+    "description": "Arrangements of David W. Skinner\\'s levels\\r\\nThey are published with David W. Skinner\\'s permission\\r\\noriginal level page: http://users.bentonrea.com/~sasquatch/sokoban/",
+    "levels": 96
+  },
+  {
+    "id": 19,
+    "title": "Sasquatch 07",
+    "author": "David W. Skinner",
+    "description": "Sasquatch VII (50 puzzles, released June 2004) This set has a lot of symmetry but not as much as Sasquatch VI. I tried to do more &quot;normal&quot; puzzles this time. It also contains more expreiments with squares plus other shapes such as diamonds and a circle. As usual several oversize puzzles are at the end of the set.",
+    "levels": 50
+  },
+  {
+    "id": 366,
+    "title": "Sasquatch 07 Arranged",
+    "author": "York Shen",
+    "description": "Arrangements of David W. Skinner\\'s levels\\r\\nThey are published with David W. Skinner\\'s permission\\r\\noriginal level page: http://users.bentonrea.com/~sasquatch/sokoban/",
+    "levels": 134
+  },
+  {
+    "id": 20,
+    "title": "Sasquatch 08",
+    "author": "David W. Skinner",
+    "description": "50 puzzles, released March 2008. This set contains improved versions of two previous levels. Sasquatch VIII #37 = Sasquatch #31 Sasquatch VIII #38 = Mas Sasquatch #9",
+    "levels": 50
+  },
+  {
+    "id": 26,
+    "title": "Sasquatch 09",
+    "author": "David W. Skinner",
+    "description": "About one third of these are \"normal\" puzzles while the others are \"symetricals\" with lots of squares, diamonds and other shapes. Sasquatch IX #16 is an improved version of Sasquatch #15.",
+    "levels": 50
+  },
+  {
+    "id": 206,
+    "title": "Sasquatch 10",
+    "author": "David W. Skinner",
+    "description": "Sasquatch X (50 puzzles, released July 2010)   ",
+    "levels": 50
+  },
+  {
+    "id": 207,
+    "title": "Sasquatch 11",
+    "author": "David W. Skinner",
+    "description": "Sasquatch XI (50 puzzles, released September 2010)   ",
+    "levels": 50
+  },
+  {
+    "id": 340,
+    "title": "Sasquatch 12",
+    "author": "David W. Skinner",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 697,
+    "title": "SBMendonca (Livres)",
+    "author": "TIAOA",
+    "description": "Easy and medium levels, game puzzle paciecia and mental exercise.",
+    "levels": 37
+  },
+  {
+    "id": 710,
+    "title": "SBMendonca (Modifications)",
+    "author": "TIAOA",
+    "description": "Easy and medium levels, game puzzle paciecia and mental exercise.",
+    "levels": 221
+  },
+  {
+    "id": 544,
+    "title": "SBMendonca (Remodeled)",
+    "author": "TIAOA",
+    "description": "Puzzles by SBM pack remodeled by some Friends",
+    "levels": 41
+  },
+  {
+    "id": 694,
+    "title": "SBMendonca (Years of my life) (81)",
+    "author": "TIAOA",
+    "description": "Easy and medium levels, game puzzle paciecia and mental exercise.",
+    "levels": 84
+  },
+  {
+    "id": 542,
+    "title": "SBMendonca 01",
+    "author": "TIAOA",
+    "description": "Easy and medium levels, game puzzle paciecia and mental exercise.",
+    "levels": 100
+  },
+  {
+    "id": 545,
+    "title": "SBMendonca 02",
+    "author": "TIAOA",
+    "description": "Easy and medium levels, game puzzle paciencia and mental exercise.",
+    "levels": 50
+  },
+  {
+    "id": 612,
+    "title": "SBMendonca 03",
+    "author": "TIAOA",
+    "description": "Easy and medium levels, game puzzle paciecia and mental exercise.",
+    "levels": 61
+  },
+  {
+    "id": 618,
+    "title": "SBMendonca 04",
+    "author": "TIAOA",
+    "description": "Easy and medium levels, game puzzle paciecia and mental exercise.",
+    "levels": 44
+  },
+  {
+    "id": 666,
+    "title": "SBMendonca 05",
+    "author": "TIAOA",
+    "description": "Easy and medium levels, game puzzle paciecia and mental exercise.",
+    "levels": 71
+  },
+  {
+    "id": 699,
+    "title": "SBMendonca 06",
+    "author": "TIAOA",
+    "description": "Easy and medium levels, game puzzle paciecia and mental exercise.",
+    "levels": 145
+  },
+  {
+    "id": 82,
+    "title": "Scoria 01",
+    "author": "Thomas Reinke",
+    "description": "This is my first level set in around a year. All of the levels are easy, with only 3 boxes.",
+    "levels": 20
+  },
+  {
+    "id": 83,
+    "title": "Scoria 02",
+    "author": "Thomas Reinke",
+    "description": "This is the second set in the series. All 20 levels have 4 boxes.",
+    "levels": 20
+  },
+  {
+    "id": 84,
+    "title": "Scoria 03",
+    "author": "Thomas Reinke",
+    "description": "20 levels, all with 5 boxes. There is a variety of difficulty here, but nothing too easy or hard. As always, comments are appreciated.",
+    "levels": 20
+  },
+  {
+    "id": 987,
+    "title": "second",
+    "author": "ark127",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 543,
+    "title": "Secundus gradus ad Olympo",
+    "author": "Přemysl Zíka",
+    "description": "Dedicated to my daughter Zdeòka",
+    "levels": 76
+  },
+  {
+    "id": 28,
+    "title": "Serena 01",
+    "author": "Eric F. Tchong",
+    "description": "First of the Serena series.",
+    "levels": 100
+  },
+  {
+    "id": 181,
+    "title": "Serena 02",
+    "author": "Eric F. Tchong",
+    "description": "Serena2 series.   ",
+    "levels": 40
+  },
+  {
+    "id": 182,
+    "title": "Serena 03",
+    "author": "Eric F. Tchong",
+    "description": "Serena3 dedicated to the 26 most beautiful women in the world.   ",
+    "levels": 26
+  },
+  {
+    "id": 183,
+    "title": "Serena 04",
+    "author": "Eric F. Tchong",
+    "description": "Serena4 Enjoy and greetings from Aruba.   ",
+    "levels": 40
+  },
+  {
+    "id": 184,
+    "title": "Serena 05",
+    "author": "Eric F. Tchong",
+    "description": "Serena5 series   ",
+    "levels": 40
+  },
+  {
+    "id": 185,
+    "title": "Serena 06",
+    "author": "Eric F. Tchong",
+    "description": "Serena6 series   ",
+    "levels": 40
+  },
+  {
+    "id": 186,
+    "title": "Serena 07",
+    "author": "Eric F. Tchong",
+    "description": "Serena7 series   ",
+    "levels": 40
+  },
+  {
+    "id": 187,
+    "title": "Serena 08",
+    "author": "Eric F. Tchong",
+    "description": "100 Levels for serena8. Enjoy these levels from Aruba...   ",
+    "levels": 100
+  },
+  {
+    "id": 188,
+    "title": "Serena 09",
+    "author": "Eric F. Tchong",
+    "description": "The last one of the serena series.   ",
+    "levels": 100
+  },
+  {
+    "id": 102,
+    "title": "Serg Belyaev 01",
+    "author": "Serg Belyaev",
+    "description": "Serg Belyaev collection 1   ",
+    "levels": 100
+  },
+  {
+    "id": 168,
+    "title": "Serg Belyaev 02",
+    "author": "Serg Belyaev",
+    "description": "Serg Belyaev collection 2   ",
+    "levels": 100
+  },
+  {
+    "id": 169,
+    "title": "Serg Belyaev 03",
+    "author": "Serg Belyaev",
+    "description": "Serg Belyaev collection 3   ",
+    "levels": 100
+  },
+  {
+    "id": 170,
+    "title": "Serg Belyaev 04",
+    "author": "Serg Belyaev",
+    "description": "Serg Belyaev collection 4   ",
+    "levels": 99
+  },
+  {
+    "id": 171,
+    "title": "Serg Belyaev 05",
+    "author": "Serg Belyaev",
+    "description": "Serg Belyaev collection 5   ",
+    "levels": 100
+  },
+  {
+    "id": 172,
+    "title": "Serg Belyaev 06",
+    "author": "Serg Belyaev",
+    "description": "Serg Belyaev collection 6   ",
+    "levels": 40
+  },
+  {
+    "id": 202,
+    "title": "Sharpen Collection",
+    "author": "Sven Egevad",
+    "description": "Selected levels from Sven Egevads collection made harder.   ",
+    "levels": 150
+  },
+  {
+    "id": 496,
+    "title": "shengli03daifa",
+    "author": "",
+    "description": "",
+    "levels": 0
+  },
+  {
+    "id": 904,
+    "title": "Simple",
+    "author": "SLTCPE",
+    "description": null,
+    "levels": 15
+  },
+  {
+    "id": 35,
+    "title": "Simple Collection",
+    "author": "Phil Shapiro",
+    "description": "Simple levels for children.",
+    "levels": 61
+  },
+  {
+    "id": 509,
+    "title": "Simplistic",
+    "author": "yotyot",
+    "description": "",
+    "levels": 4
+  },
+  {
+    "id": 214,
+    "title": "Simply",
+    "author": "Lars Nilsson",
+    "description": "Collection by Lars Nilsson   ",
+    "levels": 24
+  },
+  {
+    "id": 458,
+    "title": "Small and medium remodels",
+    "author": "gyjgw",
+    "description": "gyjgw - small and medium remodels;;amp;;#x0A;\\r\\nEmail: jd_sokoban@abelmartin.com\\r\\nDate: March 2013\\r\\n\\r\\nSelection of remodels of \\\"gyjgw\\\", of small and medium size, by Jordi \\r\\nDomÃ©nech.\\r\\n\\r\\nThis collection was downloaded from:\\r\\n\\\"Sokoban. The beautiful world of remodels\\\"\\r\\nhttp://sokoban-jd.blogspot.com/\\r\\n\\r\\nThese levels are copyright (c) by gyjgw and the authors of each puzzle\\r\\nand may be freely distributed for non-commercial use provided they remain \\r\\nunchanged, credited with the author\\'s name, and provided the author \\r\\nis notified.",
+    "levels": 82
+  },
+  {
+    "id": 88,
+    "title": "Small Chessboards",
+    "author": "Jordi Doménech",
+    "description": "40 small chessboards for fans",
+    "levels": 40
+  },
+  {
+    "id": 944,
+    "title": "Small Levels",
+    "author": "XIAN",
+    "description": null,
+    "levels": 40
+  },
+  {
+    "id": 927,
+    "title": "Small Things",
+    "author": "somenobody577",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 43,
+    "title": "SokEvo",
+    "author": "Lee J Haywood",
+    "description": "The SokEvo collection of Sokoban puzzle designs were generated by a program that used random numbers and a solving program to 'evolve' them, primarily using the least number of moves required to solve a design as its fitness value.",
+    "levels": 107
+  },
+  {
+    "id": 44,
+    "title": "SokHard",
+    "author": "Lee J Haywood",
+    "description": "The SokHard collection of Sokoban puzzle designs were generated by a program that used random numbers and Brian Damgaard's YASGen program to rapidly 'evolve' them, using the least number of pushes required to solve a design as its fitness value. Most of these designs feature a single target/goal area.",
+    "levels": 169
+  },
+  {
+    "id": 317,
+    "title": "Soko",
+    "author": "Erim Sever",
+    "description": "   ",
+    "levels": 261
+  },
+  {
+    "id": 524,
+    "title": "Soko Bonus",
+    "author": "Einar Saukas",
+    "description": "A single level originally distributed as sample with the freeware game &quot;SOKO-BAN&quot; produced by ZX-SOFT Brazil for the ZX-Spectrum, currently available at http://www.worldofspectrum.org/infoseekid.cgi?id=0017733 This level can be freely distributed and/or used commercially provided it remains unchanged and the author is properly credited.",
+    "levels": 1
+  },
+  {
+    "id": 444,
+    "title": "Sokoban Junior 1",
+    "author": "Laura Wheeler",
+    "description": "Set:       Sokoban Junior 1",
+    "levels": 60
+  },
+  {
+    "id": 445,
+    "title": "Sokoban Junior 2",
+    "author": "Laura Wheeler",
+    "description": "Set:       Sokoban Junior 2",
+    "levels": 54
+  },
+  {
+    "id": 203,
+    "title": "Sokoban Online",
+    "author": "François Marques",
+    "description": "A small collection of levels without pretetions created one day of idleness whereas I missed inspiration.   ",
+    "levels": 15
+  },
+  {
+    "id": 880,
+    "title": "Sokoban Touch",
+    "author": "Zera",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 42,
+    "title": "Sokoban2K",
+    "author": "Brian Kent",
+    "description": "This collection is from Brian Kent's Sokoban 2K",
+    "levels": 50
+  },
+  {
+    "id": 981,
+    "title": "SokobanLandDX",
+    "author": "Quase1Otaku",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 698,
+    "title": "Sokobet",
+    "author": "DrFogh",
+    "description": "Collection: Sokobet\r\nAuthor: DrFogh\r\nEmail: bjertrup58@gmail.com\r\nURL: www.sokoban.dk\r\nDate of Last Change: 2016-02-06  00:01:49\r\n\r\nRight through the alfabet. Because it is the danish alfabet, you will get a few bonus levels.\r\nCan be shared at your sokoban site, if you ask and show this text and the above information.\r\nEnjoy.",
+    "levels": 29
+  },
+  {
+    "id": 325,
+    "title": "Sokobig 70",
+    "author": "Howard Abed",
+    "description": "   ",
+    "levels": 69
+  },
+  {
+    "id": 324,
+    "title": "Sokobig 80",
+    "author": "Howard Abed",
+    "description": "   ",
+    "levels": 80
+  },
+  {
+    "id": 326,
+    "title": "Sokobig Remodels",
+    "author": "Various Authors",
+    "description": "   ",
+    "levels": 9
+  },
+  {
+    "id": 882,
+    "title": "Sokobonk",
+    "author": "sokobonk",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 94,
+    "title": "SokoChallenge",
+    "author": "Kevin Cassol",
+    "description": "A small number of tight levels.",
+    "levels": 25
+  },
+  {
+    "id": 597,
+    "title": "SokoCreation",
+    "author": "Howard Abed",
+    "description": "",
+    "levels": 109
+  },
+  {
+    "id": 851,
+    "title": "Sokocrisis",
+    "author": "Vipul Patel",
+    "description": "",
+    "levels": 34
+  },
+  {
+    "id": 45,
+    "title": "Sokodeal",
+    "author": "Vipul Patel",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 1021,
+    "title": "SokoExt",
+    "author": "Antony",
+    "description": null,
+    "levels": 36
+  },
+  {
+    "id": 250,
+    "title": "Sokogen-990602 Levels",
+    "author": "Jaques Duthen",
+    "description": "Jacques Duthen has created a new set of Sokoban puzzles called \"sokogen-990602\". It contains 78 levels and is slightly more difficult than the Dimitry ;;amp;; Yorick set   ",
+    "levels": 78
+  },
+  {
+    "id": 828,
+    "title": "Sokoking 01",
+    "author": "PK2497",
+    "description": "",
+    "levels": 13
+  },
+  {
+    "id": 118,
+    "title": "SokoLasse",
+    "author": "Lars Nilsson",
+    "description": "SokoLasse collection",
+    "levels": 50
+  },
+  {
+    "id": 705,
+    "title": "Sokolasse 2",
+    "author": "Lars Nilsson",
+    "description": "",
+    "levels": 31
+  },
+  {
+    "id": 68,
+    "title": "Sokolate",
+    "author": "François Marques",
+    "description": "\"Life is like a box of chocolate, you never know what you get!\" - Mr. Gump - It is in this collection that I place my small levels, which are not difficult enough to be in Sokompact and a little too difficult to find their place in a collection for beginners.",
+    "levels": 44
+  },
+  {
+    "id": 446,
+    "title": "SokoMan 1",
+    "author": "Lena Pankratova",
+    "description": "Set:       SokoMan 1",
+    "levels": 50
+  },
+  {
+    "id": 447,
+    "title": "SokoMan 2",
+    "author": "Lena Pankratova",
+    "description": "Set:       SokoMan 2",
+    "levels": 50
+  },
+  {
+    "id": 448,
+    "title": "SokoMan 3",
+    "author": "Lena Pankratova",
+    "description": "Set:       SokoMan 3",
+    "levels": 50
+  },
+  {
+    "id": 449,
+    "title": "SokoMan 4",
+    "author": "Lena Pankratova",
+    "description": "Set:       SokoMan 4",
+    "levels": 50
+  },
+  {
+    "id": 473,
+    "title": "Sokomania",
+    "author": "Thomas Reinke",
+    "description": "I found this set of 125 levels while reminiscing. Most of the levels\\r\\nsuck, but some are good.\\r\\n  ",
+    "levels": 124
+  },
+  {
+    "id": 241,
+    "title": "Sokomet",
+    "author": "Morganine",
+    "description": "   ",
+    "levels": 71
+  },
+  {
+    "id": 984,
+    "title": "SOKOmini",
+    "author": "DaveX",
+    "description": "Levels of this homebrew sokoban game\r\nhttps://www.pokemon-mini.net/games/sokomini/",
+    "levels": 7
+  },
+  {
+    "id": 51,
+    "title": "Sokompact",
+    "author": "François Marques",
+    "description": "Sokompact (Soko Must Place All Cans one Targets;) This collection contains only very small levels which were considered to be rather difficult. Each level of this collection took more than ten minutes to solve for a good player.",
+    "levels": 51
+  },
+  {
+    "id": 500,
+    "title": "Sokophobia",
+    "author": "Vipul Patel",
+    "description": "Last 13 levels are remodels of Grigr challange set",
+    "levels": 30
+  },
+  {
+    "id": 330,
+    "title": "SokoStation",
+    "author": "Ghislain Martin",
+    "description": "Date of Last Change:   Set:       SokoStation Email:     sokoban@wanadoo.fr Homepage:  http://sokoban.fr/   ",
+    "levels": 380
+  },
+  {
+    "id": 450,
+    "title": "Soloban",
+    "author": "François Marques",
+    "description": "Set:       Soloban",
+    "levels": 8
+  },
+  {
+    "id": 572,
+    "title": "Sonic 1",
+    "author": "Aleksey Krupenko",
+    "description": "This collection is included in the program \"Sokoban\", by Mack. Website: http://soko-ban.narod.ru/f_main.htm.",
+    "levels": 26
+  },
+  {
+    "id": 708,
+    "title": "Sonic 2",
+    "author": "Aleksey Krupenko",
+    "description": "",
+    "levels": 52
+  },
+  {
+    "id": 834,
+    "title": "Sonic 3",
+    "author": "Aleksey Krupenko",
+    "description": "",
+    "levels": 67
+  },
+  {
+    "id": 965,
+    "title": "Sonic 4",
+    "author": "Aleksey Krupenko",
+    "description": "",
+    "levels": 48
+  },
+  {
+    "id": 104,
+    "title": "Soundextensions and Circles",
+    "author": "W. M. Dekker",
+    "description": "A sound has always an extension, like \".WAV\" or \".WMA\" or \".MIDI\". Difficulty: From simple to mediate. Circles: Very easy.   ",
+    "levels": 7
+  },
+  {
+    "id": 525,
+    "title": "Spirals",
+    "author": "Kseniya Mierzejewska",
+    "description": "A small collection of large, easy spirals.",
+    "levels": 7
+  },
+  {
+    "id": 410,
+    "title": "Spiros 01",
+    "author": "Spiros Mantzoukis",
+    "description": "Collection 01 by Spiros Mantzoukis\\r\\n  ",
+    "levels": 194
+  },
+  {
+    "id": 411,
+    "title": "Spiros 02",
+    "author": "Spiros Mantzoukis",
+    "description": "Collection 02 by Spiros Mantzoukis\\r\\n  ",
+    "levels": 195
+  },
+  {
+    "id": 412,
+    "title": "Spiros 03",
+    "author": "Spiros Mantzoukis",
+    "description": "Collection 03 by Spiros Mantzoukis\\r\\n  ",
+    "levels": 200
+  },
+  {
+    "id": 413,
+    "title": "Spiros 04",
+    "author": "Spiros Mantzoukis",
+    "description": "Collection 04 by Spiros Mantzoukis\\r\\n  ",
+    "levels": 199
+  },
+  {
+    "id": 414,
+    "title": "Spiros 05",
+    "author": "Spiros Mantzoukis",
+    "description": "Collection 05 by Spiros Mantzoukis\\r\\n  ",
+    "levels": 200
+  },
+  {
+    "id": 415,
+    "title": "Spiros 06",
+    "author": "Spiros Mantzoukis",
+    "description": "Collection 06 by Spiros Mantzoukis\\r\\n  ",
+    "levels": 200
+  },
+  {
+    "id": 425,
+    "title": "Spiros 07",
+    "author": "Spiros Mantzoukis",
+    "description": "Collection 07 by Spiros Mantzoukis\\r\\n  ",
+    "levels": 200
+  },
+  {
+    "id": 709,
+    "title": "Spiros 08",
+    "author": "Spiros Mantzoukis",
+    "description": "",
+    "levels": 76
+  },
+  {
+    "id": 315,
+    "title": "Squared",
+    "author": "Dries de Clercq",
+    "description": "   ",
+    "levels": 43
+  },
+  {
+    "id": 902,
+    "title": "Standard",
+    "author": "SLTCPE",
+    "description": null,
+    "levels": 10
+  },
+  {
+    "id": 333,
+    "title": "Star",
+    "author": "Evgeny Grigoriev",
+    "description": "Date of Last Change:   Set:       GRIGoRusha Star Email:     grigr@yandex.ru Homepage:  http://grigr.narod.ru/   This Sokoban level set is published here with the author's permission.  The level set is distributed in a text format, that can be imported by most of the major Sokoban programs.  For Microsoft Windows Â® we recommend using ;;amp;;quot;Sokoban YASC\", which can be downloaded from: http://sourceforge.net/projects/sokobanyasc/  Enjoy!  SOKOBAN Project         at http://sokobano.de/ Sokoban WIKI            at http://sokobano.de/wiki/   ",
+    "levels": 30
+  },
+  {
+    "id": 832,
+    "title": "Stari Fijaker",
+    "author": "Milan Vukosavljevic",
+    "description": "",
+    "levels": 7
+  },
+  {
+    "id": 318,
+    "title": "StartWithEndPosition",
+    "author": "Erim Sever",
+    "description": "   ",
+    "levels": 12
+  },
+  {
+    "id": 435,
+    "title": "Still more",
+    "author": "J. Franklin Mentzer",
+    "description": "Date of Last Change: 2013-03-18  22:35:03;;amp;;#x0A;\\r\\nStill More levels\\r\\nby J. Franklin Mentzer <wryter@aol.com>.\\r\\nLevels from Phil Mentzer\\'s Still More Sokoban",
+    "levels": 35
+  },
+  {
+    "id": 906,
+    "title": "Storage Rabbit",
+    "author": "mkiermaier",
+    "description": "Many of the Thinking Rabbit levels have a single-entrance storage area which can be solved independently of the full level. While some storage areas are obvious to solve, others require some planning. The main purpose of this collection is find and document optimal solutions, which can then be extended to good solutions of the full original level.",
+    "levels": 78
+  },
+  {
+    "id": 33,
+    "title": "Strategy",
+    "author": "Alberto García",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 624,
+    "title": "Suitcase 01",
+    "author": "Various Authors",
+    "description": "The levels in this set were collected, documented and published by Sokoplaza members. Pack author: Various Authors. Pack supervisor: Findus.\r\n\r\nPublished on Let's logic by Mark, at the wish of Findus. At the request of supervisor, this collection must not be uploaded to Bjorn Kallmark's site, and must not be a part of any shareware Sokoban program.\r\n\r\nThe collection has no duplicates according to other collections, already on Let's logic site.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 500
+  },
+  {
+    "id": 625,
+    "title": "Suitcase 02",
+    "author": "Various Authors",
+    "description": "The levels in this set were collected, documented and published by Sokoplaza members. Pack author: Various Authors. Pack supervisor: Findus.\r\n\r\nPublished on Let's logic by Mark, at the wish of Findus. At the request of supervisor, this collection must not be uploaded to Bjorn Kallmark's site, and must not be a part of any shareware Sokoban program.\r\n\r\nThe collection has no duplicates according to other collections, already on Let's logic site.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 500
+  },
+  {
+    "id": 626,
+    "title": "Suitcase 03",
+    "author": "Various Authors",
+    "description": "The levels in this set were collected, documented and published by Sokoplaza members. Pack author: Various Authors. Pack supervisor: Findus.\r\n\r\nPublished on Let's logic by Mark, at the wish of Findus. At the request of supervisor, this collection must not be uploaded to Bjorn Kallmark's site, and must not be a part of any shareware Sokoban program.\r\n\r\nThe collection has no duplicates according to other collections, already on Let's logic site.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 500
+  },
+  {
+    "id": 627,
+    "title": "Suitcase 04",
+    "author": "Various Authors",
+    "description": "The levels in this set were collected, documented and published by Sokoplaza members. Pack author: Various Authors. Pack supervisor: Findus.\r\n\r\nPublished on Let's logic by Mark, at the wish of Findus. At the request of supervisor, this collection must not be uploaded to Bjorn Kallmark's site, and must not be a part of any shareware Sokoban program.\r\n\r\nThe collection has no duplicates according to other collections, already on Let's logic site.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 500
+  },
+  {
+    "id": 628,
+    "title": "Suitcase 05",
+    "author": "Various Authors",
+    "description": "The levels in this set were collected, documented and published by Sokoplaza members. Pack author: Various Authors. Pack supervisor: Findus.\r\n\r\nPublished on Let's logic by Mark, at the wish of Findus. At the request of supervisor, this collection must not be uploaded to Bjorn Kallmark's site, and must not be a part of any shareware Sokoban program.\r\n\r\nThe collection has no duplicates according to other collections, already on Let's logic site.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 500
+  },
+  {
+    "id": 629,
+    "title": "Suitcase 06",
+    "author": "Various Authors",
+    "description": "The levels in this set were collected, documented and published by Sokoplaza members. Pack author: Various Authors. Pack supervisor: Findus.\r\n\r\nPublished on Let's logic by Mark, at the wish of Findus. At the request of supervisor, this collection must not be uploaded to Bjorn Kallmark's site, and must not be a part of any shareware Sokoban program.\r\n\r\nThe collection has no duplicates according to other collections, already on Let's logic site.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 500
+  },
+  {
+    "id": 332,
+    "title": "Sun",
+    "author": "Evgeny Grigoriev",
+    "description": "Date of Last Change:   Set:       GRIGoRusha Sun Email:     grigr@yandex.ru Homepage:  http://grigr.narod.ru/   This Sokoban level set is published here with the author's permission.  The level set is distributed in a text format, that can be imported by most of the major Sokoban programs.  For Microsoft Windows Â® we recommend using ;;amp;;quot;Sokoban YASC\", which can be downloaded from: http://sourceforge.net/projects/sokobanyasc/  Enjoy!  SOKOBAN Project         at http://sokobano.de/ Sokoban WIKI            at http://sokobano.de/wiki/   ",
+    "levels": 10
+  },
+  {
+    "id": 526,
+    "title": "Sunday Warmup",
+    "author": "Matthias Pauligk",
+    "description": "Coffee, Ham &amp; Eggs, Sokoban...",
+    "levels": 2
+  },
+  {
+    "id": 204,
+    "title": "Svens Collection",
+    "author": "Sven Egevad",
+    "description": "Sven Egevads collection The levels are in chronological order. Levels 1-49 were made in 1992, in the old Sokoban, and 50- made 2000 and later in Notepad. All tested in Sokomind. I have made a minor change in level 525, because it was a mirrored copy of level 522. (I thanks George Petrov for his observation.)   ",
+    "levels": 1911
+  },
+  {
+    "id": 406,
+    "title": "Sylvain Gravejat",
+    "author": "Sylvain Gravejat & Guillaume Gravejat",
+    "description": "Levels by Sylvain Gravejat and Guillaume Gravejat\\r\\n  ",
+    "levels": 21
+  },
+  {
+    "id": 218,
+    "title": "Symmetrixx",
+    "author": "Seppolino",
+    "description": "",
+    "levels": 20
+  },
+  {
+    "id": 527,
+    "title": "Takaken Collection",
+    "author": "Kenichiro Takahashi",
+    "description": "These levels are copyright Ken'ichiro Takahashi (takaken).",
+    "levels": 7
+  },
+  {
+    "id": 253,
+    "title": "Tammy Rock",
+    "author": "Eric F. Tchong",
+    "description": "Tammy Rocks 29 to honor Vipul",
+    "levels": 29
+  },
+  {
+    "id": 40,
+    "title": "TBox 01",
+    "author": "Thomas Reinke",
+    "description": "More levels by a crazed 14 year old. Made using the Rbox sokoban solver.",
+    "levels": 50
+  },
+  {
+    "id": 113,
+    "title": "TBox 02",
+    "author": "Thomas Reinke",
+    "description": "Second set in the Tbox series.  50 levels.",
+    "levels": 50
+  },
+  {
+    "id": 114,
+    "title": "TBox 03",
+    "author": "Thomas Reinke",
+    "description": "The third set in the Tbox series.",
+    "levels": 25
+  },
+  {
+    "id": 115,
+    "title": "TBox 04",
+    "author": "Thomas Reinke",
+    "description": "A set of 25 levels all with the same wall pattern. Generated using Rbox.",
+    "levels": 25
+  },
+  {
+    "id": 116,
+    "title": "TBox 05",
+    "author": "Thomas Reinke",
+    "description": "50 difficult levels. Generated using Rbox.",
+    "levels": 50
+  },
+  {
+    "id": 305,
+    "title": "Template-based",
+    "author": "Marti Homs Caussa",
+    "description": "   ",
+    "levels": 16
+  },
+  {
+    "id": 695,
+    "title": "Tertius gradus ad Olympo",
+    "author": "Přemysl Zíka",
+    "description": "Dedication: to my daughter Jindøiška",
+    "levels": 65
+  },
+  {
+    "id": 49,
+    "title": "The Adventurer",
+    "author": "Ivelin Georgiev Ivanov",
+    "description": "My First Level Set, Second Edition",
+    "levels": 17
+  },
+  {
+    "id": 57,
+    "title": "The Bagatelle Collection 1",
+    "author": "David Holland",
+    "description": "Bagatelle is a French word for a trinket, from the Italian for a conjuror's trick. The collection contains fairly simple puzzles (of less difficulty than my previous collection maelstrom) of various sizes. Some of the small puzzles are easier versions of puzzles in my other collections. Others are my take on some classical Sokoban themes (goals in a line, in a cross shape, objects outside goal room for tricky start and finish). The problems posed by each puzzle are of a fairly straightforward kind, but are nevertheless quite varied. The puzzles are in roughly ascending order of difficulty.",
+    "levels": 20
+  },
+  {
+    "id": 278,
+    "title": "The Bagatelle Collection 2",
+    "author": "David Holland",
+    "description": "",
+    "levels": 12
+  },
+  {
+    "id": 729,
+    "title": "The beautiful world of remodels 1",
+    "author": "Jordi Domènech and other authors",
+    "description": "100 levels\r\nEmail: jdomenech2020@gmail.com\r\nWebsite: /sokoban-jd.blogspot.com/\r\nCopyright: (c) Jordi Domenech, and the authors of each level\r\nDate: January 2010 - July 2011\r\n\r\nAuthor's note:\r\nThis collection of remodels is dedicated to the authors with whom I have \r\nshared very good moments, and those more I learned: David Holland, \r\nstopheart, zhenying, laizhufu, and the great master and friend Přemysl Zíka.\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\r\n\r\nThese levels are copyright (c) by Jordi Domènech and the authors of each \r\nlevel and may be freely distributed for non-commercial use, provided they remain unchanged and credited with the author's name and original web site.\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
+    "levels": 0
+  },
+  {
+    "id": 730,
+    "title": "The beautiful world of remodels 2",
+    "author": "Jordi Domènech and other authors",
+    "description": "100 levels\r\nEmail: jdomenech2020@gmail.com\r\nWebsite: sokoban-jd.blogspot.com/\r\nCopyright: (c) Jordi Domenech, and the authors of each level\r\nDate: July 2011 - February 2015\r\n\r\nAuthor's note:\r\nThis collection of remodels is dedicated to the authors with whom I have \r\nshared very good moments, and those more I learned: David Holland, \r\nstopheart, zhenying, laizhufu, and the great master and friend Přemysl Zíka.\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\r\n\r\nThese levels are copyright (c) by Jordi Domènech and the authors of each \r\nlevel and may be freely distributed for non-commercial use, provided they remain unchanged and credited with the author's name and original web site.\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
+    "levels": 0
+  },
+  {
+    "id": 731,
+    "title": "The beautiful world of remodels 3",
+    "author": "Jordi Domènech and other authors",
+    "description": "100 levels\r\nEmail: jdomenech2020@gmail.com\r\nWebsite: sokoban-jd.blogspot.com/\r\nCopyright: (c) Jordi Domenech, and the authors of each level\r\nDate: April 2015 - 2017\r\n\r\nAuthor's note:\r\nThis collection of remodels is dedicated to the authors with whom I have \r\nshared very good moments, and those more I learned: David Holland, \r\nstopheart, zhenying, laizhufu, and the great master and friend Přemysl Zíka.\r\n\r\n*** UNFINISHED COLLECTION ***\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::\r\n\r\nThese levels are copyright (c) by Jordi Domènech and the authors of each \r\nlevel and may be freely distributed for non-commercial use, provided they remain unchanged and credited with the author's name and original web site.\r\n\r\n::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
+    "levels": 0
+  },
+  {
+    "id": 939,
+    "title": "the best levels",
+    "author": "sebkarns",
+    "description": null,
+    "levels": 1
+  },
+  {
+    "id": 59,
+    "title": "The Cantrip Collection 1",
+    "author": "David Holland",
+    "description": "The puzzles are all small (between 6 and 9 goals and pretty cramped), with maze and walls designed by me and computer-generated start positions. Because of the computer involvement, the start positions of the puzzles may look abstract or random. The meat of the puzzles is in the variations, the unexpected twists, and the underlying problems. The human element of design is most evident in the solved position, by construction, and I like to think of the solving process as producing order from chaos. This collection is meant for experienced solvers, or at least determined ones, as it contains probably my toughest puzzles so far. As usual I have tried to put the puzzles in rough ascending order of difficulty, but here this is even more approximate than usual as I find the puzzles difficult to compare. The puzzles have been extensively play-tested. On a good day I can actually solve them...",
+    "levels": 20
+  },
+  {
+    "id": 279,
+    "title": "The Cantrip Collection 2",
+    "author": "David Holland",
+    "description": "Date of Last Change:   Set:       Cantrip2 Email:     david@clickfest88.freeserve.co.uk Homepage:  http://www.clickfest88.freeserve.co.uk/  Archives:  http://web.archive.org/web/*/http://clickfest88.freeserve.co.uk/   This Sokoban level set is published here with the author's permission.  The level set is distributed in a text format, that can be imported by most of the major Sokoban programs.  For Microsoft Windows Â® we recommend using ;;amp;;quot;Sokoban YASC\", which can be downloaded from: http://sourceforge.net/projects/sokobanyasc/  Enjoy!  SOKOBAN Project         at http://sokobano.de/ Sokoban WIKI            at http://sokobano.de/wiki/   unfinished Sokoban collection by David Holland  Original release date: July 09 2002   ",
+    "levels": 13
+  },
+  {
+    "id": 528,
+    "title": "The First One",
+    "author": "Muhammad Umar",
+    "description": "Better luck next time.",
+    "levels": 1
+  },
+  {
+    "id": 611,
+    "title": "The House",
+    "author": "Mark",
+    "description": "It is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 2
+  },
+  {
+    "id": 994,
+    "title": "The Hunt: Mega Edition",
+    "author": "Hayderbopper",
+    "description": "For the new Roblox event. A few Sokoban puzzles were made. These were mostly just reskins of the original Sokoban set.",
+    "levels": 3
+  },
+  {
+    "id": 942,
+    "title": "The Lost City",
+    "author": "Zou Yongzhong",
+    "description": "",
+    "levels": 26
+  },
+  {
+    "id": 58,
+    "title": "The Maelstrom Collection",
+    "author": "David Holland",
+    "description": "The collection ranges from the pretty small (5 objects, 8x9 squares) through the mid-sized (13 objects, 15x11 squares) right up to the large (one puzzle with 57 objects 23x24 squares). Just browse for the kind of challenge you like. The puzzles are in rough order of difficulty. I designed the maze layout and goals for all the puzzles, and many but not all of the small puzzles use computer-generated start positions. A few of the puzzles feature unexpected twists within lengthy solutions and require substantial imagination, and the others I hope are at least interesting. A fully-featured Sokoban player (with drag and drop movement of objects, mouse movement of the man, ability to keep your place if you quit and return to the puzzle another time) is strongly recommended for the medium to larger puzzles, though not strictly necessary.",
+    "levels": 21
+  },
+  {
+    "id": 955,
+    "title": "The Magic Tower",
+    "author": "Kevin29",
+    "description": null,
+    "levels": 14
+  },
+  {
+    "id": 529,
+    "title": "The Solvers Unsolvable",
+    "author": "Matthias Pauligk",
+    "description": "All Levels are unsolvable with the most important Sokoban-Solvers.",
+    "levels": 3
+  },
+  {
+    "id": 574,
+    "title": "Thinking Rabbit Arranged",
+    "author": "Thinking Rabbit",
+    "description": "Various remodels of Thinking Rabbit's levels.",
+    "levels": 562
+  },
+  {
+    "id": 507,
+    "title": "Three parallel",
+    "author": "Jordi Doménech",
+    "description": "These levels are copyright (c) by Jordi Doménech and may be freely distributed\\r\\nfor non-commercial use provided they remain unchanged, credited with the\\r\\nauthor\\'s name, and provided the author is notified.",
+    "levels": 18
+  },
+  {
+    "id": 280,
+    "title": "Tian Lang",
+    "author": "XiBei Tian Lang",
+    "description": "",
+    "levels": 10
+  },
+  {
+    "id": 530,
+    "title": "Title Screens",
+    "author": "John Polhemus",
+    "description": "I created the following four screens for the fun of it.",
+    "levels": 4
+  },
+  {
+    "id": 531,
+    "title": "Trapdoors",
+    "author": "Wilfrid Geiser",
+    "description": "Note that there are as many o's in the title as there are trapdoors in the level. Like most levels with &quot;fixed topology&quot; this too is above all a matter of logical analysis. So if you are quick it will take you about 10 minutes to solve. 10 minutes of breathless run, not of thinking, though ;-)",
+    "levels": 1
+  },
+  {
+    "id": 631,
+    "title": "Tribute to masochists",
+    "author": "Archanfel",
+    "description": "",
+    "levels": 0
+  },
+  {
+    "id": 610,
+    "title": "Tributes",
+    "author": "Razorflame",
+    "description": "A selection of levels created as tributes to some of the best solvers and creators of Sokoban puzzles out there.  I have invoked the help of several other experts in making these levels.  Enjoy!",
+    "levels": 1
+  },
+  {
+    "id": 516,
+    "title": "Twisty",
+    "author": "Martin P. Holland",
+    "description": "The Twisty collection of Sokoban positions is copyright Martin P Holland m.holland@noether.freeserve.co.uk. These levels may be  distributed freely as long as this copyright message is retained.",
+    "levels": 3
+  },
+  {
+    "id": 1031,
+    "title": "Untitled",
+    "author": "ws13646875172",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 11,
+    "title": "V2009",
+    "author": "Shaggath",
+    "description": "Date Created: 01-01-09    Good luck :)",
+    "levels": 158
+  },
+  {
+    "id": 90,
+    "title": "V2010",
+    "author": "Shaggath",
+    "description": "",
+    "levels": 140
+  },
+  {
+    "id": 604,
+    "title": "V2014",
+    "author": "Shaggath",
+    "description": "",
+    "levels": 75
+  },
+  {
+    "id": 316,
+    "title": "Various",
+    "author": "Dries de Clercq",
+    "description": "   ",
+    "levels": 25
+  },
+  {
+    "id": 92,
+    "title": "Verticle Mobility",
+    "author": "Rick Sladkey",
+    "description": "",
+    "levels": 50
+  },
+  {
+    "id": 831,
+    "title": "Vladimir Tockic Collection",
+    "author": "Vladimir Tockic",
+    "description": "",
+    "levels": 10
+  },
+  {
+    "id": 590,
+    "title": "Volatile Catalysts",
+    "author": "Various",
+    "description": "Various remodels of my own levels made by others authors.",
+    "levels": 12
+  },
+  {
+    "id": 459,
+    "title": "Walking series",
+    "author": "Li Jinyu",
+    "description": "Li Jinyu - Walking series;;amp;;#x0A;\\r\\nEmail: jd_sokoban@abelmartin.com\\r\\nDate: March 2013\\r\\n\\r\\nThis collection was downloaded from:\\r\\n\\\"Sokoban. The beautiful world of remodels\\\"\\r\\nhttp://sokoban-jd.blogspot.com/\\r\\n\\r\\nThese levels are copyright (c) by Li Jinyu and the authors of each puzzle\\r\\nand may be freely distributed for non-commercial use provided they remain \\r\\nunchanged, credited with the author\\'s name, and provided the author \\r\\nis notified.",
+    "levels": 14
+  },
+  {
+    "id": 578,
+    "title": "Warehouse",
+    "author": "Iroh",
+    "description": "",
+    "levels": 372
+  },
+  {
+    "id": 885,
+    "title": "Welcome To The Next Level",
+    "author": "anian",
+    "description": "",
+    "levels": 313
+  },
+  {
+    "id": 886,
+    "title": "Welcome To The Next Level II",
+    "author": "Various Authors",
+    "description": "This is the second set in the series created just for the Let's Logic site.",
+    "levels": 232
+  },
+  {
+    "id": 997,
+    "title": "xiangjiang Collection",
+    "author": "xiangjiang",
+    "description": null,
+    "levels": 383
+  },
+  {
+    "id": 1020,
+    "title": "xiangjiang Collection 2 ",
+    "author": "xiangjiang",
+    "description": null,
+    "levels": 286
+  },
+  {
+    "id": 1027,
+    "title": "xiangjiang Collection 3",
+    "author": "Xiangjiang66",
+    "description": null,
+    "levels": 32
+  },
+  {
+    "id": 1028,
+    "title": "xiangjiang Collection 4",
+    "author": "Xiangjiang66",
+    "description": null,
+    "levels": 17
+  },
+  {
+    "id": 900,
+    "title": "Xibo",
+    "author": "AndrejCerjak",
+    "description": "This is slightly modified and rotated collection of  the excellent  落叶B (fallen leaves) by Mr  闲(XIAN). Because of the side passages some of the typical fibonacci moves can be avoided thus the ratio of pushes and moves  with growing levels is lower than golden section. ",
+    "levels": 12
+  },
+  {
+    "id": 918,
+    "title": "XS",
+    "author": "XIAN",
+    "description": "系列关卡",
+    "levels": 90
+  },
+  {
+    "id": 111,
+    "title": "YASGen",
+    "author": "Brian Damgaard",
+    "description": "YASGen by Brian Damgaard",
+    "levels": 28
+  },
+  {
+    "id": 475,
+    "title": "YASGood",
+    "author": "Thomas Reinke",
+    "description": "A set of 50 levels generated by the program YASGen. All of them are\\r\\nsolvable this time.\\r\\n  ",
+    "levels": 50
+  },
+  {
+    "id": 550,
+    "title": "Yasgood",
+    "author": "Sven Egevad",
+    "description": "",
+    "levels": 314
+  },
+  {
+    "id": 565,
+    "title": "York Shen Collection",
+    "author": "York Shen",
+    "description": "York Shen made a huge number of remodels, which are considered by many as quality and difficult. This collection has the majority of them, with duplicates already on the site removed (these duplicates are in Sasquatch remodels, Gyjgw collections, Arrangements collection and Small and medium remodels, as well as Microban remodels).",
+    "levels": 701
+  },
+  {
+    "id": 476,
+    "title": "Yoshio Murase's Auto-Generated",
+    "author": "Yoshio Murase",
+    "description": "This set is computer generated. Visit Yoshio Murase\\'s website and read\\r\\nmore about this.\\r\\n  ",
+    "levels": 52
+  },
+  {
+    "id": 499,
+    "title": "Yut",
+    "author": "Yut",
+    "description": "",
+    "levels": 16
+  },
+  {
+    "id": 331,
+    "title": "Zbigniew Kornas",
+    "author": "Zbigniew Kornas",
+    "description": "Date of Last Change:   Set:       ZiKo Email:     zkornas@tlen.pl Homepage:  http://www.sokoban.republika.pl/   This Sokoban level set is published here with the author's permission.  The level set is distributed in a text format, that can be imported by most of the major Sokoban programs.  For Microsoft Windows Â® we recommend using ;;amp;;quot;Sokoban YASC\", which can be downloaded from: http://sourceforge.net/projects/sokobanyasc/  Enjoy!  SOKOBAN Project         at http://sokobano.de/ Sokoban WIKI            at http://sokobano.de/wiki/   ",
+    "levels": 49
+  },
+  {
+    "id": 479,
+    "title": "Zelja",
+    "author": "Zeljko Negovanovic",
+    "description": "Collection by Zeljko\\r\\n  ",
+    "levels": 2
+  },
+  {
+    "id": 478,
+    "title": "Zelja 1",
+    "author": "Zeljko Negovanovic",
+    "description": "Zelja 1 by Zeljko Negovanovic\\r\\n  ",
+    "levels": 18
+  },
+  {
+    "id": 966,
+    "title": "Zeng Xiang Hua Collection",
+    "author": "Zeng Xiang Hua",
+    "description": "copied from http://www.game-sokoban.com/index.php?mode=ucollection&cid=452",
+    "levels": 520
+  },
+  {
+    "id": 1029,
+    "title": "Zeptocosmos",
+    "author": "Aymeric du Peloux",
+    "description": "Created from January to April 2021.\r\nA mix of easy to very difficult levels, between 3 and 10 boxes.",
+    "levels": 40
+  },
+  {
+    "id": 623,
+    "title": "Zhenying",
+    "author": "Zhenying",
+    "description": "The levels in this set were collected, documented and published by Sokoplaza members. Pack author: Zhenying. Pack supervisor: Findus.\r\n\r\nPublished on Let's logic by Mark, with the permission of author and at the wish of Findus. At the request of author and supervisor, this collection must not be uploaded to Bjorn Kallmark's site, and must not be a part of any shareware Sokoban program.\r\n\r\nThe collection has no duplicates according to other collections, already on Let's logic site.\r\n\r\nIt is Not allowed to make this collection a part of any payable Sokoban program, such as Bjorn Kallmark's sokoban etc. You can make it a part of any freeware programs though.\r\n\r\n",
+    "levels": 57
+  },
+  {
+    "id": 564,
+    "title": "Zig Zag Plus",
+    "author": "Alberto García",
+    "description": "",
+    "levels": 100
+  },
+  {
+    "id": 477,
+    "title": "Zika",
+    "author": "Zivojin Trifunovic",
+    "description": "Zika by Zivojin Trifunovic",
+    "levels": 25
+  },
+  {
+    "id": 426,
+    "title": "Zika 1",
+    "author": "Zivojin Trifunovic",
+    "description": "I keep adding new levels. Greetings.",
+    "levels": 43
+  },
+  {
+    "id": 1012,
+    "title": "Zodiac",
+    "author": "Dr Fogh",
+    "description": "Download and play as you wish. \r\nDon't publish anywhere.\r\nDon't publish uninteresting variations. \r\nYou are the judge.\r\nGive proper credit.\r\nWill eventually be part of a collection to be freely published at your site.",
+    "levels": 12
+  },
+  {
+    "id": 952,
+    "title": "Zodiac Collection",
+    "author": "Zodiac",
+    "description": "copied from http://www.game-sokoban.com/index.php?mode=ucollection&cid=312",
+    "levels": 12
+  },
+  {
+    "id": 603,
+    "title": "Zone 26",
+    "author": "Dries De Clercq",
+    "description": "A huge collection where all levels have a floor size of 26 squares.\r\nMost of these levels are quite difficult!",
+    "levels": 117
+  },
+  {
+    "id": 990,
+    "title": "我的级别",
+    "author": "wz17816136342",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 874,
+    "title": "로마",
+    "author": "Nanajyang",
+    "description": null,
+    "levels": 0
+  },
+  {
+    "id": 910,
+    "title": "푸쉬푸쉬",
+    "author": "Nanajyang",
+    "description": null,
+    "levels": 1
+  }
+]

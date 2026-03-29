@@ -1,0 +1,29 @@
+:root {
+  color: #fff7ea;
+  background:
+    radial-gradient(circle at top, rgba(255, 213, 141, 0.2), transparent 25%),
+    linear-gradient(180deg, #6f4a3b 0%, #3a241c 100%);
+  font-family:
+    "Trebuchet MS", "Verdana", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  transition:
+    transform 120ms ease,
+    filter 120ms ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.1);
+}

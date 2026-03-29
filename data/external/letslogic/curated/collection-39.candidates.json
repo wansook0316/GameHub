@@ -1,0 +1,2079 @@
+{
+  "worldId": "novoban",
+  "title": "Novoban",
+  "description": "This collection of 50 levels is intended for beginners. The difficulty of the levels is increasing. The collection ends with some medium levels. I submitted these problems to my 10 and 14 year old nephews who completed all in one day (which is not bad at all for complete beginners). However, if you are an expert, solving the whole collection in less than 45 minutes is quite a challenge.",
+  "sourceCollections": [
+    {
+      "provider": "letslogic",
+      "collectionId": "39",
+      "collectionTitle": "Novoban"
+    }
+  ],
+  "stages": [
+    {
+      "id": "novoban-001",
+      "name": "Level 1",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2763",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2763"
+      },
+      "width": 6,
+      "height": 6,
+      "grid": [
+        "######",
+        "#..###",
+        "#..YP#",
+        "#.*G.#",
+        "##...#",
+        "######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "intro",
+      "tags": [
+        "size:6x6",
+        "boxes:2",
+        "small"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-002",
+      "name": "Level 2",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2764",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2764"
+      },
+      "width": 6,
+      "height": 9,
+      "grid": [
+        "######",
+        "#..###",
+        "#..###",
+        "#..Y.#",
+        "##*#G#",
+        "#..P.#",
+        "#....#",
+        "#..###",
+        "######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:6x9",
+        "boxes:2"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-003",
+      "name": "Level 3",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2765",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2765"
+      },
+      "width": 6,
+      "height": 7,
+      "grid": [
+        "######",
+        "#..###",
+        "#..###",
+        "#.P###",
+        "#.YY.#",
+        "#G..G#",
+        "######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:6x7",
+        "boxes:2",
+        "small"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-004",
+      "name": "Level 4",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2766",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2766"
+      },
+      "width": 6,
+      "height": 7,
+      "grid": [
+        "######",
+        "#...##",
+        "#G#Y##",
+        "#..P.#",
+        "#G.Y.#",
+        "###..#",
+        "######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:6x7",
+        "boxes:2",
+        "small"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-005",
+      "name": "Level 5",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2767",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2767"
+      },
+      "width": 6,
+      "height": 7,
+      "grid": [
+        "######",
+        "###..#",
+        "#GYYG#",
+        "#.#..#",
+        "#.P..#",
+        "###..#",
+        "######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:6x7",
+        "boxes:2",
+        "small"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-006",
+      "name": "Level 6",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2768",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2768"
+      },
+      "width": 8,
+      "height": 9,
+      "grid": [
+        "########",
+        "###..###",
+        "#....###",
+        "#...G###",
+        "###.#PG#",
+        "###.YY.#",
+        "###..Y.#",
+        "###G.###",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:8x9",
+        "boxes:3",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-007",
+      "name": "Level 7",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2769",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2769"
+      },
+      "width": 7,
+      "height": 7,
+      "grid": [
+        "#######",
+        "##GGG##",
+        "#.YYYG#",
+        "#.Y+Y.#",
+        "#GYYY.#",
+        "##GG..#",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:7x7",
+        "boxes:8",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-008",
+      "name": "Level 8",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2770",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2770"
+      },
+      "width": 8,
+      "height": 8,
+      "grid": [
+        "########",
+        "##....##",
+        "#.Y##.##",
+        "#......#",
+        "##..GPG#",
+        "##Y#.###",
+        "##...###",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:8x8",
+        "boxes:2",
+        "small"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-009",
+      "name": "Level 9",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2771",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2771"
+      },
+      "width": 8,
+      "height": 7,
+      "grid": [
+        "########",
+        "##..####",
+        "#......#",
+        "#.GG#Y.#",
+        "###..Y.#",
+        "#####P.#",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:8x7",
+        "boxes:2",
+        "small"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-010",
+      "name": "Level 10",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2772",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2772"
+      },
+      "width": 10,
+      "height": 9,
+      "grid": [
+        "##########",
+        "#####...##",
+        "#####.#.##",
+        "#..#.Y...#",
+        "#...Y..#.#",
+        "#.GG.#...#",
+        "###P.#####",
+        "###..#####",
+        "##########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:10x9",
+        "boxes:2"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-011",
+      "name": "Level 11",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2773",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2773"
+      },
+      "width": 9,
+      "height": 7,
+      "grid": [
+        "#########",
+        "###...###",
+        "###PYG..#",
+        "#..*#...#",
+        "#...YG.##",
+        "#####..##",
+        "#########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:9x7",
+        "boxes:3",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-012",
+      "name": "Level 12",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2774",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2774"
+      },
+      "width": 7,
+      "height": 8,
+      "grid": [
+        "#######",
+        "#..####",
+        "#.G...#",
+        "#.PYY.#",
+        "##..###",
+        "##G.###",
+        "##..###",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:7x8",
+        "boxes:2",
+        "small"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-013",
+      "name": "Level 13",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2775",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2775"
+      },
+      "width": 7,
+      "height": 8,
+      "grid": [
+        "#######",
+        "##..G##",
+        "#.Y#G##",
+        "#....##",
+        "##.#..#",
+        "##Y.P.#",
+        "##...##",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:7x8",
+        "boxes:2",
+        "small"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-014",
+      "name": "Level 14",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2776",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2776"
+      },
+      "width": 8,
+      "height": 7,
+      "grid": [
+        "########",
+        "####...#",
+        "####...#",
+        "#G*...##",
+        "#.Y#..##",
+        "#P.#..##",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:8x7",
+        "boxes:2",
+        "small",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-015",
+      "name": "Level 15",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2777",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2777"
+      },
+      "width": 6,
+      "height": 7,
+      "grid": [
+        "######",
+        "#GP###",
+        "#..###",
+        "#.Y..#",
+        "#.YG.#",
+        "#..###",
+        "######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:6x7",
+        "boxes:2",
+        "small"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-016",
+      "name": "Level 16",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2778",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2778"
+      },
+      "width": 10,
+      "height": 11,
+      "grid": [
+        "##########",
+        "####..####",
+        "####..####",
+        "####..####",
+        "#...#.YP.#",
+        "#.....YYG#",
+        "###.###..#",
+        "###.G#####",
+        "##...#####",
+        "##G..#####",
+        "##########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "hard",
+      "tags": [
+        "size:10x11",
+        "boxes:3",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-017",
+      "name": "Level 17",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2779",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2779"
+      },
+      "width": 11,
+      "height": 8,
+      "grid": [
+        "###########",
+        "###########",
+        "####.P.####",
+        "##.G.*.G.##",
+        "#.YGY*YGY.#",
+        "#..##.##..#",
+        "#.........#",
+        "###########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:11x8",
+        "boxes:6",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-018",
+      "name": "Level 18",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2780",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2780"
+      },
+      "width": 8,
+      "height": 8,
+      "grid": [
+        "########",
+        "##....G#",
+        "##.###G#",
+        "##.#...#",
+        "#..#.Y.#",
+        "#..P.Y##",
+        "#..#..##",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:8x8",
+        "boxes:2",
+        "small",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-019",
+      "name": "Level 19",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2781",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2781"
+      },
+      "width": 9,
+      "height": 7,
+      "grid": [
+        "#########",
+        "###..####",
+        "#....#PG#",
+        "#....YYG#",
+        "#..##.YG#",
+        "#####...#",
+        "#########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:9x7",
+        "boxes:3",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-020",
+      "name": "Level 20",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2782",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2782"
+      },
+      "width": 8,
+      "height": 8,
+      "grid": [
+        "########",
+        "##.P.###",
+        "##.#...#",
+        "##YG*#.#",
+        "#.YG*..#",
+        "#.#..###",
+        "#....###",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:8x8",
+        "boxes:4",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-021",
+      "name": "Level 21",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2783",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2783"
+      },
+      "width": 9,
+      "height": 9,
+      "grid": [
+        "#########",
+        "##..#####",
+        "##YP#####",
+        "##GY#####",
+        "##GY..###",
+        "#.G#...##",
+        "#.......#",
+        "#####...#",
+        "#########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "hard",
+      "tags": [
+        "size:9x9",
+        "boxes:3",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-022",
+      "name": "Level 22",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2784",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2784"
+      },
+      "width": 7,
+      "height": 10,
+      "grid": [
+        "#######",
+        "#..####",
+        "#.P..##",
+        "#G.#Y##",
+        "##GY..#",
+        "#.YG#.#",
+        "#.#...#",
+        "#....##",
+        "###..##",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:7x10",
+        "boxes:3",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-023",
+      "name": "Level 23",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2785",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2785"
+      },
+      "width": 10,
+      "height": 7,
+      "grid": [
+        "##########",
+        "##..#..###",
+        "#.Y.#.Y..#",
+        "#..GPG...#",
+        "##Y.#.Y###",
+        "##.G.G.###",
+        "##########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:10x7",
+        "boxes:4",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-024",
+      "name": "Level 24",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2786",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2786"
+      },
+      "width": 8,
+      "height": 6,
+      "grid": [
+        "########",
+        "#..#####",
+        "#..G*G.#",
+        "#.Y.Y.P#",
+        "#...####",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:8x6",
+        "boxes:3",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-025",
+      "name": "Level 25",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2787",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2787"
+      },
+      "width": 7,
+      "height": 7,
+      "grid": [
+        "#######",
+        "#G.G.G#",
+        "#...#.#",
+        "##..Y.#",
+        "##.YY##",
+        "##..P##",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:7x7",
+        "boxes:3",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-026",
+      "name": "Level 26",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2788",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2788"
+      },
+      "width": 7,
+      "height": 7,
+      "grid": [
+        "#######",
+        "##..###",
+        "##...##",
+        "#.PYY.#",
+        "#.#.#.#",
+        "#GG...#",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:7x7",
+        "boxes:2",
+        "small"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-027",
+      "name": "Level 27",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2789",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2789"
+      },
+      "width": 7,
+      "height": 8,
+      "grid": [
+        "#######",
+        "###.G##",
+        "###..##",
+        "#.YY..#",
+        "#.....#",
+        "##Y#.##",
+        "##GPG##",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:7x8",
+        "boxes:3",
+        "small",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-028",
+      "name": "Level 28",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2790",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2790"
+      },
+      "width": 8,
+      "height": 7,
+      "grid": [
+        "########",
+        "###...##",
+        "###Y#.##",
+        "#..YPY.#",
+        "#.#....#",
+        "#GGG.###",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:8x7",
+        "boxes:3",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-029",
+      "name": "Level 29",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2791",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2791"
+      },
+      "width": 10,
+      "height": 7,
+      "grid": [
+        "##########",
+        "#....#####",
+        "#..GY#####",
+        "##*+Y....#",
+        "##.GY#...#",
+        "###..#####",
+        "##########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "hard",
+      "tags": [
+        "size:10x7",
+        "boxes:4",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-030",
+      "name": "Level 30",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2792",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2792"
+      },
+      "width": 8,
+      "height": 6,
+      "grid": [
+        "########",
+        "##.G...#",
+        "#.Y*Y#.#",
+        "#.#P...#",
+        "#..G.###",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:8x6",
+        "boxes:3",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-031",
+      "name": "Level 31",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2793",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2793"
+      },
+      "width": 9,
+      "height": 6,
+      "grid": [
+        "#########",
+        "##GGGGP##",
+        "#..Y.#Y.#",
+        "#..Y..Y.#",
+        "#..##...#",
+        "#########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:9x6",
+        "boxes:4",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-032",
+      "name": "Level 32",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2794",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2794"
+      },
+      "width": 7,
+      "height": 6,
+      "grid": [
+        "#######",
+        "####.P#",
+        "#..YY.#",
+        "#.G.Y.#",
+        "##GG.##",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "easy",
+      "tags": [
+        "size:7x6",
+        "boxes:3",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-033",
+      "name": "Level 33",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2795",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2795"
+      },
+      "width": 8,
+      "height": 8,
+      "grid": [
+        "########",
+        "#.GPG..#",
+        "#.Y.Y..#",
+        "##*#*###",
+        "#.....##",
+        "#.....##",
+        "#..#####",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:8x8",
+        "boxes:4",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-034",
+      "name": "Level 34",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2796",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2796"
+      },
+      "width": 8,
+      "height": 7,
+      "grid": [
+        "########",
+        "#.G...##",
+        "#..YGG##",
+        "###Y*###",
+        "#.YP...#",
+        "#......#",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:8x7",
+        "boxes:4",
+        "small",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-035",
+      "name": "Level 35",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2797",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2797"
+      },
+      "width": 7,
+      "height": 8,
+      "grid": [
+        "#######",
+        "###..##",
+        "#....##",
+        "#.#.GG#",
+        "#.YYYP#",
+        "###.#.#",
+        "###..G#",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:7x8",
+        "boxes:3",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-036",
+      "name": "Level 36",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2798",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2798"
+      },
+      "width": 7,
+      "height": 6,
+      "grid": [
+        "#######",
+        "###...#",
+        "#.YYYP#",
+        "#GGG.##",
+        "#....##",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:7x6",
+        "boxes:3",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-037",
+      "name": "Level 37",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2799",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2799"
+      },
+      "width": 7,
+      "height": 8,
+      "grid": [
+        "#######",
+        "###...#",
+        "##.P..#",
+        "##.Y.##",
+        "#.Y*.##",
+        "#.#G.##",
+        "#..G###",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:7x8",
+        "boxes:3",
+        "small",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-038",
+      "name": "Level 38",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2800",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2800"
+      },
+      "width": 8,
+      "height": 8,
+      "grid": [
+        "########",
+        "###..###",
+        "###Y.###",
+        "#..Y..##",
+        "#P#*G.##",
+        "#..*G..#",
+        "###....#",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:8x8",
+        "boxes:4",
+        "small",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-039",
+      "name": "Level 39",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2801",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2801"
+      },
+      "width": 9,
+      "height": 9,
+      "grid": [
+        "#########",
+        "#####P..#",
+        "###G.Y.G#",
+        "###..Y.##",
+        "####.####",
+        "##.Y..###",
+        "#.....###",
+        "#G..#####",
+        "#########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "hard",
+      "tags": [
+        "size:9x9",
+        "boxes:3",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-040",
+      "name": "Level 40",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2802",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2802"
+      },
+      "width": 6,
+      "height": 7,
+      "grid": [
+        "######",
+        "#..###",
+        "#PG.##",
+        "#GGY##",
+        "#.YY.#",
+        "#....#",
+        "######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:6x7",
+        "boxes:3",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-041",
+      "name": "Level 41",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2803",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2803"
+      },
+      "width": 8,
+      "height": 7,
+      "grid": [
+        "########",
+        "###..###",
+        "###.G..#",
+        "#PYYY..#",
+        "#...#G.#",
+        "###G..##",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:8x7",
+        "boxes:3",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-042",
+      "name": "Level 42",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2804",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2804"
+      },
+      "width": 8,
+      "height": 8,
+      "grid": [
+        "########",
+        "##..####",
+        "##..####",
+        "##.GG*.#",
+        "##.YYP.#",
+        "#...####",
+        "#...####",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "hard",
+      "tags": [
+        "size:8x8",
+        "boxes:3",
+        "small",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-043",
+      "name": "Level 43",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2805",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2805"
+      },
+      "width": 9,
+      "height": 8,
+      "grid": [
+        "#########",
+        "#...#####",
+        "#..GY.###",
+        "##.G#.Y.#",
+        "##.G#.YP#",
+        "###G..Y.#",
+        "###..####",
+        "#########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:9x8",
+        "boxes:4",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-044",
+      "name": "Level 44",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2806",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2806"
+      },
+      "width": 9,
+      "height": 7,
+      "grid": [
+        "#########",
+        "#..######",
+        "#....P.##",
+        "#.G*GY*.#",
+        "##..#Y..#",
+        "###...###",
+        "#########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:9x7",
+        "boxes:4",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-045",
+      "name": "Level 45",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2807",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2807"
+      },
+      "width": 9,
+      "height": 7,
+      "grid": [
+        "#########",
+        "#####..##",
+        "#...GGY##",
+        "#.YP#.Y.#",
+        "##YGG...#",
+        "##..##..#",
+        "#########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:9x7",
+        "boxes:4",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-046",
+      "name": "Level 46",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2808",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2808"
+      },
+      "width": 7,
+      "height": 8,
+      "grid": [
+        "#######",
+        "##...##",
+        "##.#Y##",
+        "##GGP.#",
+        "#.*GY.#",
+        "#.#.Y##",
+        "#....##",
+        "#######"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:7x8",
+        "boxes:4",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-047",
+      "name": "Level 47",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2809",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2809"
+      },
+      "width": 9,
+      "height": 8,
+      "grid": [
+        "#########",
+        "#G#######",
+        "#GGG..###",
+        "#.#.#.###",
+        "#...YY.P#",
+        "###..YY.#",
+        "#####...#",
+        "#########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "hard",
+      "tags": [
+        "size:9x8",
+        "boxes:4",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-048",
+      "name": "Level 48",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2810",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2810"
+      },
+      "width": 9,
+      "height": 7,
+      "grid": [
+        "#########",
+        "##..##.G#",
+        "##...Y..#",
+        "#..Y#Y.G#",
+        "#...#P.##",
+        "#G.##..##",
+        "#########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "hard",
+      "tags": [
+        "size:9x7",
+        "boxes:3",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-049",
+      "name": "Level 49",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2811",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2811"
+      },
+      "width": 8,
+      "height": 7,
+      "grid": [
+        "########",
+        "##...###",
+        "##...###",
+        "#.YYYY.#",
+        "#.GGGG.#",
+        "##.P.###",
+        "########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "medium",
+      "tags": [
+        "size:8x7",
+        "boxes:4",
+        "small",
+        "multi-box"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    },
+    {
+      "id": "novoban-050",
+      "name": "Level 50",
+      "source": {
+        "provider": "letslogic",
+        "collectionId": "39",
+        "collectionTitle": "Novoban",
+        "levelId": "2812",
+        "author": "François Marques",
+        "sourceUrl": "https://www.letslogic.com/level/2812"
+      },
+      "width": 9,
+      "height": 8,
+      "grid": [
+        "#########",
+        "#GG.PGG##",
+        "#..YYY.##",
+        "####.####",
+        "#.......#",
+        "#.....Y.#",
+        "#..######",
+        "#########"
+      ],
+      "canonicalSolution": "",
+      "difficulty": "expert",
+      "tags": [
+        "size:9x8",
+        "boxes:4",
+        "multi-box",
+        "higher-push-count"
+      ],
+      "targetWorldId": "novoban",
+      "review": {
+        "status": "candidate",
+        "fit": {
+          "screenSize": true,
+          "themeAdaptable": true,
+          "solutionVerified": false,
+          "progressionFit": false
+        }
+      }
+    }
+  ]
+}
