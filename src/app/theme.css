@@ -1,16 +1,26 @@
 :root {
   color: #fff7ea;
-  background:
-    radial-gradient(circle at top, rgba(255, 213, 141, 0.2), transparent 25%),
-    linear-gradient(180deg, #6f4a3b 0%, #3a241c 100%);
+  background: #20130e;
   font-family:
-    "Trebuchet MS", "Verdana", "Segoe UI", sans-serif;
+    "Avenir Next Condensed", "Trebuchet MS", "Verdana", sans-serif;
   line-height: 1.5;
   font-weight: 400;
+  --accent: #ffb347;
+  --accent-soft: rgba(255, 179, 71, 0.2);
+  --panel-glow: rgba(255, 196, 120, 0.2);
+  --screen-backdrop: linear-gradient(180deg, #5d3b2a 0%, #21130d 100%);
+  --screen-texture:
+    radial-gradient(circle at 20% 20%, rgba(255, 224, 172, 0.18), transparent 24%);
 }
 
 * {
   box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
 }
 
 body {
@@ -18,12 +28,5 @@ body {
 }
 
 button {
-  transition:
-    transform 120ms ease,
-    filter 120ms ease;
-}
-
-button:hover {
-  transform: translateY(-1px);
-  filter: brightness(1.1);
+  appearance: none;
 }

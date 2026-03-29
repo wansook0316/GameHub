@@ -24,6 +24,10 @@ export type ParsedStage = {
   id: string;
   name: string;
   worldId: string;
+  grid: string[];
+  difficulty?: string;
+  role?: "intro" | "ramp" | "twist" | "boss";
+  coreQuestion?: string;
   width: number;
   height: number;
   baseTiles: BaseTile[];
@@ -37,6 +41,9 @@ export type StageDefinition = {
   name: string;
   grid: string[];
   solution: string;
+  difficulty?: string;
+  role?: "intro" | "ramp" | "twist" | "boss";
+  coreQuestion?: string;
 };
 
 export type WorldDefinition = {
@@ -44,6 +51,9 @@ export type WorldDefinition = {
   name: string;
   description: string;
   theme: string;
+  highConcept?: string;
+  learningGoal?: string;
+  bossStageId?: string;
   stages: StageDefinition[];
 };
 

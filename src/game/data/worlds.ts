@@ -8,12 +8,18 @@ const fallbackWorlds: WorldDefinition[] = [
     name: "Living Room",
     description: "Warm-up puzzles in a cozy room with easy sightlines.",
     theme: "living-room",
+    highConcept: "Open the room and learn the first clean pushes.",
+    learningGoal: "Teach first cushion placement and simple corridor awareness.",
+    bossStageId: "1-2",
     stages: [
       {
         id: "1-1",
         name: "First Cushion",
         solution: "U",
         grid: ["#####", "#.G.#", "#.Y.#", "#.P.#", "#####"],
+        difficulty: "intro",
+        role: "intro",
+        coreQuestion: "Can you line up the first direct push?",
       },
       {
         id: "1-2",
@@ -27,6 +33,9 @@ const fallbackWorlds: WorldDefinition[] = [
           "#.P...#",
           "#######",
         ],
+        difficulty: "easy",
+        role: "boss",
+        coreQuestion: "Can you keep one corner open before committing to the cushion?",
       },
     ],
   },
@@ -35,6 +44,9 @@ const fallbackWorlds: WorldDefinition[] = [
     name: "Bedroom",
     description: "A tighter space with a second yarn ball to organize.",
     theme: "bedroom",
+    highConcept: "Small furniture lanes force cleaner order decisions.",
+    learningGoal: "Introduce multi-yarn handling in a more constrained room.",
+    bossStageId: "2-2",
     stages: [
       {
         id: "2-1",
@@ -47,6 +59,9 @@ const fallbackWorlds: WorldDefinition[] = [
           "#..P...#",
           "########",
         ],
+        difficulty: "easy",
+        role: "ramp",
+        coreQuestion: "Which yarn should claim the open lane first?",
       },
       {
         id: "2-2",
@@ -60,6 +75,9 @@ const fallbackWorlds: WorldDefinition[] = [
           "#.P.#.#",
           "#######",
         ],
+        difficulty: "medium",
+        role: "boss",
+        coreQuestion: "Can you manage the bedside corner without sealing it?",
       },
     ],
   },

@@ -13,8 +13,12 @@
     "import:letslogic": "node scripts/import-letslogic.mjs",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "preview:world": "node scripts/preview-world-proposal.mjs",
+    "promote:world": "node scripts/promote-world-proposal.mjs",
+    "score:worlds": "node scripts/score-world-difficulty.mjs",
     "solve:stages": "node scripts/solve-sokoban-stages.mjs",
     "typecheck": "tsc --noEmit",
+    "validate:world": "node scripts/validate-world-proposal.mjs",
     "test": "vitest run",
     "test:watch": "vitest"
   },

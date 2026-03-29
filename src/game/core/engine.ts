@@ -99,7 +99,6 @@ export function isCleared(state: GameState): boolean {
 export function getTileView(tile: TileView): string {
   switch (tile.kind) {
     case "wall":
-      return "🪑";
     case "floor":
       return "";
     case "goal":

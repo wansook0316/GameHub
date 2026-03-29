@@ -1,146 +1,437 @@
 .shell {
   min-height: 100vh;
-  padding: 24px;
+  padding: 10px;
   display: grid;
   place-items: center;
+  background:
+    radial-gradient(circle at top, rgba(255, 203, 128, 0.12), transparent 24%),
+    linear-gradient(180deg, #4f3124 0%, #1d120d 100%);
 }
 
-.hero,
-.panel {
-  width: min(100%, 880px);
-  background: rgba(31, 21, 16, 0.88);
-  border: 4px solid #f1d4a8;
-  box-shadow: 0 16px 0 rgba(0, 0, 0, 0.22);
+.shell--game {
+  align-items: stretch;
+}
+
+.titlePanel,
+.worldSheet,
+.gameScreen {
+  width: 100%;
+  border-radius: 28px;
+  background: rgba(16, 12, 10, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 22px 48px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.titlePanel,
+.worldSheet {
+  min-height: calc(100vh - 20px);
   padding: 20px;
 }
 
-.hero {
-  margin-bottom: 20px;
+.gameScreen {
+  min-height: calc(100vh - 32px);
+  padding: 12px;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 10px;
+  overflow: hidden;
 }
 
 .eyebrow {
-  margin: 0 0 8px;
-  color: #ffd78d;
+  margin: 0 0 4px;
+  color: #ffcb80;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
 }
 
-.panel h2,
-.hero h1 {
-  margin: 0 0 8px;
+.titlePanel h1,
+.worldSheet h1 {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 2.9rem);
 }
 
-.stack {
-  display: grid;
-  gap: 12px;
+.lede {
+  margin: 10px 0 0;
+  color: rgba(255, 247, 234, 0.84);
 }
 
-.row {
+.titleActions,
+.sheetHeader,
+.accordionTrigger,
+.stageRow,
+.clearActions,
+.controlDock,
+.dockGroup,
+.gameTopbar {
   display: flex;
+  gap: 10px;
+}
+
+.titleActions {
+  margin-top: 18px;
+}
+
+.sheetHeader,
+.accordionTrigger,
+.stageRow,
+.gameTopbar {
   justify-content: space-between;
-  gap: 12px;
   align-items: center;
 }
 
-.listButton,
-.controls button,
-.textButton {
-  font: inherit;
-  color: inherit;
-  background: #5f3b2f;
-  border: 3px solid #f1d4a8;
-  cursor: pointer;
-  padding: 12px;
-}
-
-.listButton:disabled,
-.controls button:disabled,
-.textButton:disabled {
-  cursor: not-allowed;
-  opacity: 0.55;
-}
-
-.listButton {
-  display: grid;
-  gap: 4px;
-  text-align: left;
-}
-
-.textButton {
-  background: #3b2921;
-}
-
-.stats,
-.controls {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 12px;
-}
-
+.previewBoard,
 .board {
-  margin-top: 16px;
   display: grid;
   gap: 4px;
-  max-width: 560px;
+}
+
+.previewBoard {
+  width: min(100%, 240px);
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
 }
 
 .tile {
-  width: min(10vw, 56px);
+  width: var(--tile-size, min(10vw, 56px));
+  min-width: 0;
   aspect-ratio: 1;
   display: grid;
   place-items: center;
-  border: 2px solid rgba(0, 0, 0, 0.18);
-  font-size: clamp(1rem, 3vw, 1.8rem);
+  line-height: 1;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  font-size: var(--tile-font-size, clamp(1rem, 4vw, 1.7rem));
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+.tile--mini {
+  width: 36px;
+  aspect-ratio: 1;
+  font-size: 1rem;
+  border-radius: 8px;
 }
 
 .tile.floor {
-  background: #b88e6b;
+  background: #b68463;
 }
 
 .tile.goal {
-  background: #d06f86;
+  background:
+    radial-gradient(circle, rgba(255, 244, 208, 0.5) 0 34%, transparent 34%),
+    #cb6673;
 }
 
 .tile.wall {
-  background: #4d3b39;
+  background: #4b403e;
 }
 
 .tile.yarn,
 .tile.yarn-on-goal {
-  background: #d9b562;
+  background: #e0b45e;
 }
 
 .tile.player,
 .tile.player-on-goal {
-  background: #f2b97f;
+  background: #f0c084;
 }
 
-.gamePanel {
-  display: grid;
+.primaryButton,
+.secondaryButton,
+.textButton,
+.iconButton,
+.accordionTrigger,
+.stageRow {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  cursor: pointer;
+  transition:
+    transform 120ms ease,
+    filter 120ms ease,
+    background 120ms ease;
 }
 
-.clearCard {
+.primaryButton,
+.secondaryButton,
+.textButton,
+.iconButton {
+  padding: 12px 14px;
+  border-radius: 16px;
+}
+
+.primaryButton {
+  background: linear-gradient(135deg, #ffcb80, #fff0ca);
+  color: #24150f;
+  font-weight: 800;
+}
+
+.secondaryButton,
+.textButton,
+.iconButton,
+.accordionTrigger,
+.stageRow {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff7ea;
+}
+
+.textButton,
+.iconButton {
+  padding: 10px 12px;
+  font-size: 0.92rem;
+}
+
+.accordionList {
   margin-top: 16px;
   display: grid;
-  gap: 8px;
-  padding: 16px;
-  background: rgba(255, 215, 141, 0.14);
-  border: 3px solid #ffd78d;
+  gap: 12px;
 }
 
-@media (max-width: 640px) {
-  .shell {
-    padding: 12px;
-  }
+.accordionCard {
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+}
 
-  .hero,
-  .panel {
+.accordionCard--locked {
+  opacity: 0.52;
+}
+
+.accordionTrigger {
+  width: 100%;
+  padding: 16px;
+  text-align: left;
+}
+
+.accordionTrigger span {
+  display: grid;
+  gap: 4px;
+}
+
+.accordionTrigger strong {
+  font-size: 1.05rem;
+}
+
+.accordionTrigger small,
+.stageRow small,
+.gameTitle span {
+  color: rgba(255, 247, 234, 0.68);
+}
+
+.accordionMeta {
+  align-self: flex-start;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(255, 203, 128, 0.12);
+  color: #ffcb80;
+  font-size: 0.82rem;
+}
+
+.dropdownPanel {
+  display: grid;
+  gap: 8px;
+  padding: 10px 12px 12px;
+}
+
+.stageRow {
+  width: 100%;
+  padding: 14px;
+  border-radius: 18px;
+  text-align: left;
+}
+
+.stageRow__main,
+.stageRow__meta {
+  display: grid;
+  gap: 6px;
+}
+
+.stageRow__meta {
+  justify-items: end;
+}
+
+.tag,
+.gameStat {
+  padding: 6px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.78rem;
+}
+
+.gameTopbar {
+  padding: 4px;
+}
+
+.gameTitle {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 2px;
+}
+
+.gameTitle h1 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.gameStat {
+  align-self: center;
+}
+
+.boardStage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 2px 0 12px;
+  overflow-x: auto;
+  overflow-y: visible;
+  touch-action: none;
+  overscroll-behavior: contain;
+}
+
+.board {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 12px;
+  border-radius: 22px;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.03),
+      rgba(255, 255, 255, 0.03) 10px,
+      transparent 10px,
+      transparent 20px
+    ),
+    rgba(9, 7, 7, 0.74);
+}
+
+.clearPanel {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 0;
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border-radius: 20px;
+  background: rgba(18, 13, 10, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.clearPanel--boss {
+  background:
+    linear-gradient(135deg, rgba(255, 107, 107, 0.18), transparent 55%),
+    rgba(18, 13, 10, 0.97);
+}
+
+.clearPanel strong,
+.clearPanel span {
+  margin: 0;
+}
+
+.clearActions {
+  flex-wrap: wrap;
+}
+
+.controlDock {
+  padding: 4px 2px 2px;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.dockGroup {
+  flex-wrap: wrap;
+}
+
+.iconButton {
+  min-width: 56px;
+}
+
+.primaryButton:hover,
+.secondaryButton:hover,
+.textButton:hover,
+.iconButton:hover,
+.accordionTrigger:hover,
+.stageRow:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.primaryButton:disabled,
+.secondaryButton:disabled,
+.textButton:disabled,
+.iconButton:disabled,
+.accordionTrigger:disabled,
+.stageRow:disabled {
+  transform: none;
+  filter: none;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (min-width: 900px) {
+  .shell {
     padding: 16px;
   }
 
+  .gameScreen {
+    width: 100%;
+  }
+
+  .controlDock {
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: 639px) {
+  .shell {
+    padding: 0;
+  }
+
+  .gameScreen {
+    min-height: 100vh;
+    border-radius: 0;
+    border-left: 0;
+    border-right: 0;
+    padding: 8px;
+    gap: 6px;
+  }
+
+  .gameTopbar {
+    padding: 0;
+  }
+
+  .boardStage {
+    padding: 0;
+    align-self: stretch;
+  }
+
   .board {
-    gap: 2px;
+    padding: 10px;
+  }
+
+  .controlDock {
+    padding-top: 0;
+  }
+
+  .iconButton,
+  .textButton {
+    padding: 9px 10px;
+  }
+
+  .gameTitle h1 {
+    font-size: 0.95rem;
+  }
+
+  .gameStat {
+    font-size: 0.72rem;
   }
 }
