@@ -1,0 +1,156 @@
+:root {
+  color: #f8f6ef;
+  background:
+    radial-gradient(circle at top left, rgba(255, 210, 125, 0.24), transparent 28%),
+    radial-gradient(circle at top right, rgba(92, 166, 255, 0.22), transparent 24%),
+    linear-gradient(180deg, #18212e 0%, #10161f 100%);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+}
+
+.hubShell {
+  min-height: 100vh;
+  padding: 40px 24px 64px;
+}
+
+.hubShell--game {
+  padding: 20px;
+}
+
+.heroPanel,
+.gameListSection,
+.gameHeader,
+.gameContainer {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+}
+
+.heroPanel {
+  padding: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  background: rgba(10, 15, 24, 0.62);
+  backdrop-filter: blur(10px);
+}
+
+.eyebrow,
+.gameCard__status,
+.sectionMeta {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.75rem;
+  color: #c0cfde;
+}
+
+.heroPanel h1,
+.sectionHeader h2,
+.gameHeader h1 {
+  margin: 8px 0 12px;
+}
+
+.heroText {
+  margin: 0;
+  max-width: 720px;
+  line-height: 1.6;
+  color: #d8deea;
+}
+
+.gameListSection {
+  margin-top: 28px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.gameGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.gameCard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, rgba(26, 37, 54, 0.94), rgba(15, 21, 31, 0.96));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.24);
+}
+
+.gameCard h3 {
+  margin: 8px 0;
+}
+
+.gameCard p,
+.metaList {
+  margin: 0;
+  color: #d7dfeb;
+  line-height: 1.55;
+}
+
+.metaList {
+  padding-left: 18px;
+}
+
+.launchButton,
+.backButton {
+  align-self: start;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffd37d, #ff9b6a);
+  color: #172130;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.gameHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.gameContainer {
+  border-radius: 24px;
+  overflow: hidden;
+  background: rgba(8, 12, 18, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 640px) {
+  .hubShell {
+    padding: 20px 14px 32px;
+  }
+
+  .heroPanel,
+  .gameCard {
+    padding: 20px;
+  }
+
+  .gameHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@gamehub/hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e:smoke": "playwright test --config playwright.config.js --reporter=line"
+  },
+  "dependencies": {
+    "@gamehub/game-sdk": "file:../../packages/game-sdk",
+    "@gamehub/sokoban": "file:../sokoban",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

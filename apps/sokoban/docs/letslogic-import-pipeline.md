@@ -175,7 +175,7 @@ src/
 
 ## 데이터 모델 요약
 
-데이터 모델의 기준 타입은 [index.ts](/Users/tars/Documents/Sokoban/src/game/data/external/letslogic/index.ts)와 [types.ts](/Users/tars/Documents/Sokoban/src/game/data/external/letslogic/types.ts)에 둔다.
+데이터 모델의 기준 타입은 [index.ts](../src/game/data/external/letslogic/index.ts)와 [types.ts](../src/game/data/external/letslogic/types.ts)에 둔다.
 
 핵심 분류는 아래와 같다.
 
